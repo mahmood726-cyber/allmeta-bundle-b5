@@ -1,0 +1,182 @@
+[
+  {
+    "arm": "colon: Observation",
+    "n": 315,
+    "recurrences": 177,
+    "competing_deaths": 13,
+    "recon_AJ_CIF_max_abs_err_vs_true": 0.006,
+    "true_final_AJ_CIF": 0.584,
+    "true_final_naive_1KM_CIF": 0.593,
+    "naive_overestimates_by_pp": 0.9,
+    "curve": [
+      {
+        "t": 359,
+        "true_AJ": 0.273,
+        "recon_AJ": 0.273,
+        "true_naive_1KM": 0.273
+      },
+      {
+        "t": 718,
+        "true_AJ": 0.416,
+        "recon_AJ": 0.416,
+        "true_naive_1KM": 0.417
+      },
+      {
+        "t": 1077,
+        "true_AJ": 0.48,
+        "recon_AJ": 0.482,
+        "true_naive_1KM": 0.483
+      },
+      {
+        "t": 1436,
+        "true_AJ": 0.515,
+        "recon_AJ": 0.518,
+        "true_naive_1KM": 0.519
+      },
+      {
+        "t": 1796,
+        "true_AJ": 0.544,
+        "recon_AJ": 0.548,
+        "true_naive_1KM": 0.55
+      },
+      {
+        "t": 2155,
+        "true_AJ": 0.559,
+        "recon_AJ": 0.563,
+        "true_naive_1KM": 0.566
+      },
+      {
+        "t": 2514,
+        "true_AJ": 0.566,
+        "recon_AJ": 0.571,
+        "true_naive_1KM": 0.573
+      },
+      {
+        "t": 2873,
+        "true_AJ": 0.584,
+        "recon_AJ": 0.59,
+        "true_naive_1KM": 0.593
+      }
+    ]
+  },
+  {
+    "arm": "colon: Levamisole+5FU",
+    "n": 304,
+    "recurrences": 119,
+    "competing_deaths": 15,
+    "recon_AJ_CIF_max_abs_err_vs_true": 0.007,
+    "true_final_AJ_CIF": 0.394,
+    "true_final_naive_1KM_CIF": 0.401,
+    "naive_overestimates_by_pp": 0.7,
+    "curve": [
+      {
+        "t": 372,
+        "true_AJ": 0.158,
+        "recon_AJ": 0.158,
+        "true_naive_1KM": 0.159
+      },
+      {
+        "t": 745,
+        "true_AJ": 0.296,
+        "recon_AJ": 0.299,
+        "true_naive_1KM": 0.3
+      },
+      {
+        "t": 1117,
+        "true_AJ": 0.339,
+        "recon_AJ": 0.344,
+        "true_naive_1KM": 0.344
+      },
+      {
+        "t": 1489,
+        "true_AJ": 0.362,
+        "recon_AJ": 0.368,
+        "true_naive_1KM": 0.367
+      },
+      {
+        "t": 1861,
+        "true_AJ": 0.379,
+        "recon_AJ": 0.386,
+        "true_naive_1KM": 0.385
+      },
+      {
+        "t": 2234,
+        "true_AJ": 0.394,
+        "recon_AJ": 0.4,
+        "true_naive_1KM": 0.401
+      },
+      {
+        "t": 2606,
+        "true_AJ": 0.394,
+        "recon_AJ": 0.4,
+        "true_naive_1KM": 0.401
+      },
+      {
+        "t": 2978,
+        "true_AJ": 0.394,
+        "recon_AJ": 0.4,
+        "true_naive_1KM": 0.401
+      }
+    ]
+  },
+  {
+    "arm": "AIDS (event) vs SI (competing)",
+    "n": 329,
+    "recurrences": 114,
+    "competing_deaths": 108,
+    "recon_AJ_CIF_max_abs_err_vs_true": 0.034,
+    "true_final_AJ_CIF": 0.408,
+    "true_final_naive_1KM_CIF": 0.569,
+    "naive_overestimates_by_pp": 16,
+    "curve": [
+      {
+        "t": 2,
+        "true_AJ": 0.006,
+        "recon_AJ": 0.006,
+        "true_naive_1KM": 0.007
+      },
+      {
+        "t": 3,
+        "true_AJ": 0.038,
+        "recon_AJ": 0.038,
+        "true_naive_1KM": 0.04
+      },
+      {
+        "t": 5,
+        "true_AJ": 0.13,
+        "recon_AJ": 0.129,
+        "true_naive_1KM": 0.143
+      },
+      {
+        "t": 6,
+        "true_AJ": 0.171,
+        "recon_AJ": 0.172,
+        "true_naive_1KM": 0.195
+      },
+      {
+        "t": 8,
+        "true_AJ": 0.254,
+        "recon_AJ": 0.266,
+        "true_naive_1KM": 0.313
+      },
+      {
+        "t": 9,
+        "true_AJ": 0.288,
+        "recon_AJ": 0.303,
+        "true_naive_1KM": 0.364
+      },
+      {
+        "t": 11,
+        "true_AJ": 0.386,
+        "recon_AJ": 0.414,
+        "true_naive_1KM": 0.527
+      },
+      {
+        "t": 13,
+        "true_AJ": 0.408,
+        "recon_AJ": 0.442,
+        "true_naive_1KM": 0.569
+      }
+    ]
+  }
+]

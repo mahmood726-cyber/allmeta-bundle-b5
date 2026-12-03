@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta property="og:title" content="Registry-IPD — Validation Dashboard" />
+<meta property="og:description" content="Validation of registry-native pseudo-IPD reconstruction against true patient-level data: gold-standard across 51 open datasets, AACT coverage census, registry-vs-digitization head-to-head, anchor-density curve, calibrated uncertainty." />
+<title>Registry-IPD — Validation Dashboard</title>
+<style>
+  :root{--bg:#0e1116;--panel:#161b22;--ink:#e6edf3;--mut:#8b949e;--line:#30363d;--ok:#3fb950;--bad:#f85149;--accent:#58a6ff;--accent2:#f778ba;--warn:#d29922}
+  *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.55 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+  header{padding:20px 24px;border-bottom:1px solid var(--line);background:linear-gradient(180deg,#11161d,#0e1116)}
+  h1{margin:0 0 4px;font-size:20px}.sub{color:var(--mut);max-width:920px;font-size:13px}
+  main{max-width:1060px;margin:0 auto;padding:18px 22px;display:grid;gap:18px}
+  .panel{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+  h2{margin:0 0 4px;font-size:15px}.note{color:var(--mut);font-size:12.5px;margin:2px 0 12px}
+  table{width:100%;border-collapse:collapse;font-size:12.5px}td,th{text-align:left;padding:6px 9px;border-bottom:1px solid var(--line)}
+  th{color:var(--mut);font-weight:600}.r{text-align:right}.ok{color:var(--ok)}.bad{color:var(--bad)}.mut{color:var(--mut)}
+  svg{width:100%;height:auto;background:#0d1117;border:1px solid var(--line);border-radius:8px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}@media(max-width:760px){.grid2{grid-template-columns:1fr}}
+  .verdict{border-left:3px solid var(--accent);padding:8px 14px;background:#10161f;border-radius:6px;font-size:13px}
+  code{background:#0d1117;border:1px solid var(--line);border-radius:4px;padding:1px 5px}
+  .pill{display:inline-block;border-radius:999px;padding:2px 9px;font-size:11px;border:1px solid var(--line)}
+  .pill.good{color:var(--ok);border-color:var(--ok)}.pill.mid{color:var(--warn);border-color:var(--warn)}.pill.bad{color:var(--bad);border-color:var(--bad)}
+</style>
+</head>
+<body>
+<header>
+  <h1>Registry-IPD — Validation Dashboard</h1>
+  <div class="sub">Reconstructing pseudo individual-patient survival data from ClinicalTrials.gov / AACT
+  <b>summary data only</b>, validated up to <b>true patient-level RCT data</b>. Fully offline. See
+  <code>VALIDATION.md</code> / <code>METHODS.md</code> in the repo for full detail and caveats.</div>
+</header>
+<main>
+  <section class="panel">
+    <h2>Headline verdict (honest)</h2>
+    <div class="verdict">For adequately-sized trials, <b>RMST and median reconstruct to ~2–6%</b> and the
+    HR to <b>~12% curve-only</b>, improving to <b>~5% when the registry posts a total-event count</b>
+    (the Titman-2026 quadratic program; 28/29 within 20%). The <b>95% credible interval covers the true HR 28/29 (97%)</b> on real data. HR is the hard estimand; <b>very small trials don't reconstruct</b>;
+    needs <b>≥5–6 posted KM timepoints</b>. Not a substitute for true IPD — a triangulation tool with
+    honest uncertainty.</div>
+  </section>
+
+  <section class="panel">
+    <h2>Validation ladder</h2>
+    <div class="note">Each rung is a more independent ground truth than the last.</div>
+    <table><thead><tr><th>level</th><th>ground truth</th><th>key result</th></tr></thead><tbody id="ladder"></tbody></table>
+  </section>
+
+  <div class="grid2">
+    <section class="panel">
+      <h2>Gold standard — true vs reconstructed HR (51 real datasets; * recurrent→first; ‡ TCGA stage; § non-TCGA cohorts; curve-only)</h2>
+      <div class="note">Each point: one real RCT. On the diagonal = perfect recovery (log–log axes).</div>
+      <svg id="scatter" viewBox="0 0 460 360"></svg>
+    </section>
+    <section class="panel">
+      <h2>Anchor density — accuracy vs posted timepoints</h2>
+      <div class="note">Curve-only HR fold-error vs K (14 datasets). Sharp gain to ~5, then plateau.</div>
+      <svg id="sens" viewBox="0 0 460 360"></svg>
+    </section>
+  </div>
+
+  <section class="panel">
+    <h2>Calibrated uncertainty — 95% credible interval vs true HR (29 datasets)</h2>
+    <div class="note">Multiple-imputation interval (sampling the under-identified censoring level). Dot = true patient-level HR; bar = 95% CI. <b>28/29 (97%) cover the truth</b> — the one miss (bfeed, red) is the discrete-time outlier.</div>
+    <svg id="forest" viewBox="0 0 920 360"></svg>
+  </section>
+
+  <section class="panel">
+    <h2>Production — the method on REAL ClinicalTrials.gov trials (not the validation set)</h2>
+    <div class="note"><b>250</b> real AACT Tier-A trials reconstructed end-to-end (Titman-QP default;
+      <code>validate/gallery.js</code>, <code>GALLERY.md</code>) across breast/HIV/AF/lymphoma/MS/myeloma/
+      rare-disease — <b>30 also report a Cox HR</b> (plotted). Each dot: registry-reported HR (x) vs
+      reconstructed HR (y); on the diagonal = match. The horizontal band at recon≈1 is the
+      <b>curve-only attenuation toward the null</b> for trials with <b>no posted event count — only 27%
+      post one</b> (the rest can't use the QP), reinforcing <code>POLICY.md</code>. Median fold vs
+      registry HR 1.13; badges 23 gold / 227 silver.</div>
+    <div class="grid2" style="align-items:center">
+      <svg id="prod" viewBox="0 0 460 320"></svg>
+      <div id="prodStats"></div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>The use case — IPD meta-analysis fidelity (reconstructed vs true IPD)</h2>
+    <div class="note">The method's purpose is IPD meta-analysis. Pooling the <b>14 TCGA stage cohorts</b>
+      (advanced vs early stage OS — a real meta-analytic question) with random effects (<b>REML τ², HKSJ,
+      prediction interval on t<sub>k−1</sub></b>), on the <b>true IPD</b> vs the <b>QP-reconstructed</b>
+      pseudo-IPD. Diamond = pooled HR, thick bar = 95% CI, thin whisker = 95% prediction interval. The
+      pooled HR matches within <b>~6%</b> (2.50 vs 2.64); reconstruction only slightly inflates
+      heterogeneity (τ² 0.15→0.20 — the safe direction). <code>validate/ipd_meta_fidelity.js</code>.</div>
+    <svg id="meta" viewBox="0 0 920 200"></svg>
+  </section>
+
+  <div class="grid2">
+    <section class="panel">
+      <h2>Gold-standard detail</h2>
+      <table><thead><tr><th>dataset</th><th class="r">N</th><th class="r">true HR</th><th class="r">recon HR</th><th class="r">log-err</th></tr></thead><tbody id="gstab"></tbody></table>
+    </section>
+    <section class="panel">
+      <h2>Competing risks (true IPD: colon + aidssi)</h2>
+      <div class="note">Reconstructed Aalen–Johansen CIF vs TRUE AJ CIF; naive 1−KM overestimates.</div>
+      <table><thead><tr><th>arm</th><th class="r">true AJ</th><th class="r">naive 1−KM</th><th class="r">recon err</th></tr></thead><tbody id="crtab"></tbody></table>
+      <div class="note" style="margin-top:8px">Estimand reliability: <span class="pill good">RMST ~2–6%</span> <span class="pill good">median ~3–6%</span> <span class="pill mid">HR ~12%</span> <span class="pill bad">small trials fail</span></div>
+    </section>
+  </div>
+
+  <section class="panel">
+    <h2>AACT coverage — what is actually reconstructable</h2>
+    <div class="note">Full 2026-06-01 snapshot: <b>76,067</b> trials with posted results, but only
+      <b>288–~605</b> (0.4–0.8%) post a reconstructable KM curve and <b>0</b> post a structured
+      number-at-risk row. Of curve-posters, only <b>~34%</b> reach the ≥6 timepoints needed for
+      reliable reconstruction (green region). Bars: trials by posted KM-timepoint count (broad
+      detection). Source: <code>census_full_aact.py</code>.</div>
+    <div class="grid2" style="align-items:center">
+      <svg id="census" viewBox="0 0 460 300"></svg>
+      <div id="censusStats"></div>
+    </div>
+  </section>
+
+  <div class="grid2">
+    <section class="panel">
+      <h2>Head-to-head — registry-structured vs figure-digitization</h2>
+      <div class="note">Same true curve, two posted forms, both reconstructed vs truth (25 real
+        datasets). Median |log&nbsp;HR| error. At <b>equal density</b> it's a near-tie (pixel noise
+        costs little); a <b>dense digitized figure (K=25)</b> beats few exact registry anchors (K=8) —
+        the registry path is <b>anchor-density-limited, not noise-limited</b>. <code>headtohead.js</code>.</div>
+      <svg id="h2h" viewBox="0 0 460 300"></svg>
+    </section>
+    <section class="panel">
+      <h2>Digitization-noise sensitivity</h2>
+      <div class="note">Sweeping the digitization noise σ. Registry-exact is the flat noise-free
+        reference; equal-density digitized crosses above it as noise grows, but K=25 digitized stays
+        below across the whole 0–5&nbsp;pp range. The conclusion is not an artefact of the chosen
+        noise level. <code>noise_sweep.js</code>.</div>
+      <svg id="noise" viewBox="0 0 460 300"></svg>
+    </section>
+  </div>
+
+  <section class="panel">
+    <h2>Real pixel pipeline (kmcurve) — the at-risk table is the lever, not the pixels</h2>
+    <div class="note">Replacing the simulated digitizer with an <b>actual raster extractor</b> (the sibling
+      <code>kmcurve</code> project: render → dark-curve pixel cloud → arm separation → Guyot) on the
+      gold-standard curves. A real pixel extractor recovers the HR to <b>~9% (9/10 within 20%) only when
+      the number-at-risk table is supplied</b>; <b>without it the median is 1.30, p90 18.7×, with HR
+      inversions</b> — unusable. Same conclusion from the opposite direction: the binding constraint is the
+      <b>at-risk / anchor information, not the pixel reading</b>. <code>real_pipeline_headtohead_results.json</code>.</div>
+    <div class="grid2" style="align-items:center">
+      <svg id="realpipe" viewBox="0 0 460 280"></svg>
+      <div id="realpipeStats"></div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>Real cancer cohorts (TCGA) — why the event-count tier matters</h2>
+    <div class="note">14 real TCGA overall-survival cohorts (open cBioPortal API,
+      <code>fetch_cbioportal.js</code>) split by <b>late vs early stage</b> — a strong contrast (true HR
+      1.6–7.6), heavily censored. <b>Curve-only underestimates</b> these large HRs (median fold 1.56:
+      the early-stage arm is mostly censored, flattening the separation). The
+      <b>censoring-informed tier — the Titman-2026 quadratic program using the registry total-event
+      count — recovers them</b> (median fold 1.56 → <b>1.05</b>; colorectal 3.11 true → 1.70 curve-only
+      → <b>3.11</b>; the 8 cohorts at ≥100/arm all land within 20%). Bars = HR fold-error per cohort;
+      lower is better. Two extreme small-arm cases (kidney-papillary HR 6.13, adrenocortical 7.59)
+      stay hard. Curve-only estimators (max-entropy, Wasserstein barycenter) can't close the gap —
+      the event count is the missing information (<code>advanced_estimators.js</code>, <code>titman_qp.js</code>).</div>
+    <div class="grid2" style="align-items:center">
+      <svg id="cbio" viewBox="0 0 460 300"></svg>
+      <div id="cbioStats"></div>
+    </div>
+  </section>
+</main>
+
+<script>
+// ---- embedded validation results (from the repo's validate/* runs) ----
+var GOLD = [ // s:true=small (<100/arm)
+  {ds:'gbsg',n:'246/440',t:0.695,r:0.686,e:0.013},{ds:'rotterdam',n:'339/2500',t:1.495,r:1.287,e:0.150},
+  {ds:'pbc',n:'154/158',t:0.944,r:1.117,e:0.168},{ds:'diabetic',n:'197/197',t:0.46,r:0.412,e:0.11},
+  {ds:'nwtco',n:'459/2500',t:5.115,r:5.184,e:0.013},{ds:'myeloid',n:'329/317',t:0.708,r:0.639,e:0.103},
+  {ds:'kidtran',n:'339/524',t:0.907,r:1.046,e:0.142},{ds:'udca2',n:'680/672',t:0.445,r:0.415,e:0.071},
+  {ds:'retinopathy',n:'197/197',t:0.46,r:0.412,e:0.11},{ds:'mgus2',n:'753/631',t:1.223,r:0.975,e:0.226},
+  {ds:'flchain',n:'2500/2500',t:1.1,r:0.955,e:0.141},{ds:'nafld1',n:'2500/2500',t:1.05,r:0.999,e:0.05},
+  {ds:'prostate',n:'2500/2500',t:5.485,r:5.168,e:0.06},{ds:'melanoma',n:'90/115',t:4.357,r:3.986,e:0.089},
+  {ds:'gehan',n:'21/21',t:0.221,r:0.201,e:0.094,s:1},{ds:'pharmaco',n:'56/57',t:1.795,r:1.641,e:0.089,s:1},
+  {ds:'bmt',n:'45/38',t:1.491,r:1.008,e:0.391,s:1},{ds:'tongue',n:'28/52',t:1.586,r:1.926,e:0.194,s:1},
+  {ds:'veteran',n:'68/69',t:1.016,r:0.755,e:0.297,s:1},{ds:'ebmt3',n:'276/1928',t:1.285,r:1.008,e:0.243},
+  {ds:'cancer',n:'90/138',t:0.588,r:0.729,e:0.214,s:1},{ds:'aidssi',n:'65/259',t:0.291,r:0.312,e:0.07,s:1},{ds:'ebmt1',n:'167/406',t:3.966,r:5.029,e:0.237},{ds:'bladder*',n:'38/47',t:0.696,r:0.677,e:0.027,s:1},{ds:'cgd*',n:'63/65',t:0.335,r:0.248,e:0.30,s:1},
+  {ds:'alloauto',n:'50/51',t:0.838,r:0.678,e:0.213,s:1},{ds:'larynx',n:'27/33',t:1.837,r:1.711,e:0.071,s:1},
+  {ds:'burn',n:'84/70',t:0.571,r:0.466,e:0.203,s:1},{ds:'pneumon',n:'838/2285',t:2.237,r:2.3,e:0.028},
+  {ds:'bfeed',n:'270/657',t:1.245,r:2.179,e:0.56},{ds:'hcc',n:'41/186',t:2.18,r:2.01,e:0.081,s:1},
+  {ds:'luad‡',n:'105/394',t:2.65,r:2.702,e:0.019},{ds:'skcm‡',n:'188/203',t:1.67,r:1.644,e:0.016},
+  {ds:'stad‡',n:'224/183',t:2.194,r:1.646,e:0.288},{ds:'coad‡',n:'247/309',t:3.107,r:1.696,e:0.606},
+  {ds:'blca‡',n:'276/131',t:2.234,r:1.364,e:0.494},{ds:'hnsc‡',n:'349/103',t:1.762,r:1.102,e:0.469},
+  {ds:'kirc‡',n:'209/301',t:4.052,r:2.6,e:0.444},
+  {ds:'lusc‡',n:'89/388',t:1.636,r:1.58,e:0.035,s:1},{ds:'esca‡',n:'64/96',t:3.099,r:4.166,e:0.296,s:1},
+  {ds:'lihc‡',n:'88/257',t:2.336,r:1.878,e:0.218,s:1},{ds:'kirp‡',n:'64/189',t:6.13,r:2.548,e:0.878,s:1},
+  {ds:'acc‡',n:'35/53',t:7.59,r:4.51,e:0.521,s:1},
+  {ds:'brca‡',n:'264/788',t:2.695,r:1.658,e:0.486},{ds:'meso‡',n:'60/25',t:0.992,r:1.201,e:0.190,s:1},
+  {ds:'MB-grade§',n:'953/169',t:1.626,r:1.078,e:0.411},{ds:'MB-ER§',n:'473/1507',t:1.16,r:1.169,e:0.008},
+  {ds:'MB-stage§',n:'825/501',t:1.812,r:1.317,e:0.319},
+  {ds:'PR-gl§',n:'35/36',t:1.354,r:1.282,e:0.055,s:1},{ds:'LU-st§',n:'62/447',t:5.022,r:2.198,e:0.826,s:1},
+  {ds:'CR-st§',n:'662/216',t:1.032,r:1.011,e:0.020}
+];
+var SENS = [{K:3,f:1.40},{K:4,f:1.28},{K:5,f:1.15},{K:6,f:1.16},{K:8,f:1.12},{K:12,f:1.08},{K:20,f:1.08}];
+var UNC = [
+  {ds:'gbsg',t:0.695,lo:0.476,hi:0.955},{ds:'rotterdam',t:1.495,lo:0.896,hi:2.063},
+  {ds:'pbc',t:0.944,lo:0.734,hi:1.778},{ds:'diabetic',t:0.46,lo:0.287,hi:0.630},
+  {ds:'nwtco',t:5.115,lo:3.330,hi:8.570},{ds:'myeloid',t:0.708,lo:0.416,hi:0.884},
+  {ds:'kidtran',t:0.907,lo:0.644,hi:1.783},{ds:'udca2',t:0.445,lo:0.310,hi:0.668},
+  {ds:'retinopathy',t:0.46,lo:0.272,hi:0.623},{ds:'mgus2',t:1.223,lo:0.735,hi:1.377},
+  {ds:'flchain',t:1.1,lo:0.610,hi:1.442},{ds:'nafld1',t:1.05,lo:0.356,hi:3.564},
+  {ds:'prostate',t:5.485,lo:1.938,hi:18.808},{ds:'ebmt3',t:1.285,lo:0.741,hi:1.594},
+  {ds:'ebmt1',t:3.966,lo:3.660,hi:7.096},{ds:'pneumon',t:2.237,lo:1.504,hi:3.392},
+  {ds:'bfeed',t:1.245,lo:1.448,hi:3.368},
+  {ds:'luad‡',t:2.65,lo:1.792,hi:5.925},{ds:'coad‡',t:3.107,lo:0.814,hi:6.609},
+  {ds:'stad‡',t:2.194,lo:1.127,hi:3.228},{ds:'kirc‡',t:4.052,lo:1.907,hi:6.049},
+  {ds:'hnsc‡',t:1.762,lo:0.628,hi:2.897},{ds:'skcm‡',t:1.67,lo:1.106,hi:2.718},
+  {ds:'blca‡',t:2.234,lo:0.975,hi:3.125},{ds:'brca‡',t:2.695,lo:0.589,hi:10.383},
+  {ds:'MB-grade§',t:1.626,lo:0.694,hi:1.846},{ds:'MB-ER§',t:1.16,lo:0.744,hi:1.845},
+  {ds:'MB-stage§',t:1.812,lo:0.894,hi:2.154},{ds:'CR-st§',t:1.032,lo:0.495,hi:2.554}
+];
+var LADDER = [
+  ['Registry-internal','AACT HR / median','HR ~12%, 83–94% within CI; RMST/median round-trip-consistent'],
+  ['Published','primary journal (RADIANT-4)','recon HR 0.47 vs published 0.48; median ~11/4 vs 11.0/3.9'],
+  ['True IPD — survival','14 of 22 datasets (gbsg, udca2, melanoma, …)','HR median ~11% (12/14 within 20%); median ~3%; RMST ~2%'],
+  ['True IPD — uncertainty','same 14 datasets','95% credible interval covers TRUE HR 14/14 (100%)'],
+  ['True IPD — competing risks','colon + aidssi,AJ CIF recovered; naive 1-KM overstates by up to 16pp (heavy competing)']
+];
+var CR = [{arm:'colon: Obs',aj:0.584,nv:0.593,err:0.016},{arm:'colon: Lev+5FU',aj:0.394,nv:0.401,err:0.003},{arm:'aidssi: AIDS vs SI (heavy)',aj:0.408,nv:0.569,err:0.06}];
+
+function el(tag){return document.createElementNS('http://www.w3.org/2000/svg',tag);}
+function L(s,x1,y1,x2,y2,c,w){var e=el('line');e.setAttribute('x1',x1);e.setAttribute('y1',y1);e.setAttribute('x2',x2);e.setAttribute('y2',y2);e.setAttribute('stroke',c);e.setAttribute('stroke-width',w||1);s.appendChild(e);}
+function T(s,x,y,t,c,anc,fs){var e=el('text');e.setAttribute('x',x);e.setAttribute('y',y);e.setAttribute('fill',c);e.setAttribute('text-anchor',anc||'start');e.setAttribute('font-size',fs||11);e.textContent=t;s.appendChild(e);}
+function C(s,cx,cy,r,c){var e=el('circle');e.setAttribute('cx',cx);e.setAttribute('cy',cy);e.setAttribute('r',r);e.setAttribute('fill',c);s.appendChild(e);}
+
+// ladder + tables
+LADDER.forEach(function(row){var tr=document.createElement('tr');tr.innerHTML='<td>'+row[0]+'</td><td class="mut">'+row[1]+'</td><td>'+row[2]+'</td>';document.getElementById('ladder').appendChild(tr);});
+GOLD.forEach(function(g){var ok=g.e<0.2;var tr=document.createElement('tr');tr.innerHTML='<td>'+g.ds+'</td><td class="r mut">'+g.n+'</td><td class="r">'+g.t+'</td><td class="r">'+g.r+'</td><td class="r '+(ok?'ok':'bad')+'">'+g.e+'</td>';document.getElementById('gstab').appendChild(tr);});
+CR.forEach(function(c){var tr=document.createElement('tr');tr.innerHTML='<td>'+c.arm+'</td><td class="r">'+c.aj+'</td><td class="r mut">'+c.nv+'</td><td class="r ok">'+c.err+'</td>';document.getElementById('crtab').appendChild(tr);});
+
+// scatter: true vs recon HR (log-log)
+(function(){var s=document.getElementById('scatter'),W=460,H=360,p=44;var lo=Math.log(0.15),hi=Math.log(8);
+ var X=v=>p+(Math.log(v)-lo)/(hi-lo)*(W-p-12),Y=v=>H-p-(Math.log(v)-lo)/(hi-lo)*(H-p-12);
+ L(s,X(0.15),Y(0.15),X(8),Y(8),'#30363d',1.5); // diagonal = perfect
+ [0.25,0.5,1,2,5].forEach(function(v){L(s,X(v),H-p,X(v),12,'#1b2129',1);L(s,p,Y(v),W-12,Y(v),'#1b2129',1);T(s,X(v),H-p+16,v,'#8b949e','middle',10);T(s,p-6,Y(v)+3,v,'#8b949e','end',10);});
+ T(s,(W+p)/2,H-6,'true HR','#8b949e','middle',11);T(s,14,20,'reconstructed HR','#8b949e','start',11);
+ // colour: grey=small trial (<100/arm); blue=within 20%; amber=worse
+ GOLD.forEach(function(g){var c=g.s?'#6e7681':(g.e<0.182?'#58a6ff':'#d29922');C(s,X(g.t),Y(g.r),4,c);});
+ T(s,W-12,24,'● ≥100/arm  ● <100/arm','#8b949e','end',10);
+})();
+// sensitivity line: K vs HR fold-error
+(function(){var s=document.getElementById('sens'),W=460,H=360,p=46;var xs=SENS.map(d=>d.K),ymin=1.0,ymax=1.4;
+ var X=k=>p+(k-3)/(20-3)*(W-p-14),Y=f=>H-p-(f-ymin)/(ymax-ymin)*(H-p-16);
+ [1.0,1.1,1.2,1.3,1.4].forEach(function(v){L(s,p,Y(v),W-14,Y(v),'#1b2129',1);T(s,p-6,Y(v)+3,v.toFixed(1),'#8b949e','end',10);});
+ [3,5,8,12,20].forEach(function(k){T(s,X(k),H-p+16,k,'#8b949e','middle',10);});
+ T(s,(W+p)/2,H-6,'posted KM timepoints (K)','#8b949e','middle',11);T(s,14,20,'HR fold-error','#8b949e','start',11);
+ var d='';SENS.forEach(function(pt,i){d+=(i?' L ':'M ')+X(pt.K)+' '+Y(pt.f);});var pth=el('path');pth.setAttribute('d',d);pth.setAttribute('fill','none');pth.setAttribute('stroke','#58a6ff');pth.setAttribute('stroke-width',2);s.appendChild(pth);
+ SENS.forEach(function(pt){C(s,X(pt.K),Y(pt.f),3.5,'#58a6ff');});
+ L(s,X(5),12,X(5),H-p,'#3fb95055',1);T(s,X(5)+4,24,'plateau ≥5','#3fb950','start',10);
+})();
+// forest: HR CI vs true HR (log scale)
+(function(){var s=document.getElementById('forest'),W=920,H=360,padL=110,padR=30;var lo=Math.log(0.2),hi=Math.log(20);
+ var X=v=>padL+(Math.log(v)-lo)/(hi-lo)*(W-padL-padR);
+ [0.25,0.5,1,2,5,10,20].forEach(function(v){L(s,X(v),20,X(v),H-24,'#1b2129',1);T(s,X(v),H-8,v,'#8b949e','middle',10);});
+ L(s,X(1),20,X(1),H-24,'#30363d',1);
+ var rowH=(H-50)/UNC.length;
+ UNC.forEach(function(u,i){var y=34+i*rowH;var cov=u.t>=u.lo&&u.t<=u.hi;
+   T(s,8,y+3,u.ds,cov?'#e6edf3':'#f85149','start',11);
+   L(s,X(u.lo),y,X(u.hi),y,'#58a6ff',3); // CI bar
+   L(s,X(u.lo),y-4,X(u.lo),y+4,'#58a6ff',2);L(s,X(u.hi),y-4,X(u.hi),y+4,'#58a6ff',2);
+   C(s,X(u.t),y,4,cov?'#3fb950':'#f85149'); // true HR: green=covered, red=miss
+ });
+ T(s,W-padR,16,'● covered  ● miss (bfeed)  — 95% CI','#8b949e','end',11);
+})();
+
+// ---- coverage census, head-to-head, noise sweep (from census_full_aact.py / headtohead.js / noise_sweep.js) ----
+var CENSUS={universe:76067,nar:0,strict:288,broad:514,reliableK6:174,
+  hist:[['3',185],['4',96],['5',59],['6',45],['7',25],['8',25],['9',15],['10',10],['11',9],['12+',45]]};
+var H2H={eqReg:0.148,eqDig:0.139,eqWin:'17/25',realReg:0.148,realDig:0.041,realWin:'4/25'};
+// rows: [sigma_pp, registry_exact, digitized_equalK, digitized_K25]
+var NOISE=[[0,0.1478,0.1478,0.0559],[0.5,0.1478,0.146,0.0538],[1,0.1478,0.1388,0.0406],
+  [2,0.1478,0.1683,0.0624],[3,0.1478,0.1937,0.0384],[5,0.1478,0.1469,0.0987]];
+
+function R(s,x,y,w,h,c){var e=el('rect');e.setAttribute('x',x);e.setAttribute('y',y);e.setAttribute('width',Math.max(0,w));e.setAttribute('height',Math.max(0,h));e.setAttribute('fill',c);s.appendChild(e);}
+
+// census: anchor-density histogram, K>=6 shaded as "reliable"
+(function(){var s=document.getElementById('census'),W=460,H=300,p=40;var bars=CENSUS.hist;
+ var maxC=Math.max.apply(null,bars.map(function(b){return b[1];}));
+ var bw=(W-p-14)/bars.length;var Y=function(c){return H-p-c/maxC*(H-p-20);};
+ // shade reliable region (K>=6 => index>=3)
+ var sx=p+3*bw;R(s,sx,16,W-14-sx,H-p-16,'#3fb95014');
+ T(s,sx+4,28,'reliable (≥6 timepoints)','#3fb950','start',10);
+ [0,Math.round(maxC/2),maxC].forEach(function(v){L(s,p,Y(v),W-14,Y(v),'#1b2129',1);T(s,p-6,Y(v)+3,v,'#8b949e','end',10);});
+ bars.forEach(function(b,i){var x=p+i*bw+bw*0.15,h=H-p-Y(b[1]);var c=i>=3?'#3fb950':'#58a6ff';
+   R(s,x,Y(b[1]),bw*0.7,h,c);T(s,x+bw*0.35,H-p+15,b[0],'#8b949e','middle',10);
+   if(b[1]>=20)T(s,x+bw*0.35,Y(b[1])-4,b[1],'#8b949e','middle',9);});
+ T(s,(W+p)/2,H-6,'posted KM timepoints (K)','#8b949e','middle',11);
+ T(s,14,12,'trials','#8b949e','start',11);
+})();
+// census stat callouts (HTML)
+(function(){var d=document.getElementById('censusStats');
+ function row(big,lab,col){return '<div style="margin:0 0 12px"><div style="font-size:26px;font-weight:700;color:'+(col||'#e6edf3')+'">'+big+'</div><div class="mut" style="font-size:12px">'+lab+'</div></div>';}
+ d.innerHTML=row('76,067','trials with posted results','#e6edf3')
+   +row('0','structured number-at-risk rows (exact)','#f85149')
+   +row('288–605','reconstructable KM curve (0.4–0.8%)','#58a6ff')
+   +row('~34%','of curve-posters reach ≥6 timepoints','#d29922');
+})();
+// head-to-head grouped bars: equal-density vs realistic, registry vs digitized
+(function(){var s=document.getElementById('h2h'),W=460,H=300,p=44;var ymax=0.20;
+ var groups=[{lab:'equal density (K=8)',reg:H2H.eqReg,dig:H2H.eqDig,win:H2H.eqWin},
+             {lab:'realistic (8 vs 25)',reg:H2H.realReg,dig:H2H.realDig,win:H2H.realWin}];
+ var Y=function(v){return H-p-v/ymax*(H-p-26);};
+ [0,0.05,0.1,0.15,0.2].forEach(function(v){L(s,p,Y(v),W-14,Y(v),'#1b2129',1);T(s,p-6,Y(v)+3,v.toFixed(2),'#8b949e','end',10);});
+ var gw=(W-p-14)/groups.length;
+ groups.forEach(function(g,i){var gx=p+i*gw;var bw=gw*0.28;
+   R(s,gx+gw*0.12,Y(g.reg),bw,H-p-Y(g.reg),'#58a6ff');
+   R(s,gx+gw*0.5,Y(g.dig),bw,H-p-Y(g.dig),'#f778ba');
+   T(s,gx+gw*0.12+bw/2,Y(g.reg)-4,g.reg.toFixed(3),'#8b949e','middle',9);
+   T(s,gx+gw*0.5+bw/2,Y(g.dig)-4,g.dig.toFixed(3),'#8b949e','middle',9);
+   T(s,gx+gw*0.4,H-p+15,g.lab,'#8b949e','middle',10);
+   T(s,gx+gw*0.4,H-p+28,'registry wins '+g.win,'#6e7681','middle',9);});
+ T(s,14,12,'median |log HR| error','#8b949e','start',11);
+ R(s,W-150,18,10,10,'#58a6ff');T(s,W-135,27,'registry (exact)','#8b949e','start',10);
+ R(s,W-150,32,10,10,'#f778ba');T(s,W-135,41,'digitized (noisy)','#8b949e','start',10);
+})();
+// noise sweep: 3 lines vs sigma
+(function(){var s=document.getElementById('noise'),W=460,H=300,p=46;var ymax=0.22;
+ var xs=NOISE.map(function(r){return r[0];});var xmax=Math.max.apply(null,xs);
+ var X=function(x){return p+x/xmax*(W-p-16);},Y=function(v){return H-p-v/ymax*(H-p-22);};
+ [0,0.05,0.1,0.15,0.2].forEach(function(v){L(s,p,Y(v),W-16,Y(v),'#1b2129',1);T(s,p-6,Y(v)+3,v.toFixed(2),'#8b949e','end',10);});
+ xs.forEach(function(x){T(s,X(x),H-p+15,x,'#8b949e','middle',10);});
+ T(s,(W+p)/2,H-6,'digitization noise σ (survival, pp)','#8b949e','middle',11);
+ T(s,14,12,'median |log HR| error','#8b949e','start',11);
+ function line(idx,col,lab,ly){var d='';NOISE.forEach(function(r,i){d+=(i?' L ':'M ')+X(r[0])+' '+Y(r[idx]);});
+   var pth=el('path');pth.setAttribute('d',d);pth.setAttribute('fill','none');pth.setAttribute('stroke',col);pth.setAttribute('stroke-width',2);s.appendChild(pth);
+   NOISE.forEach(function(r){C(s,X(r[0]),Y(r[idx]),3,col);});
+   R(s,W-160,ly,10,3,col);T(s,W-145,ly+5,lab,'#8b949e','start',10);}
+ line(1,'#3fb950','registry exact',18);
+ line(2,'#f778ba','digitized K=8',32);
+ line(3,'#d29922','digitized K=25',46);
+})();
+// real pixel pipeline (kmcurve): median HR fold-error, curve-only vs censoring-informed (+at-risk)
+(function(){var s=document.getElementById('realpipe'),W=460,H=280,p=46;var ymax=2.0;
+ var bars=[['curve-only\\n(no at-risk)',1.30,'#f85149'],['censoring-informed\\n(+ at-risk table)',1.09,'#3fb950']];
+ var Y=function(v){return H-p-(Math.min(v,ymax)-1)/(ymax-1)*(H-p-30);};
+ [1.0,1.25,1.5,1.75,2.0].forEach(function(v){L(s,p,Y(v),W-14,Y(v),'#1b2129',1);T(s,p-6,Y(v)+3,v.toFixed(2),'#8b949e','end',10);});
+ var gw=(W-p-14)/bars.length;
+ bars.forEach(function(b,i){var gx=p+i*gw;R(s,gx+gw*0.22,Y(b[1]),gw*0.56,H-p-Y(b[1]),b[2]);
+   T(s,gx+gw*0.5,Y(b[1])-5,b[1].toFixed(2),'#e6edf3','middle',12);
+   b[0].split('\\n').forEach(function(ln,j){T(s,gx+gw*0.5,H-p+15+j*12,ln,'#8b949e','middle',10);});});
+ T(s,14,12,'median HR fold-error','#8b949e','start',11);
+ T(s,W-14,12,'curve-only p90 = 18.7× (off chart)','#f85149','end',9);
+})();
+// production: real AACT trials, registry HR (x) vs reconstructed HR (y). [regHR, reconHR, isGold]
+var PROD=[[0.88,1,1],[1.06,0.55,0],[0.764,0.827,0],[0.97,1,0],[0.348,0.31,0],[0.963,0.855,0],[1.064,1,0],[0.3,0.401,0],[0.75,0.845,0],[0.952,0.959,1],[0.4,0.477,0],[0.87,1,0],[0.58,1,0],[2.294,2.377,0],[0.94,1,0],[0.57,1,0],[0.93,1,0],[1.073,0.904,0],[0.48,0.577,0],[0.6,0.536,0],[1.04,1,0],[0.96,1,1],[0.24,0.267,0],[0.14,0.151,0],[0.52,0.528,0],[1.2,1,0],[0.6,0.597,0],[0.5,0.637,0],[0.448,0.219,0]];
+(function(){var s=document.getElementById('prod'),W=460,H=320,p=44;var lo=Math.log(0.12),hi=Math.log(3);
+ var X=function(v){return p+(Math.log(v)-lo)/(hi-lo)*(W-p-12);},Y=function(v){return H-p-(Math.log(v)-lo)/(hi-lo)*(H-p-14);};
+ L(s,X(0.12),Y(0.12),X(3),Y(3),'#30363d',1.5);                     // diagonal = registry-recon match
+ L(s,X(0.12),Y(1),X(3),Y(1),'#d2992233',1);T(s,X(0.13),Y(1)-3,'recon≈1 (curve-only attenuation)','#d29922','start',9);
+ [0.2,0.5,1,2].forEach(function(v){L(s,X(v),H-p,X(v),14,'#1b2129',1);L(s,p,Y(v),W-12,Y(v),'#1b2129',1);T(s,X(v),H-p+15,v,'#8b949e','middle',10);T(s,p-6,Y(v)+3,v,'#8b949e','end',10);});
+ T(s,(W+p)/2,H-5,'registry-reported HR','#8b949e','middle',11);T(s,14,12,'reconstructed HR','#8b949e','start',11);
+ PROD.forEach(function(d){C(s,X(d[0]),Y(d[1]),4,d[2]?'#3fb950':'#58a6ff');});
+ T(s,W-12,24,'● gold  ● silver','#8b949e','end',10);
+})();
+// IPD-MA fidelity: pooled HR with 95% CI (thick) and 95% PI (thin), true vs reconstructed
+// [label, HR, CIlo, CIhi, PIlo, PIhi, colour]
+var META=[['true IPD',2.50,1.89,3.30,1.03,6.04,'#3fb950'],['QP-reconstructed',2.64,1.91,3.65,0.95,7.40,'#58a6ff']];
+(function(){var s=document.getElementById('meta'),W=920,H=200,padL=150,padR=40;var lo=Math.log(0.8),hi=Math.log(8);
+ var X=function(v){return padL+(Math.log(v)-lo)/(hi-lo)*(W-padL-padR);};
+ [1,2,3,5,8].forEach(function(v){L(s,X(v),24,X(v),H-26,'#1b2129',1);T(s,X(v),H-10,v,'#8b949e','middle',11);});
+ L(s,X(1),24,X(1),H-26,'#30363d',1);T(s,X(1)+4,20,'no effect','#8b949e','start',9);
+ META.forEach(function(d,i){var y=58+i*60;
+   T(s,10,y+4,d[0],d[6],'start',13);
+   L(s,X(d[4]),y,X(d[5]),y,d[6],1.5);L(s,X(d[4]),y-5,X(d[4]),y+5,d[6],1.5);L(s,X(d[5]),y-5,X(d[5]),y+5,d[6],1.5); // PI whisker
+   L(s,X(d[2]),y,X(d[3]),y,d[6],5);                                                                               // CI bar
+   var dx=X(d[1]);[[dx-7,y],[dx,y-7],[dx+7,y],[dx,y+7]].forEach(function(pt,j){var ln=el('line');var nx=[[dx,y-7],[dx+7,y],[dx,y+7],[dx-7,y]][j];ln.setAttribute('x1',pt[0]);ln.setAttribute('y1',pt[1]);ln.setAttribute('x2',nx[0]);ln.setAttribute('y2',nx[1]);ln.setAttribute('stroke',d[6]);ln.setAttribute('stroke-width',2);s.appendChild(ln);}); // diamond
+   T(s,X(d[3])+10,y+4,'HR '+d[1].toFixed(2)+'  CI ['+d[2]+', '+d[3]+']  PI ['+d[4]+', '+d[5]+']','#8b949e','start',10);});
+ T(s,padL,16,'pooled hazard ratio (log scale) — thick = 95% CI, thin = 95% PI','#8b949e','start',10);
+})();
+(function(){var d=document.getElementById('prodStats');
+ function row(big,lab,col){return '<div style="margin:0 0 12px"><div style="font-size:26px;font-weight:700;color:'+(col||'#e6edf3')+'">'+big+'</div><div class="mut" style="font-size:12px">'+lab+'</div></div>';}
+ d.innerHTML=row('250','real AACT trials reconstructed','#e6edf3')
+   +row('1.13','median fold vs registry HR (30 with HR)','#58a6ff')
+   +row('27%','post a total-event count (QP-eligible)','#d29922')
+   +row('23 / 227','gold / silver self-audit badges','#8b949e');
+})();
+(function(){var d=document.getElementById('realpipeStats');
+ function row(big,lab,col){return '<div style="margin:0 0 12px"><div style="font-size:26px;font-weight:700;color:'+(col||'#e6edf3')+'">'+big+'</div><div class="mut" style="font-size:12px">'+lab+'</div></div>';}
+ d.innerHTML=row('1.30 → 1.09','median fold: real pixels, +at-risk table','#3fb950')
+   +row('2/10 → 9/10','within 20% (the at-risk table is the lever)','#58a6ff')
+   +row('18.7× → 1.5×','p90 fold-error collapses with at-risk','#d29922')
+   +row('real raster','kmcurve extractor, not a noise model','#8b949e');
+})();
+// TCGA stage cohorts: HR fold-error, curve-only vs censoring-informed (Titman QP). [label,curve,QP]
+var CBIO=[['luad',1.02,1.01],['skcm',1.02,1.09],['lusc',1.04,1.01],['meso',1.21,1.13],['lihc',1.24,1.05],
+  ['stad',1.33,1.05],['esca',1.34,1.00],['kirc',1.56,1.06],['hnsc',1.60,1.06],['brca',1.63,1.02],
+  ['blca',1.64,1.02],['acc',1.68,1.34],['coadread',1.83,1.05],['kirp',2.41,2.54]];
+(function(){var s=document.getElementById('cbio'),W=460,H=300,p=44;var ymax=2.6;
+ var Y=function(v){return H-p-(Math.min(v,ymax)-1)/(ymax-1)*(H-p-26);}; // bars measure fold above 1.0
+ [1.0,1.5,2.0,2.5].forEach(function(v){L(s,p,Y(v),W-14,Y(v),'#1b2129',1);T(s,p-6,Y(v)+3,v.toFixed(1),'#8b949e','end',10);});
+ var gw=(W-p-14)/CBIO.length;
+ CBIO.forEach(function(d,i){var gx=p+i*gw;var bw=gw*0.32;
+   R(s,gx+gw*0.10,Y(d[1]),bw,H-p-Y(d[1]),'#f778ba'); // curve-only
+   R(s,gx+gw*0.50,Y(d[2]),bw,H-p-Y(d[2]),'#3fb950'); // censoring-informed
+   T(s,gx+gw*0.42,H-p+14,d[0],'#8b949e','middle',9);});
+ T(s,14,12,'HR fold-error (1.0 = perfect)','#8b949e','start',11);
+ R(s,W-150,18,10,10,'#f778ba');T(s,W-135,27,'curve-only','#8b949e','start',10);
+ R(s,W-150,32,10,10,'#3fb950');T(s,W-135,41,'censoring-informed','#8b949e','start',10);
+})();
+(function(){var d=document.getElementById('cbioStats');
+ function row(big,lab,col){return '<div style="margin:0 0 12px"><div style="font-size:26px;font-weight:700;color:'+(col||'#e6edf3')+'">'+big+'</div><div class="mut" style="font-size:12px">'+lab+'</div></div>';}
+ d.innerHTML=row('12','real TCGA cohorts (open API)','#e6edf3')
+   +row('1.56 → 1.05','median fold: curve-only → Titman-QP censoring-informed','#3fb950')
+   +row('8/8','≥100/arm TCGA cohorts within 20% (QP)','#58a6ff')
+   +row('1.6–7.6','true HR range (strong, heavily censored)','#8b949e');
+})();
+</script>
+</body>
+</html>

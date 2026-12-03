@@ -1,0 +1,35 @@
+{
+  "title": "Restricted mean survival time meta-analysis in the browser: validation against the R packages metafor and survRM2",
+  "creators": [
+    {
+      "name": "Ahmad, Mahmood"
+    }
+  ],
+  "version": "1.0.0",
+  "license": "MIT",
+  "upload_type": "software",
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mahmood726-cyber/allmeta",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/mahmood726-cyber/rmst-meta",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    },
+    {
+      "identifier": "<ALLMETA_RELEASE>",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.1093/oncolo/oyag175",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ],
+  "description": "Validation of two browser pages that pool restricted mean survival time (RMST) differences at a stated horizon tau* (allmeta rmst-ma, scope A; rmst-meta dashboard, scope B) against R 4.6.0 metafor 5.2-1 and survRM2 1.0-4, on a pre-registered corpus of 10 R survival datasets (20 inputs, 58 trial rows) and a CC BY worked example (12-month RMST, 6 metastatic colorectal cancer trials). Scope A original 4142/4484, fixed 4484/4484; scope B original 2159/2912, fixed 2910/2912 checks pass; planted defects 3/3 rejected. The next allmeta release (pending): <ALLMETA_RELEASE>; DOI <ALLMETA_RELEASE_DOI>."
+}

@@ -1,0 +1,9 @@
+Uncertainty calibration across nominal levels (17 datasets, M=400):
+  nominal  empirical  (covered/n)
+     50%      82.4%    14/17
+     80%      88.2%    15/17
+     90%      94.1%    16/17
+     95%      94.1%    16/17
+  mean |empirical − nominal| = 11.4 pp (miscalibrated)
+
+--- stderr ---

@@ -1,0 +1,11 @@
+{
+  "title": "Trial-level surrogate endpoint validation in the browser: validation archive (surrogate-reproducible)",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "Pre-registered validation of the allmeta surrogate-validation web page (weighted trial-level regression, R2, leave-one-out, adjusted R2 rule, surrogate threshold point) against metafor 5.2.1, Surrogate 3.4.3 and closed forms. Validated source: <ALLMETA_RELEASE> (<ALLMETA_RELEASE_DOI>).",
+  "creators": [ {"name": "Ahmad, Mahmood"} ],
+  "related_identifiers": [
+    {"identifier": "<ALLMETA_RELEASE_DOI>", "relation": "isSupplementTo", "scheme": "doi"}
+  ]
+}

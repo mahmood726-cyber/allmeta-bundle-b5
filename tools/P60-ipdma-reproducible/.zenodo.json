@@ -1,0 +1,18 @@
+{
+  "title": "One-stage and two-stage IPD meta-analysis in the browser: validation archive (ipdma-reproducible)",
+  "version": "<RELEASE_VERSION>",
+  "upload_type": "software",
+  "license": "MIT",
+  "description": "Validation archive for the IPD Meta-Analysis Pro web page: the page's own engine run in Node on a simulated IPD corpus and compared with R (metafor, survival, lme4, an independent PQL reference). Pre-registered gate, planted defects, original and corrected page counts.",
+  "creators": [
+    { "name": "Ahmad, Mahmood" },
+    { "name": "Ahmed, Sheheryaar" },
+    { "name": "Adekunte, Fiyinfoluwa" },
+    { "name": "Mirera, Idah Mokeira" },
+    { "name": "Woo, Andrew" }
+  ],
+  "related_identifiers": [
+    { "identifier": "<RELEASE_ALLMETA_DOI>", "relation": "isSupplementTo", "scheme": "doi" }
+  ],
+  "publication_date": "<RELEASE_DATE>"
+}

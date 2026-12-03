@@ -1,0 +1,1128 @@
+[
+  {
+    "ds": "gbsg",
+    "label": "GBSG breast cancer (recurrence-free survival, hormonal Rx)",
+    "n_exp": 246,
+    "n_ctl": 440,
+    "true_HR": 0.695,
+    "true_median_exp": 2017.6,
+    "true_median_ctl": 1527.9,
+    "true_RMST_diff": 199.2,
+    "curve_only": {
+      "HR": 0.686,
+      "HR_logerr": 0.013,
+      "median_exp_pcterr": 5.9,
+      "RMSTdiff": 199
+    },
+    "censoring_informed": {
+      "HR": 0.712,
+      "HR_logerr": 0.024,
+      "median_exp_pcterr": 3.9,
+      "RMSTdiff": 205.9
+    }
+  },
+  {
+    "ds": "veteran",
+    "label": "Veterans lung cancer (overall survival, treatment)",
+    "n_exp": 68,
+    "n_ctl": 69,
+    "true_HR": 1.016,
+    "true_median_exp": 52,
+    "true_median_ctl": 100.4,
+    "true_RMST_diff": -0.7,
+    "curve_only": {
+      "HR": 0.755,
+      "HR_logerr": 0.297,
+      "median_exp_pcterr": 58.3,
+      "RMSTdiff": 31.2
+    },
+    "censoring_informed": {
+      "HR": 0.919,
+      "HR_logerr": 0.1,
+      "median_exp_pcterr": 56,
+      "RMSTdiff": 10.4
+    }
+  },
+  {
+    "ds": "rotterdam",
+    "label": "Rotterdam breast cancer (overall survival, hormonal Rx)",
+    "n_exp": 339,
+    "n_ctl": 2500,
+    "true_HR": 1.495,
+    "true_median_exp": 2863.7,
+    "true_median_ctl": 4063.1,
+    "true_RMST_diff": -550.7,
+    "curve_only": {
+      "HR": 1.287,
+      "HR_logerr": 0.15,
+      "median_exp_pcterr": 2.4,
+      "RMSTdiff": -536.7
+    },
+    "censoring_informed": {
+      "HR": 1.315,
+      "HR_logerr": 0.129,
+      "median_exp_pcterr": 3.1,
+      "RMSTdiff": -528.4
+    }
+  },
+  {
+    "ds": "pbc",
+    "label": "PBC primary biliary cirrhosis (OS, D-penicillamine vs placebo)",
+    "n_exp": 154,
+    "n_ctl": 158,
+    "true_HR": 0.944,
+    "true_median_exp": 3422.8,
+    "true_median_ctl": 3240.1,
+    "true_RMST_diff": 39.5,
+    "curve_only": {
+      "HR": 1.117,
+      "HR_logerr": 0.168,
+      "median_exp_pcterr": 3.4,
+      "RMSTdiff": 76.8
+    },
+    "censoring_informed": {
+      "HR": 0.906,
+      "HR_logerr": 0.042,
+      "median_exp_pcterr": 2.7,
+      "RMSTdiff": 89.4
+    }
+  },
+  {
+    "ds": "diabetic",
+    "label": "Diabetic retinopathy (time to vision loss, laser vs control)",
+    "n_exp": 197,
+    "n_ctl": 197,
+    "true_HR": 0.46,
+    "true_median_exp": null,
+    "true_median_ctl": 43.6,
+    "true_RMST_diff": 12.2,
+    "curve_only": {
+      "HR": 0.412,
+      "HR_logerr": 0.11,
+      "median_exp_pcterr": null,
+      "RMSTdiff": 10.7
+    },
+    "censoring_informed": {
+      "HR": 0.45,
+      "HR_logerr": 0.023,
+      "median_exp_pcterr": null,
+      "RMSTdiff": 12.2
+    }
+  },
+  {
+    "ds": "nwtco",
+    "label": "NWTSG Wilms tumour (relapse, histology group)",
+    "n_exp": 459,
+    "n_ctl": 2500,
+    "true_HR": 5.115,
+    "true_median_exp": null,
+    "true_median_ctl": null,
+    "true_RMST_diff": -1698.4,
+    "curve_only": {
+      "HR": 5.184,
+      "HR_logerr": 0.013,
+      "median_exp_pcterr": null,
+      "RMSTdiff": -1534.4
+    },
+    "censoring_informed": {
+      "HR": 4.922,
+      "HR_logerr": 0.038,
+      "median_exp_pcterr": null,
+      "RMSTdiff": -1651.2
+    }
+  },
+  {
+    "ds": "myeloid",
+    "label": "Myeloid AML RCT (overall survival, trt A vs B)",
+    "n_exp": 329,
+    "n_ctl": 317,
+    "true_HR": 0.708,
+    "true_median_exp": 2280,
+    "true_median_ctl": 701.2,
+    "true_RMST_diff": 222.1,
+    "curve_only": {
+      "HR": 0.639,
+      "HR_logerr": 0.103,
+      "median_exp_pcterr": 9.7,
+      "RMSTdiff": 210.1
+    },
+    "censoring_informed": {
+      "HR": 0.727,
+      "HR_logerr": 0.027,
+      "median_exp_pcterr": 5.4,
+      "RMSTdiff": 227.3
+    }
+  },
+  {
+    "ds": "kidtran",
+    "label": "Kidney transplant (graft survival, by sex)",
+    "n_exp": 339,
+    "n_ctl": 524,
+    "true_HR": 0.907,
+    "true_median_exp": null,
+    "true_median_ctl": null,
+    "true_RMST_diff": 44.2,
+    "curve_only": {
+      "HR": 1.046,
+      "HR_logerr": 0.142,
+      "median_exp_pcterr": null,
+      "RMSTdiff": 50.6
+    },
+    "censoring_informed": {
+      "HR": 0.861,
+      "HR_logerr": 0.052,
+      "median_exp_pcterr": null,
+      "RMSTdiff": 53.2
+    }
+  },
+  {
+    "ds": "udca2",
+    "label": "UDCA in PBC RCT (progression, UDCA vs placebo)",
+    "n_exp": 680,
+    "n_ctl": 672,
+    "true_HR": 0.445,
+    "true_median_exp": null,
+    "true_median_ctl": null,
+    "true_RMST_diff": 69.9,
+    "curve_only": {
+      "HR": 0.415,
+      "HR_logerr": 0.071,
+      "median_exp_pcterr": null,
+      "RMSTdiff": 59.1
+    },
+    "censoring_informed": {
+      "HR": 0.417,
+      "HR_logerr": 0.066,
+      "median_exp_pcterr": null,
+      "RMSTdiff": 69
+    }
+  },
+  {
+    "ds": "retinopathy",
+    "label": "Diabetic retinopathy (laser, time to vision loss)",
+    "n_exp": 197,
+    "n_ctl": 197,
+    "true_HR": 0.46,
+    "true_median_exp": null,
+    "true_median_ctl": 43.6,
+    "true_RMST_diff": 12.2,
+    "curve_only": {
+      "HR": 0.412,
+      "HR_logerr": 0.11,
+      "median_exp_pcterr": null,
+      "RMSTdiff": 10.7
+    },
+    "censoring_informed": {
+      "HR": 0.45,
+      "HR_logerr": 0.023,
+      "median_exp_pcterr": null,
+      "RMSTdiff": 12.2
+    }
+  },
+  {
+    "ds": "mgus2",
+    "label": "MGUS cohort (death, by sex)",
+    "n_exp": 753,
+    "n_ctl": 631,
+    "true_HR": 1.223,
+    "true_median_exp": 87.7,
+    "true_median_ctl": 107.7,
+    "true_RMST_diff": -19.8,
+    "curve_only": {
+      "HR": 0.975,
+      "HR_logerr": 0.226,
+      "median_exp_pcterr": 0.2,
+      "RMSTdiff": -15.3
+    },
+    "censoring_informed": {
+      "HR": 1.202,
+      "HR_logerr": 0.017,
+      "median_exp_pcterr": 0.2,
+      "RMSTdiff": -20.6
+    }
+  },
+  {
+    "ds": "flchain",
+    "label": "Free light chain cohort (death, by sex)",
+    "n_exp": 2500,
+    "n_ctl": 2500,
+    "true_HR": 1.1,
+    "true_median_exp": null,
+    "true_median_ctl": null,
+    "true_RMST_diff": -58.7,
+    "curve_only": {
+      "HR": 0.955,
+      "HR_logerr": 0.141,
+      "median_exp_pcterr": null,
+      "RMSTdiff": -49.5
+    },
+    "censoring_informed": {
+      "HR": 1.096,
+      "HR_logerr": 0.004,
+      "median_exp_pcterr": null,
+      "RMSTdiff": -56.6
+    }
+  },
+  {
+    "ds": "nafld1",
+    "label": "NAFLD cohort (death, by sex)",
+    "n_exp": 2500,
+    "n_ctl": 2500,
+    "true_HR": 1.05,
+    "true_median_exp": null,
+    "true_median_ctl": null,
+    "true_RMST_diff": 20.5,
+    "curve_only": {
+      "HR": 0.999,
+      "HR_logerr": 0.05,
+      "median_exp_pcterr": null,
+      "RMSTdiff": 19
+    },
+    "censoring_informed": {
+      "HR": 1.015,
+      "HR_logerr": 0.034,
+      "median_exp_pcterr": null,
+      "RMSTdiff": -40
+    }
+  },
+  {
+    "ds": "prostateSurvival",
+    "label": "Prostate cancer (cancer death, grade)",
+    "n_exp": 2500,
+    "n_ctl": 2500,
+    "true_HR": 5.485,
+    "true_median_exp": null,
+    "true_median_ctl": null,
+    "true_RMST_diff": -15.3,
+    "curve_only": {
+      "HR": 5.168,
+      "HR_logerr": 0.06,
+      "median_exp_pcterr": null,
+      "RMSTdiff": -13.6
+    },
+    "censoring_informed": {
+      "HR": 5.755,
+      "HR_logerr": 0.048,
+      "median_exp_pcterr": null,
+      "RMSTdiff": -14.9
+    }
+  },
+  {
+    "ds": "bmt",
+    "label": "Bone marrow transplant (DFS, risk group)",
+    "n_exp": 45,
+    "n_ctl": 38,
+    "true_HR": 1.491,
+    "true_median_exp": 175.5,
+    "true_median_ctl": 410.7,
+    "true_RMST_diff": -221,
+    "curve_only": {
+      "HR": 1.008,
+      "HR_logerr": 0.391,
+      "median_exp_pcterr": 54.6,
+      "RMSTdiff": -137
+    },
+    "censoring_informed": {
+      "HR": 1.331,
+      "HR_logerr": 0.113,
+      "median_exp_pcterr": 51.2,
+      "RMSTdiff": -184.9
+    }
+  },
+  {
+    "ds": "melanoma",
+    "label": "Melanoma (cancer death, ulceration)",
+    "n_exp": 90,
+    "n_ctl": 115,
+    "true_HR": 4.357,
+    "true_median_exp": 2688.7,
+    "true_median_ctl": null,
+    "true_RMST_diff": -1081.2,
+    "curve_only": {
+      "HR": 3.986,
+      "HR_logerr": 0.089,
+      "median_exp_pcterr": 0.8,
+      "RMSTdiff": -1018.2
+    },
+    "censoring_informed": {
+      "HR": 4.639,
+      "HR_logerr": 0.063,
+      "median_exp_pcterr": 0.7,
+      "RMSTdiff": -1106.1
+    }
+  },
+  {
+    "ds": "pharmacoSmoking",
+    "label": "Smoking-cessation RCT (time to relapse)",
+    "n_exp": 56,
+    "n_ctl": 57,
+    "true_HR": 1.795,
+    "true_median_exp": 28,
+    "true_median_ctl": 92.5,
+    "true_RMST_diff": -31.4,
+    "curve_only": {
+      "HR": 1.641,
+      "HR_logerr": 0.089,
+      "median_exp_pcterr": 28.7,
+      "RMSTdiff": -28
+    },
+    "censoring_informed": {
+      "HR": 1.746,
+      "HR_logerr": 0.028,
+      "median_exp_pcterr": 22.2,
+      "RMSTdiff": -30.2
+    }
+  },
+  {
+    "ds": "gehan",
+    "label": "Gehan leukemia RCT (remission, 6-MP vs control)",
+    "n_exp": 21,
+    "n_ctl": 21,
+    "true_HR": 0.221,
+    "true_median_exp": 22.4,
+    "true_median_ctl": 6.1,
+    "true_RMST_diff": 8.1,
+    "curve_only": {
+      "HR": 0.201,
+      "HR_logerr": 0.094,
+      "median_exp_pcterr": 2.7,
+      "RMSTdiff": 7.7
+    },
+    "censoring_informed": {
+      "HR": 0.24,
+      "HR_logerr": 0.081,
+      "median_exp_pcterr": 1.5,
+      "RMSTdiff": 7.9
+    }
+  },
+  {
+    "ds": "tongue",
+    "label": "Tongue cancer (death, ploidy)",
+    "n_exp": 28,
+    "n_ctl": 52,
+    "true_HR": 1.586,
+    "true_median_exp": 37.6,
+    "true_median_ctl": 91.4,
+    "true_RMST_diff": -31.9,
+    "curve_only": {
+      "HR": 1.926,
+      "HR_logerr": 0.194,
+      "median_exp_pcterr": 45.8,
+      "RMSTdiff": -39.3
+    },
+    "censoring_informed": {
+      "HR": 1.827,
+      "HR_logerr": 0.142,
+      "median_exp_pcterr": 23,
+      "RMSTdiff": -36.9
+    }
+  },
+  {
+    "ds": "cancer",
+    "label": "NCCTG lung cancer (OS, by sex)",
+    "n_exp": 90,
+    "n_ctl": 138,
+    "true_HR": 0.588,
+    "true_median_exp": 403.1,
+    "true_median_ctl": 269.3,
+    "true_RMST_diff": 127.5,
+    "curve_only": {
+      "HR": 0.729,
+      "HR_logerr": 0.214,
+      "median_exp_pcterr": 3.7,
+      "RMSTdiff": 120.6
+    },
+    "censoring_informed": {
+      "HR": 0.58,
+      "HR_logerr": 0.014,
+      "median_exp_pcterr": 1.1,
+      "RMSTdiff": 123.8
+    }
+  },
+  {
+    "ds": "ebmt3",
+    "label": "EBMT transplant (relapse-free survival, T-cell depletion)",
+    "n_exp": 276,
+    "n_ctl": 1928,
+    "true_HR": 1.285,
+    "true_median_exp": 1492.2,
+    "true_median_ctl": 2591.1,
+    "true_RMST_diff": -198.3,
+    "curve_only": {
+      "HR": 1.008,
+      "HR_logerr": 0.243,
+      "median_exp_pcterr": 1.1,
+      "RMSTdiff": -185.5
+    },
+    "censoring_informed": {
+      "HR": 1.236,
+      "HR_logerr": 0.039,
+      "median_exp_pcterr": 5.7,
+      "RMSTdiff": -198.4
+    }
+  },
+  {
+    "ds": "aidssi",
+    "label": "AIDS cohort (time to AIDS, CCR5 genotype)",
+    "n_exp": 65,
+    "n_ctl": 259,
+    "true_HR": 0.291,
+    "true_median_exp": null,
+    "true_median_ctl": 9.6,
+    "true_RMST_diff": 2.3,
+    "curve_only": {
+      "HR": 0.312,
+      "HR_logerr": 0.07,
+      "median_exp_pcterr": null,
+      "RMSTdiff": 2
+    },
+    "censoring_informed": {
+      "HR": 0.268,
+      "HR_logerr": 0.082,
+      "median_exp_pcterr": null,
+      "RMSTdiff": 2.3
+    }
+  },
+  {
+    "ds": "ebmt1",
+    "label": "EBMT transplant (overall survival, risk score)",
+    "n_exp": 167,
+    "n_ctl": 406,
+    "true_HR": 3.966,
+    "true_median_exp": 232.7,
+    "true_median_ctl": null,
+    "true_RMST_diff": -1176.6,
+    "curve_only": {
+      "HR": 5.029,
+      "HR_logerr": 0.237,
+      "median_exp_pcterr": 29.4,
+      "RMSTdiff": -1057.3
+    },
+    "censoring_informed": {
+      "HR": 3.754,
+      "HR_logerr": 0.055,
+      "median_exp_pcterr": 28.6,
+      "RMSTdiff": -1167
+    }
+  },
+  {
+    "ds": "bnct",
+    "error": "too few rows"
+  },
+  {
+    "ds": "cgd_fe",
+    "label": "CGD RCT (time to first serious infection, rIFN-g vs placebo; recurrent→first-event)",
+    "n_exp": 63,
+    "n_ctl": 65,
+    "true_HR": 0.335,
+    "true_median_exp": null,
+    "true_median_ctl": 300.7,
+    "true_RMST_diff": 56.6,
+    "curve_only": {
+      "HR": 0.248,
+      "HR_logerr": 0.3,
+      "median_exp_pcterr": null,
+      "RMSTdiff": 47.3
+    },
+    "censoring_informed": {
+      "HR": 0.263,
+      "HR_logerr": 0.242,
+      "median_exp_pcterr": null,
+      "RMSTdiff": 57.5
+    }
+  },
+  {
+    "ds": "bladder_fe",
+    "label": "Bladder cancer (time to first recurrence, thiotepa vs placebo; recurrent→first-event)",
+    "n_exp": 38,
+    "n_ctl": 47,
+    "true_HR": 0.696,
+    "true_median_exp": 25.8,
+    "true_median_ctl": 14.7,
+    "true_RMST_diff": 6.9,
+    "curve_only": {
+      "HR": 0.677,
+      "HR_logerr": 0.027,
+      "median_exp_pcterr": 8.6,
+      "RMSTdiff": 6.9
+    },
+    "censoring_informed": {
+      "HR": 0.68,
+      "HR_logerr": 0.023,
+      "median_exp_pcterr": 4,
+      "RMSTdiff": 7.3
+    }
+  },
+  {
+    "ds": "alloauto",
+    "label": "Leukemia transplant (DFS, allogeneic vs autologous)",
+    "n_exp": 50,
+    "n_ctl": 51,
+    "true_HR": 0.838,
+    "true_median_exp": null,
+    "true_median_ctl": 16.6,
+    "true_RMST_diff": 3.6,
+    "curve_only": {
+      "HR": 0.678,
+      "HR_logerr": 0.213,
+      "median_exp_pcterr": null,
+      "RMSTdiff": 4.1
+    },
+    "censoring_informed": {
+      "HR": 0.812,
+      "HR_logerr": 0.032,
+      "median_exp_pcterr": null,
+      "RMSTdiff": 4.2
+    }
+  },
+  {
+    "ds": "larynx",
+    "label": "Larynx cancer (death, stage III vs I)",
+    "n_exp": 27,
+    "n_ctl": 33,
+    "true_HR": 1.837,
+    "true_median_exp": 4.9,
+    "true_median_ctl": 6.5,
+    "true_RMST_diff": -1.7,
+    "curve_only": {
+      "HR": 1.711,
+      "HR_logerr": 0.071,
+      "median_exp_pcterr": 1.5,
+      "RMSTdiff": -1.6
+    },
+    "censoring_informed": {
+      "HR": 1.721,
+      "HR_logerr": 0.066,
+      "median_exp_pcterr": 32.3,
+      "RMSTdiff": -1.6
+    }
+  },
+  {
+    "ds": "burn",
+    "label": "Burn RCT (time to staph infection, body cleansing vs routine bathing)",
+    "n_exp": 84,
+    "n_ctl": 70,
+    "true_HR": 0.571,
+    "true_median_exp": null,
+    "true_median_ctl": 46.1,
+    "true_RMST_diff": 11.9,
+    "curve_only": {
+      "HR": 0.466,
+      "HR_logerr": 0.203,
+      "median_exp_pcterr": null,
+      "RMSTdiff": 9.4
+    },
+    "censoring_informed": {
+      "HR": 0.575,
+      "HR_logerr": 0.007,
+      "median_exp_pcterr": null,
+      "RMSTdiff": 12.4
+    }
+  },
+  {
+    "ds": "pneumon",
+    "label": "Infant pneumonia (time to hospitalization, mother smoking)",
+    "n_exp": 838,
+    "n_ctl": 2285,
+    "true_HR": 2.237,
+    "true_median_exp": null,
+    "true_median_ctl": null,
+    "true_RMST_diff": -0.1,
+    "curve_only": {
+      "HR": 2.3,
+      "HR_logerr": 0.028,
+      "median_exp_pcterr": null,
+      "RMSTdiff": -0.1
+    },
+    "censoring_informed": {
+      "HR": 2.232,
+      "HR_logerr": 0.002,
+      "median_exp_pcterr": null,
+      "RMSTdiff": -0.1
+    }
+  },
+  {
+    "ds": "bfeed",
+    "label": "Breastfeeding (time to weaning, mother smoking)",
+    "n_exp": 270,
+    "n_ctl": 657,
+    "true_HR": 1.245,
+    "true_median_exp": 7.7,
+    "true_median_ctl": 11.3,
+    "true_RMST_diff": -3.8,
+    "curve_only": {
+      "HR": 2.179,
+      "HR_logerr": 0.56,
+      "median_exp_pcterr": 26.1,
+      "RMSTdiff": -12.2
+    },
+    "censoring_informed": {
+      "HR": 1.564,
+      "HR_logerr": 0.229,
+      "median_exp_pcterr": 25.7,
+      "RMSTdiff": -7.1
+    }
+  },
+  {
+    "ds": "hepatoCellular",
+    "label": "Hepatocellular carcinoma (OS, vascular invasion)",
+    "n_exp": 41,
+    "n_ctl": 186,
+    "true_HR": 2.18,
+    "true_median_exp": 20.5,
+    "true_median_ctl": null,
+    "true_RMST_diff": -15.6,
+    "curve_only": {
+      "HR": 2.01,
+      "HR_logerr": 0.081,
+      "median_exp_pcterr": 1.1,
+      "RMSTdiff": -14.4
+    },
+    "censoring_informed": {
+      "HR": 1.973,
+      "HR_logerr": 0.1,
+      "median_exp_pcterr": 11.9,
+      "RMSTdiff": -15.2
+    }
+  },
+  {
+    "ds": "cbio_luad",
+    "label": "TCGA lung adeno (OS, late vs early stage)",
+    "n_exp": 105,
+    "n_ctl": 394,
+    "true_HR": 2.65,
+    "true_median_exp": 27,
+    "true_median_ctl": 56.3,
+    "true_RMST_diff": -30,
+    "curve_only": {
+      "HR": 2.702,
+      "HR_logerr": 0.019,
+      "median_exp_pcterr": 0.8,
+      "RMSTdiff": -33.2
+    },
+    "censoring_informed": {
+      "HR": 2.668,
+      "HR_logerr": 0.006,
+      "median_exp_pcterr": 1.5,
+      "RMSTdiff": -28
+    }
+  },
+  {
+    "ds": "cbio_coadread",
+    "label": "TCGA colorectal (OS, late vs early stage)",
+    "n_exp": 247,
+    "n_ctl": 309,
+    "true_HR": 3.107,
+    "true_median_exp": 52.3,
+    "true_median_ctl": null,
+    "true_RMST_diff": -25.8,
+    "curve_only": {
+      "HR": 1.696,
+      "HR_logerr": 0.606,
+      "median_exp_pcterr": 2.3,
+      "RMSTdiff": -22.7
+    },
+    "censoring_informed": {
+      "HR": 3.275,
+      "HR_logerr": 0.052,
+      "median_exp_pcterr": null,
+      "RMSTdiff": -23.3
+    }
+  },
+  {
+    "ds": "cbio_stad",
+    "label": "TCGA stomach (OS, late vs early stage)",
+    "n_exp": 224,
+    "n_ctl": 183,
+    "true_HR": 2.194,
+    "true_median_exp": 20.9,
+    "true_median_ctl": 68.4,
+    "true_RMST_diff": -22.9,
+    "curve_only": {
+      "HR": 1.646,
+      "HR_logerr": 0.288,
+      "median_exp_pcterr": 6.4,
+      "RMSTdiff": -22.7
+    },
+    "censoring_informed": {
+      "HR": 2.308,
+      "HR_logerr": 0.05,
+      "median_exp_pcterr": 5.2,
+      "RMSTdiff": -25.5
+    }
+  },
+  {
+    "ds": "cbio_kirc",
+    "label": "TCGA kidney clear-cell (OS, late vs early stage)",
+    "n_exp": 209,
+    "n_ctl": 301,
+    "true_HR": 4.052,
+    "true_median_exp": 40.7,
+    "true_median_ctl": null,
+    "true_RMST_diff": -38.4,
+    "curve_only": {
+      "HR": 2.6,
+      "HR_logerr": 0.444,
+      "median_exp_pcterr": 7.4,
+      "RMSTdiff": -36.9
+    },
+    "censoring_informed": {
+      "HR": 4.279,
+      "HR_logerr": 0.054,
+      "median_exp_pcterr": 5.5,
+      "RMSTdiff": -38.7
+    }
+  },
+  {
+    "ds": "cbio_hnsc",
+    "label": "TCGA head & neck (OS, late vs early stage)",
+    "n_exp": 349,
+    "n_ctl": 103,
+    "true_HR": 1.762,
+    "true_median_exp": 47,
+    "true_median_ctl": 84.3,
+    "true_RMST_diff": -28.1,
+    "curve_only": {
+      "HR": 1.102,
+      "HR_logerr": 0.469,
+      "median_exp_pcterr": 2.8,
+      "RMSTdiff": -22.9
+    },
+    "censoring_informed": {
+      "HR": 1.67,
+      "HR_logerr": 0.054,
+      "median_exp_pcterr": 1.4,
+      "RMSTdiff": -24.4
+    }
+  },
+  {
+    "ds": "cbio_skcm",
+    "label": "TCGA melanoma (OS, late vs early stage)",
+    "n_exp": 188,
+    "n_ctl": 203,
+    "true_HR": 1.67,
+    "true_median_exp": 64.1,
+    "true_median_ctl": 105.3,
+    "true_RMST_diff": -27.6,
+    "curve_only": {
+      "HR": 1.644,
+      "HR_logerr": 0.016,
+      "median_exp_pcterr": 6,
+      "RMSTdiff": -31.8
+    },
+    "censoring_informed": {
+      "HR": 1.815,
+      "HR_logerr": 0.083,
+      "median_exp_pcterr": 8.1,
+      "RMSTdiff": -24.6
+    }
+  },
+  {
+    "ds": "cbio_blca",
+    "label": "TCGA bladder (OS, late vs early stage)",
+    "n_exp": 276,
+    "n_ctl": 131,
+    "true_HR": 2.234,
+    "true_median_exp": 23.5,
+    "true_median_ctl": 90,
+    "true_RMST_diff": -21.3,
+    "curve_only": {
+      "HR": 1.364,
+      "HR_logerr": 0.494,
+      "median_exp_pcterr": 12.5,
+      "RMSTdiff": -17.4
+    },
+    "censoring_informed": {
+      "HR": 2.268,
+      "HR_logerr": 0.015,
+      "median_exp_pcterr": 10.9,
+      "RMSTdiff": -22.1
+    }
+  },
+  {
+    "ds": "cbio_lusc",
+    "label": "TCGA lung squamous (OS, late vs early stage)",
+    "n_exp": 89,
+    "n_ctl": 388,
+    "true_HR": 1.636,
+    "true_median_exp": 30.6,
+    "true_median_ctl": 61,
+    "true_RMST_diff": -16,
+    "curve_only": {
+      "HR": 1.58,
+      "HR_logerr": 0.035,
+      "median_exp_pcterr": 1.3,
+      "RMSTdiff": -16.9
+    },
+    "censoring_informed": {
+      "HR": 1.659,
+      "HR_logerr": 0.014,
+      "median_exp_pcterr": 0.4,
+      "RMSTdiff": -14.4
+    }
+  },
+  {
+    "ds": "cbio_esca",
+    "label": "TCGA esophageal (OS, late vs early stage)",
+    "n_exp": 64,
+    "n_ctl": 96,
+    "true_HR": 3.099,
+    "true_median_exp": 18.2,
+    "true_median_ctl": 46.1,
+    "true_RMST_diff": -14.9,
+    "curve_only": {
+      "HR": 4.166,
+      "HR_logerr": 0.296,
+      "median_exp_pcterr": 3.7,
+      "RMSTdiff": -15
+    },
+    "censoring_informed": {
+      "HR": 3.09,
+      "HR_logerr": 0.003,
+      "median_exp_pcterr": 4.5,
+      "RMSTdiff": -13.5
+    }
+  },
+  {
+    "ds": "cbio_lihc",
+    "label": "TCGA liver HCC (OS, late vs early stage)",
+    "n_exp": 88,
+    "n_ctl": 257,
+    "true_HR": 2.336,
+    "true_median_exp": 24.8,
+    "true_median_ctl": 82.7,
+    "true_RMST_diff": -25.8,
+    "curve_only": {
+      "HR": 1.878,
+      "HR_logerr": 0.218,
+      "median_exp_pcterr": 3.7,
+      "RMSTdiff": -24.7
+    },
+    "censoring_informed": {
+      "HR": 2.453,
+      "HR_logerr": 0.049,
+      "median_exp_pcterr": 3.1,
+      "RMSTdiff": -25.4
+    }
+  },
+  {
+    "ds": "cbio_kirp",
+    "label": "TCGA kidney papillary (OS, late vs early stage)",
+    "n_exp": 64,
+    "n_ctl": 189,
+    "true_HR": 6.13,
+    "true_median_exp": 43.1,
+    "true_median_ctl": null,
+    "true_RMST_diff": -34.4,
+    "curve_only": {
+      "HR": 2.548,
+      "HR_logerr": 0.878,
+      "median_exp_pcterr": 1.9,
+      "RMSTdiff": -32.4
+    },
+    "censoring_informed": {
+      "HR": 15.596,
+      "HR_logerr": 0.934,
+      "median_exp_pcterr": null,
+      "RMSTdiff": -36.7
+    }
+  },
+  {
+    "ds": "cbio_acc",
+    "label": "TCGA adrenocortical (OS, late vs early stage)",
+    "n_exp": 35,
+    "n_ctl": 53,
+    "true_HR": 7.59,
+    "true_median_exp": 31.9,
+    "true_median_ctl": null,
+    "true_RMST_diff": -49,
+    "curve_only": {
+      "HR": 4.51,
+      "HR_logerr": 0.521,
+      "median_exp_pcterr": 5,
+      "RMSTdiff": -46.3
+    },
+    "censoring_informed": {
+      "HR": 5.664,
+      "HR_logerr": 0.293,
+      "median_exp_pcterr": 1.3,
+      "RMSTdiff": -47.9
+    }
+  },
+  {
+    "ds": "cbio_brca",
+    "label": "TCGA breast (OS, late vs early stage)",
+    "n_exp": 264,
+    "n_ctl": 788,
+    "true_HR": 2.695,
+    "true_median_exp": 109,
+    "true_median_ctl": 143.5,
+    "true_RMST_diff": -34.6,
+    "curve_only": {
+      "HR": 1.658,
+      "HR_logerr": 0.486,
+      "median_exp_pcterr": 2.1,
+      "RMSTdiff": -32.1
+    },
+    "censoring_informed": {
+      "HR": 2.742,
+      "HR_logerr": 0.017,
+      "median_exp_pcterr": null,
+      "RMSTdiff": -9.4
+    }
+  },
+  {
+    "ds": "cbio_meso",
+    "label": "TCGA mesothelioma (OS, late vs early stage)",
+    "n_exp": 60,
+    "n_ctl": 25,
+    "true_HR": 0.992,
+    "true_median_exp": 19.8,
+    "true_median_ctl": 14.5,
+    "true_RMST_diff": -0.5,
+    "curve_only": {
+      "HR": 1.201,
+      "HR_logerr": 0.19,
+      "median_exp_pcterr": 2.4,
+      "RMSTdiff": -2.6
+    },
+    "censoring_informed": {
+      "HR": 1.118,
+      "HR_logerr": 0.119,
+      "median_exp_pcterr": 2.4,
+      "RMSTdiff": -2
+    }
+  },
+  {
+    "ds": "cbio2_brcaMETABRIC_grade",
+    "label": "METABRIC breast (OS, grade 3 vs 1)",
+    "n_exp": 953,
+    "n_ctl": 169,
+    "true_HR": 1.626,
+    "true_median_exp": 128.1,
+    "true_median_ctl": 203.6,
+    "true_RMST_diff": -39.2,
+    "curve_only": {
+      "HR": 1.078,
+      "HR_logerr": 0.411,
+      "median_exp_pcterr": 1.4,
+      "RMSTdiff": -33.6
+    },
+    "censoring_informed": {
+      "HR": 1.577,
+      "HR_logerr": 0.031,
+      "median_exp_pcterr": 1.3,
+      "RMSTdiff": -38.4
+    }
+  },
+  {
+    "ds": "cbio2_brcaMETABRIC_er_status",
+    "label": "METABRIC breast (OS, ER-negative vs positive)",
+    "n_exp": 473,
+    "n_ctl": 1507,
+    "true_HR": 1.16,
+    "true_median_exp": 130,
+    "true_median_ctl": 161.1,
+    "true_RMST_diff": -11.9,
+    "curve_only": {
+      "HR": 1.169,
+      "HR_logerr": 0.008,
+      "median_exp_pcterr": 2.4,
+      "RMSTdiff": -15.2
+    },
+    "censoring_informed": {
+      "HR": 1.164,
+      "HR_logerr": 0.003,
+      "median_exp_pcterr": 0.4,
+      "RMSTdiff": -12.5
+    }
+  },
+  {
+    "ds": "cbio2_brcaMETABRIC_tumor_stage",
+    "label": "METABRIC breast (OS, stage 2 vs 1)",
+    "n_exp": 825,
+    "n_ctl": 501,
+    "true_HR": 1.812,
+    "true_median_exp": 140.6,
+    "true_median_ctl": 227.3,
+    "true_RMST_diff": -48.4,
+    "curve_only": {
+      "HR": 1.317,
+      "HR_logerr": 0.319,
+      "median_exp_pcterr": 0.1,
+      "RMSTdiff": -44.5
+    },
+    "censoring_informed": {
+      "HR": 1.775,
+      "HR_logerr": 0.021,
+      "median_exp_pcterr": 0.2,
+      "RMSTdiff": -48
+    }
+  },
+  {
+    "ds": "cbio2_prad_gleason_score",
+    "label": "SU2C prostate (OS, Gleason 9 vs 7)",
+    "n_exp": 35,
+    "n_ctl": 36,
+    "true_HR": 1.354,
+    "true_median_exp": 22.1,
+    "true_median_ctl": 29.1,
+    "true_RMST_diff": -4.7,
+    "curve_only": {
+      "HR": 1.282,
+      "HR_logerr": 0.055,
+      "median_exp_pcterr": 4.9,
+      "RMSTdiff": -4.3
+    },
+    "censoring_informed": {
+      "HR": 1.499,
+      "HR_logerr": 0.102,
+      "median_exp_pcterr": 0.8,
+      "RMSTdiff": -5.4
+    }
+  },
+  {
+    "ds": "cbio2_luad_pathologic_stage",
+    "label": "MSK lung adeno (OS, stage 3 vs 1)",
+    "n_exp": 62,
+    "n_ctl": 447,
+    "true_HR": 5.022,
+    "true_median_exp": 45.6,
+    "true_median_ctl": null,
+    "true_RMST_diff": -13.6,
+    "curve_only": {
+      "HR": 2.198,
+      "HR_logerr": 0.826,
+      "median_exp_pcterr": 5.1,
+      "RMSTdiff": -13.6
+    },
+    "censoring_informed": {
+      "HR": 4.682,
+      "HR_logerr": 0.07,
+      "median_exp_pcterr": 1.1,
+      "RMSTdiff": -17
+    }
+  },
+  {
+    "ds": "cbio2_crc_stage_at_diagnosis",
+    "label": "MSK colorectal (OS, stage IV vs III)",
+    "n_exp": 662,
+    "n_ctl": 216,
+    "true_HR": 1.032,
+    "true_median_exp": 63.9,
+    "true_median_ctl": 70.2,
+    "true_RMST_diff": 3.4,
+    "curve_only": {
+      "HR": 1.011,
+      "HR_logerr": 0.02,
+      "median_exp_pcterr": 1.2,
+      "RMSTdiff": 0
+    },
+    "censoring_informed": {
+      "HR": 1.029,
+      "HR_logerr": 0.003,
+      "median_exp_pcterr": 0.1,
+      "RMSTdiff": -17.9
+    }
+  }
+]

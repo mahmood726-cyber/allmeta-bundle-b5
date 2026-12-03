@@ -1,0 +1,114 @@
+{
+  "gate1": {
+    "original-index": {
+      "passed": 8004,
+      "total": 8093
+    },
+    "original-dist": {
+      "passed": 7995,
+      "total": 8093
+    },
+    "fixed-index": {
+      "passed": 8093,
+      "total": 8093
+    },
+    "fixed-dist": {
+      "passed": 8093,
+      "total": 8093
+    }
+  },
+  "oracle_selfchecks": {
+    "passed": 70,
+    "total": 70
+  },
+  "gate2": {
+    "original-index": {
+      "passed": 62,
+      "total": 327
+    },
+    "original-dist": {
+      "passed": 62,
+      "total": 327
+    },
+    "fixed-index": {
+      "passed": 62,
+      "total": 327
+    },
+    "fixed-dist": {
+      "passed": 62,
+      "total": 327
+    }
+  },
+  "planted": {
+    "P1": false,
+    "P1a": true,
+    "P2": true,
+    "P3": true,
+    "P4": true
+  },
+  "gate3_rerun": {
+    "goldstandard": {
+      "reproduced": 32,
+      "comparable": 32,
+      "cbio_rows_not_recomputable": 20,
+      "committed_rows": 52
+    },
+    "titman_qp": {
+      "reproduced": 0,
+      "comparable": null,
+      "note": "no re-run output"
+    },
+    "goldstandard_uncertainty": {
+      "reproduced": 17,
+      "comparable": 17,
+      "cbio_rows_not_recomputable": 12,
+      "committed_rows": 29
+    },
+    "uncertainty_calibration": {
+      "reproduced": 17,
+      "comparable": 17,
+      "cbio_rows_not_recomputable": 12,
+      "committed_rows": 29
+    },
+    "goldstandard_cr": {
+      "reproduced": 0,
+      "comparable": 3,
+      "cbio_rows_not_recomputable": 0,
+      "committed_rows": 3
+    },
+    "sensitivity_anchors": {
+      "reproduced": 0,
+      "comparable": 7,
+      "cbio_rows_not_recomputable": 0,
+      "committed_rows": 7
+    },
+    "headtohead": {
+      "reproduced": 0,
+      "comparable": 25,
+      "cbio_rows_not_recomputable": 0,
+      "committed_rows": 25
+    },
+    "tierb_validation": {
+      "reproduced": 15,
+      "comparable": 15,
+      "cbio_rows_not_recomputable": 15,
+      "committed_rows": 30
+    },
+    "advanced_estimators": {
+      "reproduced": 0,
+      "comparable": null,
+      "note": "no re-run output"
+    }
+  },
+  "gate3_manifest": {
+    "passed": 876,
+    "total": 886,
+    "empty_arm_comparisons": 2
+  },
+  "trace": {
+    "R": 7,
+    "C": 40,
+    "W": 19,
+    "U": 3
+  }
+}

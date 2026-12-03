@@ -1,0 +1,29 @@
+allmeta-bundle-b5
+Copyright (c) 2026 Mahmood Ahmad
+
+The bundle's own top-level files are licensed under the MIT License (see LICENSE). Each folder under tools/ is a
+separate validation archive and keeps its own licence. The exception below applies only to the file named; it does
+not change the licence of any other file.
+
+----------------------------------------------------------------------------
+GPL-2.0-only component (decision D10, 2 Dec 2026)
+----------------------------------------------------------------------------
+
+File:     tools/P45-km-reconstruction-reproducible/app/fixed/allmeta/shared/km-guyot-v1.js
+Licence:  GNU General Public License, version 2 (GPL-2.0-only)
+          Full text: LICENSES/GPL-2.0-only.txt (verbatim copy of R 4.6.0 share/licenses/GPL-2,
+          md5 b234ee4d69f5fce4486a80fdaf4a4263)
+
+This file is a line-by-line JavaScript translation of preprocess() and getIPD() from the R package
+
+  IPDfromKM: Map Digitized Survival Curves Back to Individual Patient Data
+  version 0.1.10, CRAN, licence GPL-2
+  Authors: Na Liu, J. Jack Lee, Yanhong Zhou
+  https://CRAN.R-project.org/package=IPDfromKM
+
+Copyright (C) 2020 the IPDfromKM authors; translation and modifications Copyright (C) 2026 Mahmood Ahmad and
+allmeta contributors. The file is included in source form, which is its complete corresponding source.
+
+The P45 archive is included unchanged at its pinned commit. Its own LICENSE file says MIT and notes in prose that
+this file follows IPDfromKM (GPL-2); this NOTICE states the licence that applies to that file. Because the bundle
+contains it, the bundle's Zenodo record declares GPL-2.0-only; MIT applies to everything else and is GPL-compatible.

@@ -1,0 +1,68 @@
+{
+  "gate1": {
+    "original": {
+      "passed": 240,
+      "total": 677
+    },
+    "fixed": {
+      "passed": 677,
+      "total": 677
+    },
+    "planted": {
+      "P1_prereg": false,
+      "P1_A1": true,
+      "P2": true,
+      "P3": true
+    }
+  },
+  "gate2": {
+    "prereg": {
+      "controls_ok": true,
+      "X1": {
+        "figures_returned": 24,
+        "arms_returned": 48,
+        "identity_resolved": 48,
+        "accurate": 48,
+        "curves": 48
+      },
+      "X2": {
+        "figures_returned": 0,
+        "arms_returned": 0,
+        "identity_resolved": 0,
+        "accurate": 0,
+        "curves": 48
+      },
+      "X3": {
+        "figures_returned": 24,
+        "arms_returned": 48,
+        "identity_resolved": 0,
+        "accurate": 0,
+        "curves": 48
+      }
+    },
+    "A2_close": {
+      "controls_ok": true,
+      "X1": {
+        "figures_returned": 24,
+        "arms_returned": 48,
+        "identity_resolved": 48,
+        "accurate": 48,
+        "curves": 48
+      },
+      "X2": {
+        "figures_returned": 24,
+        "arms_returned": 48,
+        "identity_resolved": 48,
+        "accurate": 0,
+        "curves": 48
+      },
+      "X3": {
+        "figures_returned": 24,
+        "arms_returned": 48,
+        "identity_resolved": 0,
+        "accurate": 0,
+        "curves": 48
+      }
+    }
+  }
+}

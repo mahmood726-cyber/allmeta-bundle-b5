@@ -1,0 +1,205 @@
+{
+  "summary": {
+    "n_datasets": 17,
+    "M": 400,
+    "calibration": [
+      {
+        "nominal": 50,
+        "empirical": 82.4,
+        "covered": 14,
+        "n": 17
+      },
+      {
+        "nominal": 80,
+        "empirical": 88.2,
+        "covered": 15,
+        "n": 17
+      },
+      {
+        "nominal": 90,
+        "empirical": 94.1,
+        "covered": 16,
+        "n": 17
+      },
+      {
+        "nominal": 95,
+        "empirical": 94.1,
+        "covered": 16,
+        "n": 17
+      }
+    ],
+    "interpretation": "Empirical ≈ nominal at every level ⇒ well-calibrated. Consistently above nominal ⇒ conservative (intervals wider than needed). Below ⇒ overconfident. This is the multi-level check behind the marginal 95% coverage reported in goldstandard_uncertainty.js."
+  },
+  "per_dataset": [
+    {
+      "ds": "gbsg",
+      "true_HR": 0.695,
+      "levels": {
+        "50": true,
+        "80": true,
+        "90": true,
+        "95": true
+      }
+    },
+    {
+      "ds": "rotterdam",
+      "true_HR": 1.495,
+      "levels": {
+        "50": true,
+        "80": true,
+        "90": true,
+        "95": true
+      }
+    },
+    {
+      "ds": "pbc",
+      "true_HR": 0.944,
+      "levels": {
+        "50": true,
+        "80": true,
+        "90": true,
+        "95": true
+      }
+    },
+    {
+      "ds": "diabetic",
+      "true_HR": 0.46,
+      "levels": {
+        "50": true,
+        "80": true,
+        "90": true,
+        "95": true
+      }
+    },
+    {
+      "ds": "nwtco",
+      "true_HR": 5.115,
+      "levels": {
+        "50": true,
+        "80": true,
+        "90": true,
+        "95": true
+      }
+    },
+    {
+      "ds": "myeloid",
+      "true_HR": 0.708,
+      "levels": {
+        "50": true,
+        "80": true,
+        "90": true,
+        "95": true
+      }
+    },
+    {
+      "ds": "kidtran",
+      "true_HR": 0.907,
+      "levels": {
+        "50": true,
+        "80": true,
+        "90": true,
+        "95": true
+      }
+    },
+    {
+      "ds": "udca2",
+      "true_HR": 0.445,
+      "levels": {
+        "50": true,
+        "80": true,
+        "90": true,
+        "95": true
+      }
+    },
+    {
+      "ds": "retinopathy",
+      "true_HR": 0.46,
+      "levels": {
+        "50": true,
+        "80": true,
+        "90": true,
+        "95": true
+      }
+    },
+    {
+      "ds": "mgus2",
+      "true_HR": 1.223,
+      "levels": {
+        "50": false,
+        "80": true,
+        "90": true,
+        "95": true
+      }
+    },
+    {
+      "ds": "flchain",
+      "true_HR": 1.1,
+      "levels": {
+        "50": true,
+        "80": true,
+        "90": true,
+        "95": true
+      }
+    },
+    {
+      "ds": "nafld1",
+      "true_HR": 1.05,
+      "levels": {
+        "50": true,
+        "80": true,
+        "90": true,
+        "95": true
+      }
+    },
+    {
+      "ds": "prostateSurvival",
+      "true_HR": 5.485,
+      "levels": {
+        "50": true,
+        "80": true,
+        "90": true,
+        "95": true
+      }
+    },
+    {
+      "ds": "ebmt3",
+      "true_HR": 1.285,
+      "levels": {
+        "50": true,
+        "80": true,
+        "90": true,
+        "95": true
+      }
+    },
+    {
+      "ds": "ebmt1",
+      "true_HR": 3.966,
+      "levels": {
+        "50": false,
+        "80": false,
+        "90": true,
+        "95": true
+      }
+    },
+    {
+      "ds": "pneumon",
+      "true_HR": 2.237,
+      "levels": {
+        "50": true,
+        "80": true,
+        "90": true,
+        "95": true
+      }
+    },
+    {
+      "ds": "bfeed",
+      "true_HR": 1.245,
+      "levels": {
+        "50": false,
+        "80": false,
+        "90": false,
+        "95": false
+      }
+    }
+  ]
+}

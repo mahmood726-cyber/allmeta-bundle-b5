@@ -1,0 +1,19 @@
+
+--- stderr ---
+C:\Users\User\lanes\p63-registryipd\registryipd-reproducible\upstream\validate\advanced_estimators.js:110
+  const med = (key) => { const xs = set.map(r => r[key].fold).filter(x => x != null).sort((a, b) => a - b); return +xs[xs.length >> 1].toFixed(3); };
+                                                                                                                                       ^
+
+TypeError: Cannot read properties of undefined (reading 'toFixed')
+    at med (C:\Users\User\lanes\p63-registryipd\registryipd-reproducible\upstream\validate\advanced_estimators.js:110:136)
+    at agg (C:\Users\User\lanes\p63-registryipd\registryipd-reproducible\upstream\validate\advanced_estimators.js:114:36)
+    at Object.<anonymous> (C:\Users\User\lanes\p63-registryipd\registryipd-reproducible\upstream\validate\advanced_estimators.js:122:28)
+    at Module._compile (node:internal/modules/cjs/loader:1761:14)
+    at Object..js (node:internal/modules/cjs/loader:1893:10)
+    at Module.load (node:internal/modules/cjs/loader:1481:32)
+    at Module._load (node:internal/modules/cjs/loader:1300:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:245:24)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+
+Node.js v24.13.0

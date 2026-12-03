@@ -1,0 +1,17 @@
+Fresh-copy run, 2026-11-03: git archive of commit 98d967265a44d3e77476dfafe1a4b856256dfb9b extracted to a temporary folder outside the lane;
+command: Rscript --no-environ R/validate.R --recapture (corpus, R reference and both captures rebuilt). refs/oracle.json rebuilt byte-identical: True.
+verify_archive.py in the fresh copy after the run: 47 files listed, 0 problems.
+
+corpus rebuild: identical; S1 survSplit vs pyears 12/12
+oracle self-checks S2/S3 (app-independent): 92/92
+recapture original: identical
+recapture fixed   : identical
+original  1792/2164 checks passed (0 ties listed)
+fixed     2164/2164 checks passed (0 ties listed)
+planted P1 (logHR x (1+1e-8) at C01|fe|0.5 / 1 / B): REJECTED (1 failing checks)
+planted P2 (configuration C05|re|0.5 dropped): REJECTED (78 failing checks)
+planted P3 (C04|fe|0.5 interval 1 first row SE string, last digit changed): REJECTED (1 failing checks)
+PLANTED DEFECTS: 3/3 rejected
+expected/paper_values.json gate counts: MATCH 
+GATE PASS
+EXIT 0

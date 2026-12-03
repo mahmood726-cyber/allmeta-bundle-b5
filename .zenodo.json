@@ -1,0 +1,35 @@
+{
+  "upload_type": "software",
+  "title": "Time-to-event and IPD synthesis in the browser: RMST, reconstructed IPD, surrogate endpoints, one/two-stage IPD: validation archive",
+  "description": "Validation archive for bundle B5 of the allmeta paper series (time-to-event and IPD synthesis in the browser). It contains, unchanged, the per-paper validation archives of papers P37, P45, P49, P52, P60 and P63, each at a pinned commit, with SOURCES.json (provenance, commits, verifier results), MANIFEST.sha256 and verify_bundle.py. Each tools/ folder keeps its own licence. One file in the P45 folder (km-guyot-v1.js, a translation of the R package IPDfromKM) is GPL-2.0-only; the rest is MIT.",
+  "creators": [
+    {
+      "name": "Woo, Andrew"
+    },
+    {
+      "name": "McRobb, Jonathon"
+    },
+    {
+      "name": "Khan, Laiba"
+    },
+    {
+      "name": "Khan, Haris"
+    },
+    {
+      "name": "Baskar, Aditi"
+    },
+    {
+      "name": "Thakur, Audric"
+    },
+    {
+      "name": "Oyewole, Arun"
+    },
+    {
+      "name": "Ahmad, Mahmood",
+      "orcid": "0000-0001-9107-3704"
+    }
+  ],
+  "license": "GPL-2.0-only",
+  "version": "1.0.0",
+  "related_identifiers": []
+}

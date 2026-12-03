@@ -1,0 +1,26 @@
+{
+  "n_datasets": 31,
+  "equal_density": {
+    "registry_exact_mean_logHR_err": 0.0625,
+    "registry_exact_median_logHR_err": 0.0421,
+    "digitized_noisy_mean_logHR_err": 0.0734,
+    "digitized_noisy_median_logHR_err": 0.0593,
+    "registry_le_digitized": "18/31",
+    "interpretation": "Same K points, one exact one pixel-noised: isolates the pure digitization-error cost."
+  },
+  "realistic": {
+    "registry_K8_exact_median_logHR_err": 0.0421,
+    "digitized_K25_noisy_median_logHR_err": 0.0372,
+    "registry_le_digitized": "15/31",
+    "interpretation": "Registry posts few exact anchors; a digitizer reads many noisy points. Real-world trade-off."
+  },
+  "noise_model": {
+    "survival_sigma_pp": 1,
+    "time_sigma_frac": 0.005,
+    "note": "Conservative: ~1 percentage-point survival error and 0.5% time error per digitized point, within the range reported for KM-figure digitization. Deterministic (seeded per dataset)."
+  }
+}
+
+wrote realipd/headtohead_results.json (31 datasets)
+
+--- stderr ---

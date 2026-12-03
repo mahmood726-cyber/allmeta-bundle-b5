@@ -1,0 +1,8 @@
+[
+ {
+  "script": "goldstandard",
+  "exit": 0,
+  "seconds": 5.251,
+  "output": "goldstandard_results.json"
+ }
+]

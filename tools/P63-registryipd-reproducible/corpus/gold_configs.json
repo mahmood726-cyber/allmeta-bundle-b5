@@ -1,0 +1,295 @@
+[
+ {
+  "ds": "gbsg",
+  "label": "GBSG breast cancer (recurrence-free survival, hormonal Rx)",
+  "time": "rfstime",
+  "status": "status",
+  "arm": "hormon",
+  "exp": "1",
+  "ctl": "0"
+ },
+ {
+  "ds": "veteran",
+  "label": "Veterans lung cancer (overall survival, treatment)",
+  "time": "time",
+  "status": "status",
+  "arm": "trt",
+  "exp": "2",
+  "ctl": "1"
+ },
+ {
+  "ds": "rotterdam",
+  "label": "Rotterdam breast cancer (overall survival, hormonal Rx)",
+  "time": "dtime",
+  "status": "death",
+  "arm": "hormon",
+  "exp": "1",
+  "ctl": "0"
+ },
+ {
+  "ds": "pbc",
+  "label": "PBC primary biliary cirrhosis (OS, D-penicillamine vs placebo)",
+  "time": "time",
+  "status": "status",
+  "eventVal": 2,
+  "arm": "trt",
+  "exp": "2",
+  "ctl": "1"
+ },
+ {
+  "ds": "diabetic",
+  "label": "Diabetic retinopathy (time to vision loss, laser vs control)",
+  "time": "time",
+  "status": "status",
+  "arm": "trt",
+  "exp": "1",
+  "ctl": "0"
+ },
+ {
+  "ds": "nwtco",
+  "label": "NWTSG Wilms tumour (relapse, histology group)",
+  "time": "edrel",
+  "status": "rel",
+  "arm": "histol",
+  "exp": "2",
+  "ctl": "1"
+ },
+ {
+  "ds": "myeloid",
+  "label": "Myeloid AML RCT (overall survival, trt A vs B)",
+  "time": "futime",
+  "status": "death",
+  "arm": "trt",
+  "exp": "B",
+  "ctl": "A"
+ },
+ {
+  "ds": "kidtran",
+  "label": "Kidney transplant (graft survival, by sex)",
+  "time": "time",
+  "status": "delta",
+  "arm": "gender",
+  "exp": "2",
+  "ctl": "1"
+ },
+ {
+  "ds": "udca2",
+  "label": "UDCA in PBC RCT (progression, UDCA vs placebo)",
+  "time": "futime",
+  "status": "status",
+  "arm": "trt",
+  "exp": "1",
+  "ctl": "0"
+ },
+ {
+  "ds": "retinopathy",
+  "label": "Diabetic retinopathy (laser, time to vision loss)",
+  "time": "futime",
+  "status": "status",
+  "arm": "trt",
+  "exp": "1",
+  "ctl": "0"
+ },
+ {
+  "ds": "mgus2",
+  "label": "MGUS cohort (death, by sex)",
+  "time": "futime",
+  "status": "death",
+  "arm": "sex",
+  "exp": "M",
+  "ctl": "F"
+ },
+ {
+  "ds": "flchain",
+  "label": "Free light chain cohort (death, by sex)",
+  "time": "futime",
+  "status": "death",
+  "arm": "sex",
+  "exp": "M",
+  "ctl": "F"
+ },
+ {
+  "ds": "nafld1",
+  "label": "NAFLD cohort (death, by sex)",
+  "time": "futime",
+  "status": "status",
+  "arm": "male",
+  "exp": "1",
+  "ctl": "0"
+ },
+ {
+  "ds": "prostateSurvival",
+  "label": "Prostate cancer (cancer death, grade)",
+  "time": "survTime",
+  "status": "status",
+  "eventVal": 1,
+  "arm": "grade",
+  "exp": "poor",
+  "ctl": "mode"
+ },
+ {
+  "ds": "bmt",
+  "label": "Bone marrow transplant (DFS, risk group)",
+  "time": "t2",
+  "status": "d3",
+  "arm": "group",
+  "exp": "3",
+  "ctl": "1"
+ },
+ {
+  "ds": "melanoma",
+  "label": "Melanoma (cancer death, ulceration)",
+  "time": "time",
+  "status": "status",
+  "eventVal": 1,
+  "arm": "ulcer",
+  "exp": "1",
+  "ctl": "0"
+ },
+ {
+  "ds": "pharmacoSmoking",
+  "label": "Smoking-cessation RCT (time to relapse)",
+  "time": "ttr",
+  "status": "relapse",
+  "arm": "grp",
+  "exp": "patchOnly",
+  "ctl": "combination"
+ },
+ {
+  "ds": "gehan",
+  "label": "Gehan leukemia RCT (remission, 6-MP vs control)",
+  "time": "time",
+  "status": "cens",
+  "arm": "treat",
+  "exp": "6-MP",
+  "ctl": "control"
+ },
+ {
+  "ds": "tongue",
+  "label": "Tongue cancer (death, ploidy)",
+  "time": "time",
+  "status": "delta",
+  "arm": "type",
+  "exp": "2",
+  "ctl": "1"
+ },
+ {
+  "ds": "cancer",
+  "label": "NCCTG lung cancer (OS, by sex)",
+  "time": "time",
+  "status": "status",
+  "eventVal": 2,
+  "arm": "sex",
+  "exp": "2",
+  "ctl": "1"
+ },
+ {
+  "ds": "ebmt3",
+  "label": "EBMT transplant (relapse-free survival, T-cell depletion)",
+  "time": "rfstime",
+  "status": "rfsstat",
+  "arm": "tcd",
+  "exp": "TCD",
+  "ctl": "No TCD"
+ },
+ {
+  "ds": "aidssi",
+  "label": "AIDS cohort (time to AIDS, CCR5 genotype)",
+  "time": "time",
+  "status": "status",
+  "eventVal": 1,
+  "arm": "ccr5",
+  "exp": "WM",
+  "ctl": "WW"
+ },
+ {
+  "ds": "ebmt1",
+  "label": "EBMT transplant (overall survival, risk score)",
+  "time": "srv",
+  "status": "srvstat",
+  "arm": "score",
+  "exp": "High risk",
+  "ctl": "Low risk"
+ },
+ {
+  "ds": "bnct",
+  "label": "BNCT brain tumour (OS, treated vs untreated; small)",
+  "time": "time",
+  "status": "death",
+  "arm": "trt",
+  "exp": "3",
+  "ctl": "1"
+ },
+ {
+  "ds": "cgd_fe",
+  "label": "CGD RCT (time to first serious infection, rIFN-g vs placebo; recurrent→first-event)",
+  "time": "time",
+  "status": "status",
+  "arm": "arm",
+  "exp": "rIFN-g",
+  "ctl": "placebo"
+ },
+ {
+  "ds": "bladder_fe",
+  "label": "Bladder cancer (time to first recurrence, thiotepa vs placebo; recurrent→first-event)",
+  "time": "time",
+  "status": "status",
+  "arm": "arm",
+  "exp": "2",
+  "ctl": "1"
+ },
+ {
+  "ds": "alloauto",
+  "label": "Leukemia transplant (DFS, allogeneic vs autologous)",
+  "time": "time",
+  "status": "delta",
+  "arm": "type",
+  "exp": "1",
+  "ctl": "2"
+ },
+ {
+  "ds": "larynx",
+  "label": "Larynx cancer (death, stage III vs I)",
+  "time": "time",
+  "status": "delta",
+  "arm": "stage",
+  "exp": "3",
+  "ctl": "1"
+ },
+ {
+  "ds": "burn",
+  "label": "Burn RCT (time to staph infection, body cleansing vs routine bathing)",
+  "time": "T3",
+  "status": "D3",
+  "arm": "Z1",
+  "exp": "1",
+  "ctl": "0"
+ },
+ {
+  "ds": "pneumon",
+  "label": "Infant pneumonia (time to hospitalization, mother smoking)",
+  "time": "chldage",
+  "status": "hospital",
+  "arm": "smoke",
+  "exp": "1",
+  "ctl": "0"
+ },
+ {
+  "ds": "bfeed",
+  "label": "Breastfeeding (time to weaning, mother smoking)",
+  "time": "duration",
+  "status": "delta",
+  "arm": "smoke",
+  "exp": "1",
+  "ctl": "0"
+ },
+ {
+  "ds": "hepatoCellular",
+  "label": "Hepatocellular carcinoma (OS, vascular invasion)",
+  "time": "OS",
+  "status": "Death",
+  "arm": "Vascularinvasion",
+  "exp": "1",
+  "ctl": "0"
+ }
+]

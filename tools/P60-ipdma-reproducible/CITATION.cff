@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this validation archive, please cite it as below."
+title: "One-stage and two-stage IPD meta-analysis in the browser: validation archive (ipdma-reproducible)"
+version: "<RELEASE_VERSION>"
+date-released: "<RELEASE_DATE>"
+doi: "<RELEASE_DOI>"
+license: MIT
+authors:
+  - family-names: Ahmad
+    given-names: Mahmood
+  - family-names: Ahmed
+    given-names: Sheheryaar
+  - family-names: Adekunte
+    given-names: Fiyinfoluwa
+  - family-names: Mirera
+    given-names: Idah Mokeira
+  - family-names: Woo
+    given-names: Andrew
+references:
+  - type: software
+    title: "allmeta (IPD Meta-Analysis Pro web page)"
+    notes: "Validated source: <RELEASE_ALLMETA> (<RELEASE_ALLMETA_DOI>); original commit 93870dbcf0aa25e478868f9526d2cc7ed3c01be2; corrected page on local branch f1000/p60-ipdma, commit 39e56f29530d69fd1cda754253c4ffd6e1fed04b (not yet released)"

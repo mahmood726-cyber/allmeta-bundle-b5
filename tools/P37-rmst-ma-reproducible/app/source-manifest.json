@@ -1,0 +1,138 @@
+{
+ "allmeta_upstream": "https://github.com/mahmood726-cyber/allmeta",
+ "rmst_meta_upstream": "https://github.com/mahmood726-cyber/rmst-meta",
+ "allmeta_base": "31e48df21ba12b1d69618417387714e5d897811b",
+ "allmeta_fix": "aa00f42b0fd76d1e7ba1567778872b246242d901",
+ "allmeta_fix_branch": "f1000/p37-rmst-ma (local, not pushed)",
+ "rmst_meta_base": "d2f70cc4ecbcdc3328d6d1bfae1eb3595150b852",
+ "rmst_meta_fix": "aed1cc32b4a26e95c90db00591264d4ecf17520d",
+ "rmst_meta_fix_branch": "f1000/p37-rmst-meta (local, not pushed)",
+ "files": [
+  {
+   "archive_path": "app/original/allmeta/rmst-ma/index.html",
+   "repo": "allmeta",
+   "commit": "31e48df21ba12b1d69618417387714e5d897811b",
+   "path": "rmst-ma/index.html",
+   "git_blob": "d3c72bad2b759c69b190fd77b28f836378f5f726",
+   "sha256": "79861f2e7d265dd894c552ceae59fc5c256fdde9c90439c9ca7e2e7d570ff9a9",
+   "bytes": 11425
+  },
+  {
+   "archive_path": "app/original/allmeta/shared/ma-core.js",
+   "repo": "allmeta",
+   "commit": "31e48df21ba12b1d69618417387714e5d897811b",
+   "path": "shared/ma-core.js",
+   "git_blob": "ac4d0ce6d106a5bdfaf88ced42b961f123a19488",
+   "sha256": "ec80f783258b3d49eaa6cabdd19bb794ddeead3db891602f694861188a303058",
+   "bytes": 28354
+  },
+  {
+   "archive_path": "app/original/allmeta/shared/build-info.js",
+   "repo": "allmeta",
+   "commit": "31e48df21ba12b1d69618417387714e5d897811b",
+   "path": "shared/build-info.js",
+   "git_blob": "ba55c2cace553c364f22ceb13b30c41fbda826e5",
+   "sha256": "232a5a903b1fcc451fede886d11688a80c0dce736d60a3613cc8ef5d41c94668",
+   "bytes": 1274
+  },
+  {
+   "archive_path": "app/original/allmeta/hub/shared/chart-export-auto.js",
+   "repo": "allmeta",
+   "commit": "31e48df21ba12b1d69618417387714e5d897811b",
+   "path": "hub/shared/chart-export-auto.js",
+   "git_blob": "a676066ee5f77219fc09b0bfb973293307dd6840",
+   "sha256": "a9c86241bb5b291b42d0a14ba388e952d2126ba5bd9ca747407ac2466543c00d",
+   "bytes": 12442
+  },
+  {
+   "archive_path": "app/original/allmeta/hub/shared/a11y-landmarks.js",
+   "repo": "allmeta",
+   "commit": "31e48df21ba12b1d69618417387714e5d897811b",
+   "path": "hub/shared/a11y-landmarks.js",
+   "git_blob": "293c9ad23a84810b4831da3cc2834899c75af9e8",
+   "sha256": "f7a89f3c72dd80f666d16d52592a7e60f45fba62efc9dfeb4c2faf7fb0e8b5a2",
+   "bytes": 1904
+  },
+  {
+   "archive_path": "app/original/allmeta/hub/shared/results-export.js",
+   "repo": "allmeta",
+   "commit": "31e48df21ba12b1d69618417387714e5d897811b",
+   "path": "hub/shared/results-export.js",
+   "git_blob": "0de1e0d5dce72e0216ab6cf865d5b04d7cc4cf44",
+   "sha256": "aa484e6bd3cbe2098e677e171b07fdc82ab73027637d56e3b59635aa831b545d",
+   "bytes": 7748
+  },
+  {
+   "archive_path": "app/fixed/allmeta/rmst-ma/index.html",
+   "repo": "allmeta",
+   "commit": "aa00f42b0fd76d1e7ba1567778872b246242d901",
+   "path": "rmst-ma/index.html",
+   "git_blob": "1198d88f3431a3d7326d4e5ba6eeb71b9b83ff77",
+   "sha256": "bab0393efac058dafddd669f1078e779b5642ee6af6b9412d2caf49abb085d14",
+   "bytes": 11643
+  },
+  {
+   "archive_path": "app/fixed/allmeta/shared/ma-core.js",
+   "repo": "allmeta",
+   "commit": "aa00f42b0fd76d1e7ba1567778872b246242d901",
+   "path": "shared/ma-core.js",
+   "git_blob": "b9a403f79fbeafd84abb2ba8d587de279c01778a",
+   "sha256": "895d28b1646b803eb2adc8baccf546bd57f1ac0809d497240fef9d6f35bd46d9",
+   "bytes": 29213
+  },
+  {
+   "archive_path": "app/fixed/allmeta/shared/build-info.js",
+   "repo": "allmeta",
+   "commit": "aa00f42b0fd76d1e7ba1567778872b246242d901",
+   "path": "shared/build-info.js",
+   "git_blob": "ba55c2cace553c364f22ceb13b30c41fbda826e5",
+   "sha256": "232a5a903b1fcc451fede886d11688a80c0dce736d60a3613cc8ef5d41c94668",
+   "bytes": 1274
+  },
+  {
+   "archive_path": "app/fixed/allmeta/hub/shared/chart-export-auto.js",
+   "repo": "allmeta",
+   "commit": "aa00f42b0fd76d1e7ba1567778872b246242d901",
+   "path": "hub/shared/chart-export-auto.js",
+   "git_blob": "a676066ee5f77219fc09b0bfb973293307dd6840",
+   "sha256": "a9c86241bb5b291b42d0a14ba388e952d2126ba5bd9ca747407ac2466543c00d",
+   "bytes": 12442
+  },
+  {
+   "archive_path": "app/fixed/allmeta/hub/shared/a11y-landmarks.js",
+   "repo": "allmeta",
+   "commit": "aa00f42b0fd76d1e7ba1567778872b246242d901",
+   "path": "hub/shared/a11y-landmarks.js",
+   "git_blob": "293c9ad23a84810b4831da3cc2834899c75af9e8",
+   "sha256": "f7a89f3c72dd80f666d16d52592a7e60f45fba62efc9dfeb4c2faf7fb0e8b5a2",
+   "bytes": 1904
+  },
+  {
+   "archive_path": "app/fixed/allmeta/hub/shared/results-export.js",
+   "repo": "allmeta",
+   "commit": "aa00f42b0fd76d1e7ba1567778872b246242d901",
+   "path": "hub/shared/results-export.js",
+   "git_blob": "0de1e0d5dce72e0216ab6cf865d5b04d7cc4cf44",
+   "sha256": "aa484e6bd3cbe2098e677e171b07fdc82ab73027637d56e3b59635aa831b545d",
+   "bytes": 7748
+  },
+  {
+   "archive_path": "app/original/rmst-meta/rmst-meta.html",
+   "repo": "rmst-meta",
+   "commit": "d2f70cc4ecbcdc3328d6d1bfae1eb3595150b852",
+   "path": "rmst-meta.html",
+   "git_blob": "0872a2e54ce80ff2a81d581ea89433508739ef04",
+   "sha256": "1a602544fd8772fa79c86b956cdd648b00009d04fabccd5af3fa867eeb44a26f",
+   "bytes": 71923
+  },
+  {
+   "archive_path": "app/fixed/rmst-meta/rmst-meta.html",
+   "repo": "rmst-meta",
+   "commit": "aed1cc32b4a26e95c90db00591264d4ecf17520d",
+   "path": "rmst-meta.html",
+   "git_blob": "35f451759310332eeb48cb0df9c578c5977b1999",
+   "sha256": "4c7bde478a729293f2a4b6cdb406af18ce0e471258b9071b499e0e48b0a58dfd",
+   "bytes": 74733
+  }
+ ]
+}

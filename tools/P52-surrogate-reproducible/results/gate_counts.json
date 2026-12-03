@@ -1,0 +1,47 @@
+{
+  "pre_registered_rules": {
+    "original": {
+      "passed": 4401,
+      "total": 4423,
+      "ties": 0
+    },
+    "fixed": {
+      "passed": 4412,
+      "total": 4423,
+      "ties": 0
+    }
+  },
+  "amended_rules_A1_A2": {
+    "original": {
+      "passed": 4403,
+      "total": 4423,
+      "ties": 0
+    },
+    "fixed": {
+      "passed": 4423,
+      "total": 4423,
+      "ties": 0
+    }
+  },
+  "oracle_selfchecks": {
+    "passed": 555,
+    "total": 555
+  },
+  "planted": {
+    "P1": true,
+    "P2": true,
+    "P3": true
+  },
+  "worked_example": {
+    "original": {
+      "passed": 61,
+      "total": 61,
+      "ties": 0
+    },
+    "fixed": {
+      "passed": 61,
+      "total": 61,
+      "ties": 0
+    }
+  }
+}

@@ -1,0 +1,2264 @@
+[
+ {
+  "scope": "A",
+  "id": "veteran@tau1|REML",
+  "method": "REML",
+  "kind": "corpus",
+  "fitset": "veteran@tau1",
+  "tau": "103",
+  "unit": "days"
+ },
+ {
+  "scope": "A",
+  "id": "veteran@tau1|PM",
+  "method": "PM",
+  "kind": "corpus",
+  "fitset": "veteran@tau1",
+  "tau": "103",
+  "unit": "days"
+ },
+ {
+  "scope": "A",
+  "id": "veteran@tau1|DL",
+  "method": "DL",
+  "kind": "corpus",
+  "fitset": "veteran@tau1",
+  "tau": "103",
+  "unit": "days"
+ },
+ {
+  "scope": "A",
+  "id": "veteran@tau1|FE",
+  "method": "FE",
+  "kind": "corpus",
+  "fitset": "veteran@tau1",
+  "tau": "103",
+  "unit": "days"
+ },
+ {
+  "scope": "B",
+  "id": "veteran@tau1|diff",
+  "kind": "corpus",
+  "mode": "diff",
+  "fitset": "veteran@tau1",
+  "tau": "103",
+  "unit": "days"
+ },
+ {
+  "scope": "B",
+  "id": "veteran@tau1|twoarm",
+  "kind": "corpus",
+  "mode": "twoarm",
+  "fitset": "veteran@tau1",
+  "tau": "103",
+  "unit": "days",
+  "arms": [
+   {
+    "label": "veteran adeno",
+    "stratum": "adeno",
+    "n1": 18,
+    "n0": 9,
+    "rmst1": "53.722222222222221",
+    "se1": "7.5763064943296712",
+    "rmst0": "61.555555555555543",
+    "se0": "14.339887486094669",
+    "diff": "-7.8333333333333215",
+    "se": "16.218285766685593",
+    "survRM2_diff": "-7.8333333333333215",
+    "survRM2_lo": "-39.620589327015651",
+    "survRM2_hi": "23.953922660349011"
+   },
+   {
+    "label": "veteran large",
+    "stratum": "large",
+    "n1": 12,
+    "n0": 15,
+    "rmst1": "70.749999999999986",
+    "se1": "9.8376579473413717",
+    "rmst0": "96.733333333333334",
+    "se0": "5.8503307915339606",
+    "diff": "-25.983333333333348",
+    "se": "11.445780194432324",
+    "survRM2_diff": "-25.983333333333348",
+    "survRM2_lo": "-48.416650289382559",
+    "survRM2_hi": "-3.5500163772841411"
+   },
+   {
+    "label": "veteran smallcell",
+    "stratum": "smallcell",
+    "n1": 18,
+    "n0": 30,
+    "rmst1": "47.166666666666671",
+    "se1": "8.475909944231125",
+    "rmst0": "55.199999999999996",
+    "se0": "6.7949981604118186",
+    "diff": "-8.0333333333333243",
+    "se": "10.863381121120444",
+    "survRM2_diff": "-8.0333333333333243",
+    "survRM2_lo": "-29.325169081061745",
+    "survRM2_hi": "13.258502414395096"
+   },
+   {
+    "label": "veteran squamous",
+    "stratum": "squamous",
+    "n1": 20,
+    "n0": 15,
+    "rmst1": "74.399999999999991",
+    "se1": "8.9424269636380025",
+    "rmst0": "76.115151515151524",
+    "se0": "9.7245953365264768",
+    "diff": "-1.7151515151515326",
+    "se": "13.211160223810491",
+    "survRM2_diff": "-1.7151515151515326",
+    "survRM2_lo": "-27.608549747808208",
+    "survRM2_hi": "24.178246717505143"
+   }
+  ]
+ },
+ {
+  "scope": "A",
+  "id": "veteran@tau2|REML",
+  "method": "REML",
+  "kind": "corpus",
+  "fitset": "veteran@tau2",
+  "tau": "52",
+  "unit": "days"
+ },
+ {
+  "scope": "A",
+  "id": "veteran@tau2|PM",
+  "method": "PM",
+  "kind": "corpus",
+  "fitset": "veteran@tau2",
+  "tau": "52",
+  "unit": "days"
+ },
+ {
+  "scope": "A",
+  "id": "veteran@tau2|DL",
+  "method": "DL",
+  "kind": "corpus",
+  "fitset": "veteran@tau2",
+  "tau": "52",
+  "unit": "days"
+ },
+ {
+  "scope": "A",
+  "id": "veteran@tau2|FE",
+  "method": "FE",
+  "kind": "corpus",
+  "fitset": "veteran@tau2",
+  "tau": "52",
+  "unit": "days"
+ },
+ {
+  "scope": "B",
+  "id": "veteran@tau2|diff",
+  "kind": "corpus",
+  "mode": "diff",
+  "fitset": "veteran@tau2",
+  "tau": "52",
+  "unit": "days"
+ },
+ {
+  "scope": "B",
+  "id": "veteran@tau2|twoarm",
+  "kind": "corpus",
+  "mode": "twoarm",
+  "fitset": "veteran@tau2",
+  "tau": "52",
+  "unit": "days",
+  "arms": [
+   {
+    "label": "veteran adeno",
+    "stratum": "adeno",
+    "n1": 18,
+    "n0": 9,
+    "rmst1": "39.055555555555557",
+    "se1": "3.8236368685593445",
+    "rmst0": "35.333333333333329",
+    "se0": "6.7823299831252672",
+    "diff": "3.7222222222222285",
+    "se": "7.7858974372005632",
+    "survRM2_diff": "3.7222222222222285",
+    "survRM2_lo": "-11.53785634201358",
+    "survRM2_hi": "18.982300786458037"
+   },
+   {
+    "label": "veteran large",
+    "stratum": "large",
+    "n1": 12,
+    "n0": 15,
+    "rmst1": "45.166666666666664",
+    "se1": "3.7152712876371141",
+    "rmst0": "49.333333333333336",
+    "se0": "2.5762447548781227",
+    "diff": "-4.1666666666666714",
+    "se": "4.5210925424921111",
+    "survRM2_diff": "-4.1666666666666714",
+    "survRM2_lo": "-13.027845220723831",
+    "survRM2_hi": "4.6945118873904885"
+   },
+   {
+    "label": "veteran smallcell",
+    "stratum": "smallcell",
+    "n1": 18,
+    "n0": 30,
+    "rmst1": "32.722222222222221",
+    "se1": "4.3210692232159884",
+    "rmst0": "37.333333333333329",
+    "se0": "3.1980318021257084",
+    "diff": "-4.6111111111111072",
+    "se": "5.3757833512179252",
+    "survRM2_diff": "-4.6111111111111072",
+    "survRM2_lo": "-15.147452868188275",
+    "survRM2_hi": "5.9252306459660602"
+   },
+   {
+    "label": "veteran squamous",
+    "stratum": "squamous",
+    "n1": 20,
+    "n0": 15,
+    "rmst1": "41.25",
+    "se1": "3.83984049147878",
+    "rmst0": "42.806060606060612",
+    "se0": "4.3365008233778477",
+    "diff": "-1.5560606060606119",
+    "se": "5.7922028962353131",
+    "survRM2_diff": "-1.5560606060606119",
+    "survRM2_lo": "-12.908569673830415",
+    "survRM2_hi": "9.7964484617091916"
+   }
+  ]
+ },
+ {
+  "scope": "A",
+  "id": "pbc@tau1|REML",
+  "method": "REML",
+  "kind": "corpus",
+  "fitset": "pbc@tau1",
+  "tau": "4427",
+  "unit": "days"
+ },
+ {
+  "scope": "A",
+  "id": "pbc@tau1|PM",
+  "method": "PM",
+  "kind": "corpus",
+  "fitset": "pbc@tau1",
+  "tau": "4427",
+  "unit": "days"
+ },
+ {
+  "scope": "A",
+  "id": "pbc@tau1|DL",
+  "method": "DL",
+  "kind": "corpus",
+  "fitset": "pbc@tau1",
+  "tau": "4427",
+  "unit": "days"
+ },
+ {
+  "scope": "A",
+  "id": "pbc@tau1|FE",
+  "method": "FE",
+  "kind": "corpus",
+  "fitset": "pbc@tau1",
+  "tau": "4427",
+  "unit": "days"
+ },
+ {
+  "scope": "B",
+  "id": "pbc@tau1|diff",
+  "kind": "corpus",
+  "mode": "diff",
+  "fitset": "pbc@tau1",
+  "tau": "4427",
+  "unit": "days"
+ },
+ {
+  "scope": "B",
+  "id": "pbc@tau1|twoarm",
+  "kind": "corpus",
+  "mode": "twoarm",
+  "fitset": "pbc@tau1",
+  "tau": "4427",
+  "unit": "days",
+  "arms": [
+   {
+    "label": "pbc stage 2",
+    "stratum": "stage 2",
+    "n1": 35,
+    "n0": 32,
+    "rmst1": "3413.9968758395421",
+    "se1": "233.87144610469846",
+    "rmst0": "3753.9338181818189",
+    "se0": "231.05973136306571",
+    "diff": "-339.93694234227678",
+    "se": "328.76200017744594",
+    "survRM2_diff": "-339.93694234227678",
+    "survRM2_lo": "-984.29862217542154",
+    "survRM2_hi": "304.42473749086798"
+   },
+   {
+    "label": "pbc stage 3",
+    "stratum": "stage 3",
+    "n1": 56,
+    "n0": 64,
+    "rmst1": "3160.163107641803",
+    "se1": "210.58908501821472",
+    "rmst0": "3078.4933532356063",
+    "se0": "204.67391250606957",
+    "diff": "81.669754406196716",
+    "se": "293.66506974672882",
+    "survRM2_diff": "81.669754406196716",
+    "survRM2_lo": "-493.90320581483468",
+    "survRM2_hi": "657.24271462722811"
+   },
+   {
+    "label": "pbc stage 4",
+    "stratum": "stage 4",
+    "n1": 55,
+    "n0": 54,
+    "rmst1": "1986.6017299406112",
+    "se1": "242.695699779113",
+    "rmst0": "2229.779442177864",
+    "se0": "242.06978671341642",
+    "diff": "-243.17771223725276",
+    "se": "342.7812485109888",
+    "survRM2_diff": "-243.17771223725276",
+    "survRM2_lo": "-915.01661389446474",
+    "survRM2_hi": "428.66118941995921"
+   }
+  ]
+ },
+ {
+  "scope": "A",
+  "id": "pbc@tau2|REML",
+  "method": "REML",
+  "kind": "corpus",
+  "fitset": "pbc@tau2",
+  "tau": "2214",
+  "unit": "days"
+ },
+ {
+  "scope": "A",
+  "id": "pbc@tau2|PM",
+  "method": "PM",
+  "kind": "corpus",
+  "fitset": "pbc@tau2",
+  "tau": "2214",
+  "unit": "days"
+ },
+ {
+  "scope": "A",
+  "id": "pbc@tau2|DL",
+  "method": "DL",
+  "kind": "corpus",
+  "fitset": "pbc@tau2",
+  "tau": "2214",
+  "unit": "days"
+ },
+ {
+  "scope": "A",
+  "id": "pbc@tau2|FE",
+  "method": "FE",
+  "kind": "corpus",
+  "fitset": "pbc@tau2",
+  "tau": "2214",
+  "unit": "days"
+ },
+ {
+  "scope": "B",
+  "id": "pbc@tau2|diff",
+  "kind": "corpus",
+  "mode": "diff",
+  "fitset": "pbc@tau2",
+  "tau": "2214",
+  "unit": "days"
+ },
+ {
+  "scope": "B",
+  "id": "pbc@tau2|twoarm",
+  "kind": "corpus",
+  "mode": "twoarm",
+  "fitset": "pbc@tau2",
+  "tau": "2214",
+  "unit": "days",
+  "arms": [
+   {
+    "label": "pbc stage 2",
+    "stratum": "stage 2",
+    "n1": 35,
+    "n0": 32,
+    "rmst1": "2088.7656333333334",
+    "se1": "61.390760437537445",
+    "rmst0": "2089.3042140151515",
+    "se0": "76.970236052628863",
+    "diff": "-0.53858068181807539",
+    "se": "98.454267074091405",
+    "survRM2_diff": "-0.53858068181807539",
+    "survRM2_lo": "-193.50539827132488",
+    "survRM2_hi": "192.42823690768873"
+   },
+   {
+    "label": "pbc stage 3",
+    "stratum": "stage 3",
+    "n1": 56,
+    "n0": 64,
+    "rmst1": "1985.2593290806335",
+    "se1": "67.638005382014796",
+    "rmst0": "1940.7624049760479",
+    "se0": "64.74589301396847",
+    "diff": "44.49692410458556",
+    "se": "93.631887913433175",
+    "survRM2_diff": "44.49692410458556",
+    "survRM2_lo": "-139.0182040102346",
+    "survRM2_hi": "228.01205221940572"
+   },
+   {
+    "label": "pbc stage 4",
+    "stratum": "stage 4",
+    "n1": 55,
+    "n0": 54,
+    "rmst1": "1435.5110148282176",
+    "se1": "102.89753793746519",
+    "rmst0": "1436.9077642551274",
+    "se0": "117.90553234086269",
+    "diff": "-1.3967494269097642",
+    "se": "156.49159041358837",
+    "survRM2_diff": "-1.3967494269097642",
+    "survRM2_lo": "-308.11463052093649",
+    "survRM2_hi": "305.32113166711696"
+   }
+  ]
+ },
+ {
+  "scope": "A",
+  "id": "colon@tau1|REML",
+  "method": "REML",
+  "kind": "corpus",
+  "fitset": "colon@tau1",
+  "tau": "2716",
+  "unit": "days"
+ },
+ {
+  "scope": "A",
+  "id": "colon@tau1|PM",
+  "method": "PM",
+  "kind": "corpus",
+  "fitset": "colon@tau1",
+  "tau": "2716",
+  "unit": "days"
+ },
+ {
+  "scope": "A",
+  "id": "colon@tau1|DL",
+  "method": "DL",
+  "kind": "corpus",
+  "fitset": "colon@tau1",
+  "tau": "2716",
+  "unit": "days"
+ },
+ {
+  "scope": "A",
+  "id": "colon@tau1|FE",
+  "method": "FE",
+  "kind": "corpus",
+  "fitset": "colon@tau1",
+  "tau": "2716",
+  "unit": "days"
+ },
+ {
+  "scope": "B",
+  "id": "colon@tau1|diff",
+  "kind": "corpus",
+  "mode": "diff",
+  "fitset": "colon@tau1",
+  "tau": "2716",
+  "unit": "days"
+ },
+ {
+  "scope": "B",
+  "id": "colon@tau1|twoarm",
+  "kind": "corpus",
+  "mode": "twoarm",
+  "fitset": "colon@tau1",
+  "tau": "2716",
+  "unit": "days",
+  "arms": [
+   {
+    "label": "colon extent 1",
+    "stratum": "extent 1",
+    "n1": 10,
+    "n0": 8,
+    "rmst1": "2288.9000000000001",
+    "se1": "270.12198910862475",
+    "rmst0": "2459.625",
+    "se0": "239.81685313354231",
+    "diff": "-170.72499999999991",
+    "se": "361.21740274642775",
+    "survRM2_diff": "-170.72499999999991",
+    "survRM2_lo": "-878.69809997209779",
+    "survRM2_hi": "537.24809997209798"
+   },
+   {
+    "label": "colon extent 2",
+    "stratum": "extent 2",
+    "n1": 32,
+    "n0": 38,
+    "rmst1": "2340.829944981213",
+    "se1": "120.72927211958648",
+    "rmst0": "2045.8187751196178",
+    "se0": "145.73713842229307",
+    "diff": "295.01116986159514",
+    "se": "189.24817214980908",
+    "survRM2_diff": "295.01116986159514",
+    "survRM2_lo": "-75.908431692066642",
+    "survRM2_hi": "665.93077141525691"
+   },
+   {
+    "label": "colon extent 3",
+    "stratum": "extent 3",
+    "n1": 251,
+    "n0": 249,
+    "rmst1": "1951.3050325625736",
+    "se1": "61.124285655044638",
+    "rmst0": "1721.3272162778972",
+    "se0": "61.926977444446734",
+    "diff": "229.97781628467646",
+    "se": "87.012233807922158",
+    "survRM2_diff": "229.97781628467646",
+    "survRM2_lo": "59.4369718067706",
+    "survRM2_hi": "400.51866076258233"
+   },
+   {
+    "label": "colon extent 4",
+    "stratum": "extent 4",
+    "n1": 11,
+    "n0": 20,
+    "rmst1": "1492.9999999999995",
+    "se1": "346.59116840526798",
+    "rmst0": "1437.2837500000001",
+    "se0": "228.03013083077249",
+    "diff": "55.716249999999491",
+    "se": "414.87730545696041",
+    "survRM2_diff": "55.716249999999491",
+    "survRM2_lo": "-757.42832669866561",
+    "survRM2_hi": "868.8608266986646"
+   }
+  ]
+ },
+ {
+  "scope": "A",
+  "id": "colon@tau2|REML",
+  "method": "REML",
+  "kind": "corpus",
+  "fitset": "colon@tau2",
+  "tau": "1358",
+  "unit": "days"
+ },
+ {
+  "scope": "A",
+  "id": "colon@tau2|PM",
+  "method": "PM",
+  "kind": "corpus",
+  "fitset": "colon@tau2",
+  "tau": "1358",
+  "unit": "days"
+ },
+ {
+  "scope": "A",
+  "id": "colon@tau2|DL",
+  "method": "DL",
+  "kind": "corpus",
+  "fitset": "colon@tau2",
+  "tau": "1358",
+  "unit": "days"
+ },
+ {
+  "scope": "A",
+  "id": "colon@tau2|FE",
+  "method": "FE",
+  "kind": "corpus",
+  "fitset": "colon@tau2",
+  "tau": "1358",
+  "unit": "days"
+ },
+ {
+  "scope": "B",
+  "id": "colon@tau2|diff",
+  "kind": "corpus",
+  "mode": "diff",
+  "fitset": "colon@tau2",
+  "tau": "1358",
+  "unit": "days"
+ },
+ {
+  "scope": "B",
+  "id": "colon@tau2|twoarm",
+  "kind": "corpus",
+  "mode": "twoarm",
+  "fitset": "colon@tau2",
+  "tau": "1358",
+  "unit": "days",
+  "arms": [
+   {
+    "label": "colon extent 1",
+    "stratum": "extent 1",
+    "n1": 10,
+    "n0": 8,
+    "rmst1": "1202.5",
+    "se1": "98.347470735143972",
+    "rmst0": "1271.375",
+    "se0": "81.030267782323165",
+    "diff": "-68.875",
+    "se": "127.42891860513845",
+    "survRM2_diff": "-68.875",
+    "survRM2_lo": "-318.63109105495732",
+    "survRM2_hi": "180.88109105495732"
+   },
+   {
+    "label": "colon extent 2",
+    "stratum": "extent 2",
+    "n1": 32,
+    "n0": 38,
+    "rmst1": "1277.8125",
+    "se1": "41.107719524344667",
+    "rmst0": "1173.7105263157896",
+    "se0": "53.038596043016817",
+    "diff": "104.10197368421041",
+    "se": "67.103928906633385",
+    "survRM2_diff": "104.10197368421041",
+    "survRM2_lo": "-27.419310193927231",
+    "survRM2_hi": "235.62325756234804"
+   },
+   {
+    "label": "colon extent 3",
+    "stratum": "extent 3",
+    "n1": 251,
+    "n0": 249,
+    "rmst1": "1130.1170347511688",
+    "se1": "24.559120782918935",
+    "rmst0": "1069.9718875502015",
+    "se0": "25.250522579811815",
+    "diff": "60.145147200967358",
+    "se": "35.224129573114894",
+    "survRM2_diff": "60.145147200967358",
+    "survRM2_lo": "-8.8928781491100324",
+    "survRM2_hi": "129.18317255104475"
+   },
+   {
+    "label": "colon extent 4",
+    "stratum": "extent 4",
+    "n1": 11,
+    "n0": 20,
+    "rmst1": "875.72727272727252",
+    "se1": "156.31014364641157",
+    "rmst0": "938.47187499999995",
+    "se0": "100.40288796150608",
+    "diff": "-62.744602272727434",
+    "se": "185.77836504225289",
+    "survRM2_diff": "-62.744602272727434",
+    "survRM2_lo": "-426.86350686227797",
+    "survRM2_hi": "301.3743023168231"
+   }
+  ]
+ },
+ {
+  "scope": "A",
+  "id": "gbsg@tau1|REML",
+  "method": "REML",
+  "kind": "corpus",
+  "fitset": "gbsg@tau1",
+  "tau": "2205",
+  "unit": "days"
+ },
+ {
+  "scope": "A",
+  "id": "gbsg@tau1|PM",
+  "method": "PM",
+  "kind": "corpus",
+  "fitset": "gbsg@tau1",
+  "tau": "2205",
+  "unit": "days"
+ },
+ {
+  "scope": "A",
+  "id": "gbsg@tau1|DL",
+  "method": "DL",
+  "kind": "corpus",
+  "fitset": "gbsg@tau1",
+  "tau": "2205",
+  "unit": "days"
+ },
+ {
+  "scope": "A",
+  "id": "gbsg@tau1|FE",
+  "method": "FE",
+  "kind": "corpus",
+  "fitset": "gbsg@tau1",
+  "tau": "2205",
+  "unit": "days"
+ },
+ {
+  "scope": "B",
+  "id": "gbsg@tau1|diff",
+  "kind": "corpus",
+  "mode": "diff",
+  "fitset": "gbsg@tau1",
+  "tau": "2205",
+  "unit": "days"
+ },
+ {
+  "scope": "B",
+  "id": "gbsg@tau1|twoarm",
+  "kind": "corpus",
+  "mode": "twoarm",
+  "fitset": "gbsg@tau1",
+  "tau": "2205",
+  "unit": "days",
+  "arms": [
+   {
+    "label": "gbsg grade 1",
+    "stratum": "grade 1",
+    "n1": 33,
+    "n0": 48,
+    "rmst1": "1929.6229961549836",
+    "se1": "100.98904388916628",
+    "rmst0": "1819.7641772054924",
+    "se0": "94.055611255663521",
+    "diff": "109.85881894949125",
+    "se": "138.00451077528027",
+    "survRM2_diff": "109.85881894949125",
+    "survRM2_lo": "-160.62505187412785",
+    "survRM2_hi": "380.34268977311035"
+   },
+   {
+    "label": "gbsg grade 2",
+    "stratum": "grade 2",
+    "n1": 163,
+    "n0": 281,
+    "rmst1": "1628.3649320612431",
+    "se1": "57.384893739523363",
+    "rmst0": "1401.1637330108686",
+    "se0": "48.833870020982715",
+    "diff": "227.2011990503745",
+    "se": "75.350997941119672",
+    "survRM2_diff": "227.2011990503745",
+    "survRM2_lo": "79.515956886628203",
+    "survRM2_hi": "374.88644121412079"
+   },
+   {
+    "label": "gbsg grade 3",
+    "stratum": "grade 3",
+    "n1": 50,
+    "n0": 111,
+    "rmst1": "1376.2080439193219",
+    "se1": "126.41976101941664",
+    "rmst0": "1305.696658375934",
+    "se0": "81.877745471632196",
+    "diff": "70.51138554338786",
+    "se": "150.61846228043825",
+    "survRM2_diff": "70.51138554338786",
+    "survRM2_lo": "-224.69537593307564",
+    "survRM2_hi": "365.71814701985136"
+   }
+  ]
+ },
+ {
+  "scope": "A",
+  "id": "gbsg@tau2|REML",
+  "method": "REML",
+  "kind": "corpus",
+  "fitset": "gbsg@tau2",
+  "tau": "1102",
+  "unit": "days"
+ },
+ {
+  "scope": "A",
+  "id": "gbsg@tau2|PM",
+  "method": "PM",
+  "kind": "corpus",
+  "fitset": "gbsg@tau2",
+  "tau": "1102",
+  "unit": "days"
+ },
+ {
+  "scope": "A",
+  "id": "gbsg@tau2|DL",
+  "method": "DL",
+  "kind": "corpus",
+  "fitset": "gbsg@tau2",
+  "tau": "1102",
+  "unit": "days"
+ },
+ {
+  "scope": "A",
+  "id": "gbsg@tau2|FE",
+  "method": "FE",
+  "kind": "corpus",
+  "fitset": "gbsg@tau2",
+  "tau": "1102",
+  "unit": "days"
+ },
+ {
+  "scope": "B",
+  "id": "gbsg@tau2|diff",
+  "kind": "corpus",
+  "mode": "diff",
+  "fitset": "gbsg@tau2",
+  "tau": "1102",
+  "unit": "days"
+ },
+ {
+  "scope": "B",
+  "id": "gbsg@tau2|twoarm",
+  "kind": "corpus",
+  "mode": "twoarm",
+  "fitset": "gbsg@tau2",
+  "tau": "1102",
+  "unit": "days",
+  "arms": [
+   {
+    "label": "gbsg grade 1",
+    "stratum": "grade 1",
+    "n1": 33,
+    "n0": 48,
+    "rmst1": "1060.9984472049689",
+    "se1": "24.444860175490572",
+    "rmst0": "1041.9685802193069",
+    "se0": "21.506479314665278",
+    "diff": "19.029866985662011",
+    "se": "32.558867325375594",
+    "survRM2_diff": "19.029866985662011",
+    "survRM2_lo": "-44.784340349492098",
+    "survRM2_hi": "82.844074320816119"
+   },
+   {
+    "label": "gbsg grade 2",
+    "stratum": "grade 2",
+    "n1": 163,
+    "n0": 281,
+    "rmst1": "971.91971366559699",
+    "se1": "19.298324696101197",
+    "rmst0": "887.35476873342122",
+    "se0": "18.535141802993266",
+    "diff": "84.564944932175763",
+    "se": "26.757743136019858",
+    "survRM2_diff": "84.564944932175763",
+    "survRM2_lo": "32.120732078003009",
+    "survRM2_hi": "137.00915778634851"
+   },
+   {
+    "label": "gbsg grade 3",
+    "stratum": "grade 3",
+    "n1": 50,
+    "n0": 111,
+    "rmst1": "813.98216175359016",
+    "se1": "50.955366344929473",
+    "rmst0": "831.51797369725614",
+    "se0": "33.309565862690832",
+    "diff": "-17.535811943665976",
+    "se": "60.876732314628299",
+    "survRM2_diff": "-17.535811943665976",
+    "survRM2_lo": "-136.8520147768231",
+    "survRM2_hi": "101.78039088949114"
+   }
+  ]
+ },
+ {
+  "scope": "A",
+  "id": "rotterdam@tau1|REML",
+  "method": "REML",
+  "kind": "corpus",
+  "fitset": "rotterdam@tau1",
+  "tau": "5334",
+  "unit": "days"
+ },
+ {
+  "scope": "A",
+  "id": "rotterdam@tau1|PM",
+  "method": "PM",
+  "kind": "corpus",
+  "fitset": "rotterdam@tau1",
+  "tau": "5334",
+  "unit": "days"
+ },
+ {
+  "scope": "A",
+  "id": "rotterdam@tau1|DL",
+  "method": "DL",
+  "kind": "corpus",
+  "fitset": "rotterdam@tau1",
+  "tau": "5334",
+  "unit": "days"
+ },
+ {
+  "scope": "A",
+  "id": "rotterdam@tau1|FE",
+  "method": "FE",
+  "kind": "corpus",
+  "fitset": "rotterdam@tau1",
+  "tau": "5334",
+  "unit": "days"
+ },
+ {
+  "scope": "B",
+  "id": "rotterdam@tau1|diff",
+  "kind": "corpus",
+  "mode": "diff",
+  "fitset": "rotterdam@tau1",
+  "tau": "5334",
+  "unit": "days"
+ },
+ {
+  "scope": "B",
+  "id": "rotterdam@tau1|twoarm",
+  "kind": "corpus",
+  "mode": "twoarm",
+  "fitset": "rotterdam@tau1",
+  "tau": "5334",
+  "unit": "days",
+  "arms": [
+   {
+    "label": "rotterdam size <=20",
+    "stratum": "size <=20",
+    "n1": 239,
+    "n0": 1148,
+    "rmst1": "4058.4400339227632",
+    "se1": "120.44019786558734",
+    "rmst0": "4110.8918101471063",
+    "se0": "55.453137380922541",
+    "diff": "-52.451776224343121",
+    "se": "132.59295496854008",
+    "survRM2_diff": "-52.451776224343121",
+    "survRM2_lo": "-312.32919256642276",
+    "survRM2_hi": "207.42564011773652"
+   },
+   {
+    "label": "rotterdam size >50",
+    "stratum": "size >50",
+    "n1": 78,
+    "n0": 226,
+    "rmst1": "2627.2204611398515",
+    "se1": "218.46769079049653",
+    "rmst0": "2228.726162292327",
+    "se0": "119.02866659056758",
+    "diff": "398.49429884752453",
+    "se": "248.78897762895465",
+    "survRM2_diff": "398.49429884752453",
+    "survRM2_lo": "-89.1231370557677",
+    "survRM2_hi": "886.11173475081682"
+   },
+   {
+    "label": "rotterdam size 20-50",
+    "stratum": "size 20-50",
+    "n1": 263,
+    "n0": 1028,
+    "rmst1": "3339.7286575164721",
+    "se1": "123.4486267534808",
+    "rmst0": "3279.7720913578219",
+    "se0": "62.553214293067406",
+    "diff": "59.956566158650276",
+    "se": "138.39244222758202",
+    "survRM2_diff": "59.956566158650276",
+    "survRM2_lo": "-211.2876363399505",
+    "survRM2_hi": "331.20076865725105"
+   }
+  ]
+ },
+ {
+  "scope": "A",
+  "id": "rotterdam@tau2|REML",
+  "method": "REML",
+  "kind": "corpus",
+  "fitset": "rotterdam@tau2",
+  "tau": "2667",
+  "unit": "days"
+ },
+ {
+  "scope": "A",
+  "id": "rotterdam@tau2|PM",
+  "method": "PM",
+  "kind": "corpus",
+  "fitset": "rotterdam@tau2",
+  "tau": "2667",
+  "unit": "days"
+ },
+ {
+  "scope": "A",
+  "id": "rotterdam@tau2|DL",
+  "method": "DL",
+  "kind": "corpus",
+  "fitset": "rotterdam@tau2",
+  "tau": "2667",
+  "unit": "days"
+ },
+ {
+  "scope": "A",
+  "id": "rotterdam@tau2|FE",
+  "method": "FE",
+  "kind": "corpus",
+  "fitset": "rotterdam@tau2",
+  "tau": "2667",
+  "unit": "days"
+ },
+ {
+  "scope": "B",
+  "id": "rotterdam@tau2|diff",
+  "kind": "corpus",
+  "mode": "diff",
+  "fitset": "rotterdam@tau2",
+  "tau": "2667",
+  "unit": "days"
+ },
+ {
+  "scope": "B",
+  "id": "rotterdam@tau2|twoarm",
+  "kind": "corpus",
+  "mode": "twoarm",
+  "fitset": "rotterdam@tau2",
+  "tau": "2667",
+  "unit": "days",
+  "arms": [
+   {
+    "label": "rotterdam size <=20",
+    "stratum": "size <=20",
+    "n1": 239,
+    "n0": 1148,
+    "rmst1": "2357.6563925927767",
+    "se1": "41.268624149690645",
+    "rmst0": "2388.2798441861614",
+    "se0": "17.923214616120529",
+    "diff": "-30.623451593384743",
+    "se": "44.992676752822192",
+    "survRM2_diff": "-30.623451593384743",
+    "survRM2_lo": "-118.80747759696877",
+    "survRM2_hi": "57.56057441019928"
+   },
+   {
+    "label": "rotterdam size >50",
+    "stratum": "size >50",
+    "n1": 78,
+    "n0": 226,
+    "rmst1": "1862.4458224036478",
+    "se1": "97.166659227620897",
+    "rmst0": "1682.9990643456761",
+    "se0": "59.712349531332364",
+    "diff": "179.44675805797169",
+    "se": "114.04790375981759",
+    "survRM2_diff": "179.44675805797169",
+    "survRM2_lo": "-44.083025823560945",
+    "survRM2_hi": "402.97654193950433"
+   },
+   {
+    "label": "rotterdam size 20-50",
+    "stratum": "size 20-50",
+    "n1": 263,
+    "n0": 1028,
+    "rmst1": "2092.108028487402",
+    "se1": "48.200924649542387",
+    "rmst0": "2114.9637911952336",
+    "se0": "24.552768308978049",
+    "diff": "-22.855762707831673",
+    "se": "54.094062231498384",
+    "survRM2_diff": "-22.855762707831673",
+    "survRM2_lo": "-128.87817645903687",
+    "survRM2_hi": "83.166651043373506"
+   }
+  ]
+ },
+ {
+  "scope": "A",
+  "id": "lung@tau1|REML",
+  "method": "REML",
+  "kind": "corpus",
+  "fitset": "lung@tau1",
+  "tau": "814",
+  "unit": "days"
+ },
+ {
+  "scope": "A",
+  "id": "lung@tau1|PM",
+  "method": "PM",
+  "kind": "corpus",
+  "fitset": "lung@tau1",
+  "tau": "814",
+  "unit": "days"
+ },
+ {
+  "scope": "A",
+  "id": "lung@tau1|DL",
+  "method": "DL",
+  "kind": "corpus",
+  "fitset": "lung@tau1",
+  "tau": "814",
+  "unit": "days"
+ },
+ {
+  "scope": "A",
+  "id": "lung@tau1|FE",
+  "method": "FE",
+  "kind": "corpus",
+  "fitset": "lung@tau1",
+  "tau": "814",
+  "unit": "days"
+ },
+ {
+  "scope": "B",
+  "id": "lung@tau1|diff",
+  "kind": "corpus",
+  "mode": "diff",
+  "fitset": "lung@tau1",
+  "tau": "814",
+  "unit": "days"
+ },
+ {
+  "scope": "B",
+  "id": "lung@tau1|twoarm",
+  "kind": "corpus",
+  "mode": "twoarm",
+  "fitset": "lung@tau1",
+  "tau": "814",
+  "unit": "days",
+  "arms": [
+   {
+    "label": "lung ECOG 0",
+    "stratum": "ECOG 0",
+    "n1": 27,
+    "n0": 36,
+    "rmst1": "533.32689210950082",
+    "se1": "64.862654315342638",
+    "rmst0": "399.67100411636227",
+    "se0": "42.590023067375412",
+    "diff": "133.65588799313855",
+    "se": "77.595579704717764",
+    "survRM2_diff": "133.65588799313855",
+    "survRM2_lo": "-18.428653587615401",
+    "survRM2_hi": "285.74042957389247"
+   },
+   {
+    "label": "lung ECOG 1",
+    "stratum": "ECOG 1",
+    "n1": 42,
+    "n0": 71,
+    "rmst1": "462.03858291125016",
+    "se1": "39.618609493095029",
+    "rmst0": "316.88814619115556",
+    "se0": "27.110890740420789",
+    "diff": "145.1504367200946",
+    "se": "48.006610116789055",
+    "survRM2_diff": "145.1504367200946",
+    "survRM2_lo": "51.059209871331873",
+    "survRM2_hi": "239.24166356885735"
+   },
+   {
+    "label": "lung ECOG 2",
+    "stratum": "ECOG 2",
+    "n1": 21,
+    "n0": 29,
+    "rmst1": "300.95872033023733",
+    "se1": "44.619342744351336",
+    "rmst0": "226.06896551724139",
+    "se0": "40.112958582532663",
+    "diff": "74.889754812995932",
+    "se": "59.999459940751791",
+    "survRM2_diff": "74.889754812995932",
+    "survRM2_lo": "-42.707025762731277",
+    "survRM2_hi": "192.48653538872315"
+   }
+  ]
+ },
+ {
+  "scope": "A",
+  "id": "lung@tau2|REML",
+  "method": "REML",
+  "kind": "corpus",
+  "fitset": "lung@tau2",
+  "tau": "407",
+  "unit": "days"
+ },
+ {
+  "scope": "A",
+  "id": "lung@tau2|PM",
+  "method": "PM",
+  "kind": "corpus",
+  "fitset": "lung@tau2",
+  "tau": "407",
+  "unit": "days"
+ },
+ {
+  "scope": "A",
+  "id": "lung@tau2|DL",
+  "method": "DL",
+  "kind": "corpus",
+  "fitset": "lung@tau2",
+  "tau": "407",
+  "unit": "days"
+ },
+ {
+  "scope": "A",
+  "id": "lung@tau2|FE",
+  "method": "FE",
+  "kind": "corpus",
+  "fitset": "lung@tau2",
+  "tau": "407",
+  "unit": "days"
+ },
+ {
+  "scope": "B",
+  "id": "lung@tau2|diff",
+  "kind": "corpus",
+  "mode": "diff",
+  "fitset": "lung@tau2",
+  "tau": "407",
+  "unit": "days"
+ },
+ {
+  "scope": "B",
+  "id": "lung@tau2|twoarm",
+  "kind": "corpus",
+  "mode": "twoarm",
+  "fitset": "lung@tau2",
+  "tau": "407",
+  "unit": "days",
+  "arms": [
+   {
+    "label": "lung ECOG 0",
+    "stratum": "ECOG 0",
+    "n1": 27,
+    "n0": 36,
+    "rmst1": "349.00483091787441",
+    "se1": "21.047410477936655",
+    "rmst0": "304.20976592851588",
+    "se0": "21.822441866115877",
+    "diff": "44.795064989358536",
+    "se": "30.318516731970327",
+    "survRM2_diff": "44.795064989358536",
+    "survRM2_lo": "-14.628135869978308",
+    "survRM2_hi": "104.21826584869538"
+   },
+   {
+    "label": "lung ECOG 1",
+    "stratum": "ECOG 1",
+    "n1": 42,
+    "n0": 71,
+    "rmst1": "329.95746384810599",
+    "se1": "17.369072618543719",
+    "rmst0": "261.11242441003782",
+    "se0": "15.123924379631756",
+    "diff": "68.84503943806817",
+    "se": "23.03080051298836",
+    "survRM2_diff": "68.84503943806817",
+    "survRM2_lo": "23.705499897484394",
+    "survRM2_hi": "113.98457897865194"
+   },
+   {
+    "label": "lung ECOG 2",
+    "stratum": "ECOG 2",
+    "n1": 21,
+    "n0": 29,
+    "rmst1": "255.07931593690105",
+    "se1": "26.904113111370524",
+    "rmst0": "187.85057471264369",
+    "se0": "25.451769599306399",
+    "diff": "67.228741224257362",
+    "se": "37.035440837738072",
+    "survRM2_diff": "67.228741224257362",
+    "survRM2_lo": "-5.3593889692731693",
+    "survRM2_hi": "139.81687141778789"
+   }
+  ]
+ },
+ {
+  "scope": "A",
+  "id": "cgd@tau1|REML",
+  "method": "REML",
+  "kind": "corpus",
+  "fitset": "cgd@tau1",
+  "tau": "274",
+  "unit": "days"
+ },
+ {
+  "scope": "A",
+  "id": "cgd@tau1|PM",
+  "method": "PM",
+  "kind": "corpus",
+  "fitset": "cgd@tau1",
+  "tau": "274",
+  "unit": "days"
+ },
+ {
+  "scope": "A",
+  "id": "cgd@tau1|DL",
+  "method": "DL",
+  "kind": "corpus",
+  "fitset": "cgd@tau1",
+  "tau": "274",
+  "unit": "days"
+ },
+ {
+  "scope": "A",
+  "id": "cgd@tau1|FE",
+  "method": "FE",
+  "kind": "corpus",
+  "fitset": "cgd@tau1",
+  "tau": "274",
+  "unit": "days"
+ },
+ {
+  "scope": "B",
+  "id": "cgd@tau1|diff",
+  "kind": "corpus",
+  "mode": "diff",
+  "fitset": "cgd@tau1",
+  "tau": "274",
+  "unit": "days"
+ },
+ {
+  "scope": "B",
+  "id": "cgd@tau1|twoarm",
+  "kind": "corpus",
+  "mode": "twoarm",
+  "fitset": "cgd@tau1",
+  "tau": "274",
+  "unit": "days",
+  "arms": [
+   {
+    "label": "cgd center Amsterdam",
+    "stratum": "center Amsterdam",
+    "n1": 9,
+    "n0": 10,
+    "rmst1": "252.33333333333331",
+    "se1": "14.336347658923831",
+    "rmst0": "250.90000000000001",
+    "se0": "17.2327885149212",
+    "diff": "1.4333333333333087",
+    "se": "22.4165087423874",
+    "survRM2_diff": "1.4333333333333087",
+    "survRM2_lo": "-42.50221646087325",
+    "survRM2_hi": "45.368883127539867"
+   },
+   {
+    "label": "cgd center NIH",
+    "stratum": "center NIH",
+    "n1": 15,
+    "n0": 11,
+    "rmst1": "239.93333333333334",
+    "se1": "15.182875343745129",
+    "rmst0": "207.99999999999997",
+    "se0": "31.536676798151611",
+    "diff": "31.933333333333366",
+    "se": "35.001166940186124",
+    "survRM2_diff": "31.933333333333366",
+    "survRM2_lo": "-36.667693286305422",
+    "survRM2_hi": "100.53435995297215"
+   },
+   {
+    "label": "cgd center Scripps Institute",
+    "stratum": "center Scripps Institute",
+    "n1": 8,
+    "n0": 8,
+    "rmst1": "242.07499999999999",
+    "se1": "22.291941859672072",
+    "rmst0": "179.625",
+    "se0": "39.112792624344785",
+    "diff": "62.449999999999989",
+    "se": "45.019342717880718",
+    "survRM2_diff": "62.449999999999989",
+    "survRM2_lo": "-25.786290334711751",
+    "survRM2_hi": "150.68629033471171"
+   },
+   {
+    "label": "cgd center Univ. of Zurich",
+    "stratum": "center Univ. of Zurich",
+    "n1": 7,
+    "n0": 9,
+    "rmst1": "244.14285714285711",
+    "se1": "27.642342978923317",
+    "rmst0": "216.11111111111109",
+    "se0": "36.130915746799602",
+    "diff": "28.031746031746025",
+    "se": "45.49222129185123",
+    "survRM2_diff": "28.031746031746025",
+    "survRM2_lo": "-61.131369277008588",
+    "survRM2_hi": "117.19486134050064"
+   }
+  ]
+ },
+ {
+  "scope": "A",
+  "id": "cgd@tau2|REML",
+  "method": "REML",
+  "kind": "corpus",
+  "fitset": "cgd@tau2",
+  "tau": "137",
+  "unit": "days"
+ },
+ {
+  "scope": "A",
+  "id": "cgd@tau2|PM",
+  "method": "PM",
+  "kind": "corpus",
+  "fitset": "cgd@tau2",
+  "tau": "137",
+  "unit": "days"
+ },
+ {
+  "scope": "A",
+  "id": "cgd@tau2|DL",
+  "method": "DL",
+  "kind": "corpus",
+  "fitset": "cgd@tau2",
+  "tau": "137",
+  "unit": "days"
+ },
+ {
+  "scope": "A",
+  "id": "cgd@tau2|FE",
+  "method": "FE",
+  "kind": "corpus",
+  "fitset": "cgd@tau2",
+  "tau": "137",
+  "unit": "days"
+ },
+ {
+  "scope": "B",
+  "id": "cgd@tau2|diff",
+  "kind": "corpus",
+  "mode": "diff",
+  "fitset": "cgd@tau2",
+  "tau": "137",
+  "unit": "days"
+ },
+ {
+  "scope": "B",
+  "id": "cgd@tau2|twoarm",
+  "kind": "corpus",
+  "mode": "twoarm",
+  "fitset": "cgd@tau2",
+  "tau": "137",
+  "unit": "days",
+  "arms": [
+   {
+    "label": "cgd center NIH",
+    "stratum": "center NIH",
+    "n1": 15,
+    "n0": 11,
+    "rmst1": "134.13333333333333",
+    "se1": "1.9017341014433626",
+    "rmst0": "110.90909090909091",
+    "se0": "14.385745093958102",
+    "diff": "23.224242424242419",
+    "se": "14.510901229797279",
+    "survRM2_diff": "23.224242424242419",
+    "survRM2_lo": "-5.2166013693782176",
+    "survRM2_hi": "51.665086217863056"
+   },
+   {
+    "label": "cgd center Scripps Institute",
+    "stratum": "center Scripps Institute",
+    "n1": 8,
+    "n0": 8,
+    "rmst1": "130.125",
+    "se1": "6.4309736335177119",
+    "rmst0": "101.875",
+    "se0": "18.549290333460199",
+    "diff": "28.25",
+    "se": "19.632462753052661",
+    "survRM2_diff": "28.25",
+    "survRM2_lo": "-10.228919923807283",
+    "survRM2_hi": "66.728919923807283"
+   },
+   {
+    "label": "cgd center Univ. of Zurich",
+    "stratum": "center Univ. of Zurich",
+    "n1": 7,
+    "n0": 9,
+    "rmst1": "126.71428571428571",
+    "se1": "9.5227210262319559",
+    "rmst0": "109.55555555555554",
+    "se0": "17.179596792514097",
+    "diff": "17.158730158730165",
+    "se": "19.642320680021516",
+    "survRM2_diff": "17.158730158730165",
+    "survRM2_lo": "-21.339510946898301",
+    "survRM2_hi": "55.656971264358631"
+   }
+  ]
+ },
+ {
+  "scope": "A",
+  "id": "ovarian@tau1|REML",
+  "method": "REML",
+  "kind": "corpus",
+  "fitset": "ovarian@tau1",
+  "tau": "1040",
+  "unit": "days"
+ },
+ {
+  "scope": "A",
+  "id": "ovarian@tau1|PM",
+  "method": "PM",
+  "kind": "corpus",
+  "fitset": "ovarian@tau1",
+  "tau": "1040",
+  "unit": "days"
+ },
+ {
+  "scope": "A",
+  "id": "ovarian@tau1|DL",
+  "method": "DL",
+  "kind": "corpus",
+  "fitset": "ovarian@tau1",
+  "tau": "1040",
+  "unit": "days"
+ },
+ {
+  "scope": "A",
+  "id": "ovarian@tau1|FE",
+  "method": "FE",
+  "kind": "corpus",
+  "fitset": "ovarian@tau1",
+  "tau": "1040",
+  "unit": "days"
+ },
+ {
+  "scope": "B",
+  "id": "ovarian@tau1|diff",
+  "kind": "corpus",
+  "mode": "diff",
+  "fitset": "ovarian@tau1",
+  "tau": "1040",
+  "unit": "days"
+ },
+ {
+  "scope": "B",
+  "id": "ovarian@tau1|twoarm",
+  "kind": "corpus",
+  "mode": "twoarm",
+  "fitset": "ovarian@tau1",
+  "tau": "1040",
+  "unit": "days",
+  "arms": [
+   {
+    "label": "ovarian resid.ds 1",
+    "stratum": "resid.ds 1",
+    "n1": 6,
+    "n0": 5,
+    "rmst1": "826.125",
+    "se1": "121.9348944707106",
+    "rmst0": "939.5",
+    "se0": "87.035553080336086",
+    "diff": "-113.375",
+    "se": "149.8109007702154",
+    "survRM2_diff": "-113.375",
+    "survRM2_lo": "-406.998970001126",
+    "survRM2_hi": "180.248970001126"
+   },
+   {
+    "label": "ovarian resid.ds 2",
+    "stratum": "resid.ds 2",
+    "n1": 7,
+    "n0": 8,
+    "rmst1": "747.97142857142853",
+    "se1": "122.3587353983355",
+    "rmst0": "429.75",
+    "se0": "130.65863801333612",
+    "diff": "318.22142857142853",
+    "se": "179.00653567895191",
+    "survRM2_diff": "318.22142857142853",
+    "survRM2_lo": "-32.624934356601329",
+    "survRM2_hi": "669.06779149945839"
+   }
+  ]
+ },
+ {
+  "scope": "A",
+  "id": "ovarian@tau2|REML",
+  "method": "REML",
+  "kind": "refusal"
+ },
+ {
+  "scope": "A",
+  "id": "ovarian@tau2|PM",
+  "method": "PM",
+  "kind": "refusal"
+ },
+ {
+  "scope": "A",
+  "id": "ovarian@tau2|DL",
+  "method": "DL",
+  "kind": "refusal"
+ },
+ {
+  "scope": "A",
+  "id": "ovarian@tau2|FE",
+  "method": "FE",
+  "kind": "refusal"
+ },
+ {
+  "scope": "B",
+  "id": "ovarian@tau2|twoarm",
+  "kind": "refusal"
+ },
+ {
+  "scope": "A",
+  "id": "retinopathy@tau1|REML",
+  "method": "REML",
+  "kind": "corpus",
+  "fitset": "retinopathy@tau1",
+  "tau": "66",
+  "unit": "months"
+ },
+ {
+  "scope": "A",
+  "id": "retinopathy@tau1|PM",
+  "method": "PM",
+  "kind": "corpus",
+  "fitset": "retinopathy@tau1",
+  "tau": "66",
+  "unit": "months"
+ },
+ {
+  "scope": "A",
+  "id": "retinopathy@tau1|DL",
+  "method": "DL",
+  "kind": "corpus",
+  "fitset": "retinopathy@tau1",
+  "tau": "66",
+  "unit": "months"
+ },
+ {
+  "scope": "A",
+  "id": "retinopathy@tau1|FE",
+  "method": "FE",
+  "kind": "corpus",
+  "fitset": "retinopathy@tau1",
+  "tau": "66",
+  "unit": "months"
+ },
+ {
+  "scope": "B",
+  "id": "retinopathy@tau1|diff",
+  "kind": "corpus",
+  "mode": "diff",
+  "fitset": "retinopathy@tau1",
+  "tau": "66",
+  "unit": "months"
+ },
+ {
+  "scope": "B",
+  "id": "retinopathy@tau1|twoarm",
+  "kind": "corpus",
+  "mode": "twoarm",
+  "fitset": "retinopathy@tau1",
+  "tau": "66",
+  "unit": "months",
+  "arms": [
+   {
+    "label": "retinopathy adult",
+    "stratum": "adult",
+    "n1": 83,
+    "n0": 83,
+    "rmst1": "55.502340582187081",
+    "se1": "2.2764352501664074",
+    "rmst0": "36.555648373511666",
+    "se0": "2.7970767195468551",
+    "diff": "18.946692208675415",
+    "se": "3.6063548942431041",
+    "survRM2_diff": "18.946692208675415",
+    "survRM2_lo": "11.878366500489175",
+    "survRM2_hi": "26.015017916861655"
+   },
+   {
+    "label": "retinopathy juvenile",
+    "stratum": "juvenile",
+    "n1": 114,
+    "n0": 114,
+    "rmst1": "49.01020975434075",
+    "se1": "2.3700449279476588",
+    "rmst0": "42.686217602526511",
+    "se0": "2.4873990520557814",
+    "diff": "6.3239921518142381",
+    "se": "3.4357338378661439",
+    "survRM2_diff": "6.3239921518142381",
+    "survRM2_lo": "-0.4099224308689795",
+    "survRM2_hi": "13.057906734497456"
+   }
+  ]
+ },
+ {
+  "scope": "A",
+  "id": "retinopathy@tau2|REML",
+  "method": "REML",
+  "kind": "corpus",
+  "fitset": "retinopathy@tau2",
+  "tau": "33",
+  "unit": "months"
+ },
+ {
+  "scope": "A",
+  "id": "retinopathy@tau2|PM",
+  "method": "PM",
+  "kind": "corpus",
+  "fitset": "retinopathy@tau2",
+  "tau": "33",
+  "unit": "months"
+ },
+ {
+  "scope": "A",
+  "id": "retinopathy@tau2|DL",
+  "method": "DL",
+  "kind": "corpus",
+  "fitset": "retinopathy@tau2",
+  "tau": "33",
+  "unit": "months"
+ },
+ {
+  "scope": "A",
+  "id": "retinopathy@tau2|FE",
+  "method": "FE",
+  "kind": "corpus",
+  "fitset": "retinopathy@tau2",
+  "tau": "33",
+  "unit": "months"
+ },
+ {
+  "scope": "B",
+  "id": "retinopathy@tau2|diff",
+  "kind": "corpus",
+  "mode": "diff",
+  "fitset": "retinopathy@tau2",
+  "tau": "33",
+  "unit": "months"
+ },
+ {
+  "scope": "B",
+  "id": "retinopathy@tau2|twoarm",
+  "kind": "corpus",
+  "mode": "twoarm",
+  "fitset": "retinopathy@tau2",
+  "tau": "33",
+  "unit": "months",
+  "arms": [
+   {
+    "label": "retinopathy adult",
+    "stratum": "adult",
+    "n1": 83,
+    "n0": 83,
+    "rmst1": "29.772315068903481",
+    "se1": "0.89496846701813582",
+    "rmst0": "23.205629937201643",
+    "se0": "1.2862261617052171",
+    "diff": "6.5666851317018384",
+    "se": "1.5669544652004816",
+    "survRM2_diff": "6.5666851317018384",
+    "survRM2_lo": "3.4955108144946738",
+    "survRM2_hi": "9.637859448909003"
+   },
+   {
+    "label": "retinopathy juvenile",
+    "stratum": "juvenile",
+    "n1": 114,
+    "n0": 114,
+    "rmst1": "27.20515270163391",
+    "se1": "0.98530818209849347",
+    "rmst0": "25.155241182092379",
+    "se0": "1.0965956920252715",
+    "diff": "2.0499115195415314",
+    "se": "1.4742300788813876",
+    "survRM2_diff": "2.0499115195415314",
+    "survRM2_lo": "-0.83952633999163062",
+    "survRM2_hi": "4.9393493790746934"
+   }
+  ]
+ },
+ {
+  "scope": "A",
+  "id": "myeloid@tau1|REML",
+  "method": "REML",
+  "kind": "corpus",
+  "fitset": "myeloid@tau1",
+  "tau": "2344",
+  "unit": "days"
+ },
+ {
+  "scope": "A",
+  "id": "myeloid@tau1|PM",
+  "method": "PM",
+  "kind": "corpus",
+  "fitset": "myeloid@tau1",
+  "tau": "2344",
+  "unit": "days"
+ },
+ {
+  "scope": "A",
+  "id": "myeloid@tau1|DL",
+  "method": "DL",
+  "kind": "corpus",
+  "fitset": "myeloid@tau1",
+  "tau": "2344",
+  "unit": "days"
+ },
+ {
+  "scope": "A",
+  "id": "myeloid@tau1|FE",
+  "method": "FE",
+  "kind": "corpus",
+  "fitset": "myeloid@tau1",
+  "tau": "2344",
+  "unit": "days"
+ },
+ {
+  "scope": "B",
+  "id": "myeloid@tau1|diff",
+  "kind": "corpus",
+  "mode": "diff",
+  "fitset": "myeloid@tau1",
+  "tau": "2344",
+  "unit": "days"
+ },
+ {
+  "scope": "B",
+  "id": "myeloid@tau1|twoarm",
+  "kind": "corpus",
+  "mode": "twoarm",
+  "fitset": "myeloid@tau1",
+  "tau": "2344",
+  "unit": "days",
+  "arms": [
+   {
+    "label": "myeloid sex f",
+    "stratum": "sex f",
+    "n1": 172,
+    "n0": 189,
+    "rmst1": "1398.5456536317015",
+    "se1": "76.257252047333878",
+    "rmst0": "1328.3691490748433",
+    "se0": "76.332791903182269",
+    "diff": "70.176504556858163",
+    "se": "107.89746804047414",
+    "survRM2_diff": "70.176504556858163",
+    "survRM2_lo": "-141.29864682553261",
+    "survRM2_hi": "281.65165593924894"
+   },
+   {
+    "label": "myeloid sex m",
+    "stratum": "sex m",
+    "n1": 157,
+    "n0": 128,
+    "rmst1": "1514.8962273144098",
+    "se1": "77.482375588319002",
+    "rmst0": "1044.7785758843911",
+    "se0": "85.20992810135624",
+    "diff": "470.11765143001867",
+    "se": "115.17052736636936",
+    "survRM2_diff": "470.11765143001867",
+    "survRM2_lo": "244.38756571145009",
+    "survRM2_hi": "695.84773714858727"
+   }
+  ]
+ },
+ {
+  "scope": "A",
+  "id": "myeloid@tau2|REML",
+  "method": "REML",
+  "kind": "corpus",
+  "fitset": "myeloid@tau2",
+  "tau": "1172",
+  "unit": "days"
+ },
+ {
+  "scope": "A",
+  "id": "myeloid@tau2|PM",
+  "method": "PM",
+  "kind": "corpus",
+  "fitset": "myeloid@tau2",
+  "tau": "1172",
+  "unit": "days"
+ },
+ {
+  "scope": "A",
+  "id": "myeloid@tau2|DL",
+  "method": "DL",
+  "kind": "corpus",
+  "fitset": "myeloid@tau2",
+  "tau": "1172",
+  "unit": "days"
+ },
+ {
+  "scope": "A",
+  "id": "myeloid@tau2|FE",
+  "method": "FE",
+  "kind": "corpus",
+  "fitset": "myeloid@tau2",
+  "tau": "1172",
+  "unit": "days"
+ },
+ {
+  "scope": "B",
+  "id": "myeloid@tau2|diff",
+  "kind": "corpus",
+  "mode": "diff",
+  "fitset": "myeloid@tau2",
+  "tau": "1172",
+  "unit": "days"
+ },
+ {
+  "scope": "B",
+  "id": "myeloid@tau2|twoarm",
+  "kind": "corpus",
+  "mode": "twoarm",
+  "fitset": "myeloid@tau2",
+  "tau": "1172",
+  "unit": "days",
+  "arms": [
+   {
+    "label": "myeloid sex f",
+    "stratum": "sex f",
+    "n1": 172,
+    "n0": 189,
+    "rmst1": "803.51343182169455",
+    "se1": "33.331964917851288",
+    "rmst0": "765.22564420654544",
+    "se0": "33.717604585555613",
+    "diff": "38.287787615149114",
+    "se": "47.411989457021839",
+    "survRM2_diff": "38.287787615149114",
+    "survRM2_lo": "-54.638004156006417",
+    "survRM2_hi": "131.21357938630464"
+   },
+   {
+    "label": "myeloid sex m",
+    "stratum": "sex m",
+    "n1": 157,
+    "n0": 128,
+    "rmst1": "860.25373567904956",
+    "se1": "32.843024020081081",
+    "rmst0": "661.42727878455742",
+    "se0": "39.400551487086574",
+    "diff": "198.82645689449214",
+    "se": "51.29393418592673",
+    "survRM2_diff": "198.82645689449214",
+    "survRM2_lo": "98.292193264707919",
+    "survRM2_hi": "299.36072052427636"
+   }
+  ]
+ },
+ {
+  "scope": "A",
+  "id": "P3-k1|REML",
+  "method": "REML",
+  "kind": "refusal"
+ },
+ {
+  "scope": "A",
+  "id": "P3-k1|PM",
+  "method": "PM",
+  "kind": "refusal"
+ },
+ {
+  "scope": "A",
+  "id": "P3-k1|DL",
+  "method": "DL",
+  "kind": "refusal"
+ },
+ {
+  "scope": "A",
+  "id": "P3-k1|FE",
+  "method": "FE",
+  "kind": "refusal"
+ },
+ {
+  "scope": "B",
+  "id": "P3-k1|twoarm",
+  "kind": "refusal"
+ },
+ {
+  "scope": "A",
+  "id": "P4-junk-suffix|REML",
+  "method": "REML",
+  "kind": "probe",
+  "fitset": "veteran@tau1-minus-row1"
+ },
+ {
+  "scope": "A",
+  "id": "P4-junk-suffix|PM",
+  "method": "PM",
+  "kind": "probe",
+  "fitset": "veteran@tau1-minus-row1"
+ },
+ {
+  "scope": "A",
+  "id": "P4-junk-suffix|DL",
+  "method": "DL",
+  "kind": "probe",
+  "fitset": "veteran@tau1-minus-row1"
+ },
+ {
+  "scope": "A",
+  "id": "P4-junk-suffix|FE",
+  "method": "FE",
+  "kind": "probe",
+  "fitset": "veteran@tau1-minus-row1"
+ },
+ {
+  "scope": "A",
+  "id": "P4-junk-exp|REML",
+  "method": "REML",
+  "kind": "probe",
+  "fitset": "veteran@tau1-minus-row1"
+ },
+ {
+  "scope": "A",
+  "id": "P4-junk-exp|PM",
+  "method": "PM",
+  "kind": "probe",
+  "fitset": "veteran@tau1-minus-row1"
+ },
+ {
+  "scope": "A",
+  "id": "P4-junk-exp|DL",
+  "method": "DL",
+  "kind": "probe",
+  "fitset": "veteran@tau1-minus-row1"
+ },
+ {
+  "scope": "A",
+  "id": "P4-junk-exp|FE",
+  "method": "FE",
+  "kind": "probe",
+  "fitset": "veteran@tau1-minus-row1"
+ },
+ {
+  "scope": "A",
+  "id": "P4-junk-doubleminus|REML",
+  "method": "REML",
+  "kind": "probe",
+  "fitset": "veteran@tau1-minus-row1"
+ },
+ {
+  "scope": "A",
+  "id": "P4-junk-doubleminus|PM",
+  "method": "PM",
+  "kind": "probe",
+  "fitset": "veteran@tau1-minus-row1"
+ },
+ {
+  "scope": "A",
+  "id": "P4-junk-doubleminus|DL",
+  "method": "DL",
+  "kind": "probe",
+  "fitset": "veteran@tau1-minus-row1"
+ },
+ {
+  "scope": "A",
+  "id": "P4-junk-doubleminus|FE",
+  "method": "FE",
+  "kind": "probe",
+  "fitset": "veteran@tau1-minus-row1"
+ },
+ {
+  "scope": "B",
+  "id": "P4-junk-suffix|diff",
+  "kind": "probe",
+  "fitset": "veteran@tau1-minus-row1"
+ },
+ {
+  "scope": "B",
+  "id": "P4-junk-exp|diff",
+  "kind": "probe",
+  "fitset": "veteran@tau1-minus-row1"
+ },
+ {
+  "scope": "B",
+  "id": "P4-junk-doubleminus|diff",
+  "kind": "probe",
+  "fitset": "veteran@tau1-minus-row1"
+ },
+ {
+  "scope": "A",
+  "id": "P5-bad-se-missing|REML",
+  "method": "REML",
+  "kind": "probe",
+  "fitset": "veteran@tau1"
+ },
+ {
+  "scope": "A",
+  "id": "P5-bad-se-missing|PM",
+  "method": "PM",
+  "kind": "probe",
+  "fitset": "veteran@tau1"
+ },
+ {
+  "scope": "A",
+  "id": "P5-bad-se-missing|DL",
+  "method": "DL",
+  "kind": "probe",
+  "fitset": "veteran@tau1"
+ },
+ {
+  "scope": "A",
+  "id": "P5-bad-se-missing|FE",
+  "method": "FE",
+  "kind": "probe",
+  "fitset": "veteran@tau1"
+ },
+ {
+  "scope": "B",
+  "id": "P5-bad-se-missing|diff",
+  "kind": "probe",
+  "fitset": "veteran@tau1"
+ },
+ {
+  "scope": "A",
+  "id": "P6-identical|REML",
+  "method": "REML",
+  "kind": "probe",
+  "fitset": "P6-identical"
+ },
+ {
+  "scope": "A",
+  "id": "P6-identical|PM",
+  "method": "PM",
+  "kind": "probe",
+  "fitset": "P6-identical"
+ },
+ {
+  "scope": "A",
+  "id": "P6-identical|DL",
+  "method": "DL",
+  "kind": "probe",
+  "fitset": "P6-identical"
+ },
+ {
+  "scope": "A",
+  "id": "P6-identical|FE",
+  "method": "FE",
+  "kind": "probe",
+  "fitset": "P6-identical"
+ },
+ {
+  "scope": "B",
+  "id": "P6-identical|diff",
+  "kind": "probe",
+  "fitset": "P6-identical"
+ },
+ {
+  "scope": "B",
+  "id": "P7-mixed-horizons|diff",
+  "kind": "mixed",
+  "groups": {
+   "52": "veteran@tau2",
+   "103": "veteran@tau1"
+  }
+ },
+ {
+  "scope": "A",
+  "id": "P7-mixed-horizons",
+  "kind": "not-applicable",
+  "note": "rmst-ma has no horizon field"
+ },
+ {
+  "scope": "A",
+  "id": "WE-OS|REML",
+  "method": "REML",
+  "kind": "corpus",
+  "fitset": "WE-OS",
+  "tau": "12",
+  "unit": "months",
+  "worked": true
+ },
+ {
+  "scope": "A",
+  "id": "WE-OS|PM",
+  "method": "PM",
+  "kind": "corpus",
+  "fitset": "WE-OS",
+  "tau": "12",
+  "unit": "months",
+  "worked": true
+ },
+ {
+  "scope": "A",
+  "id": "WE-OS|DL",
+  "method": "DL",
+  "kind": "corpus",
+  "fitset": "WE-OS",
+  "tau": "12",
+  "unit": "months",
+  "worked": true
+ },
+ {
+  "scope": "A",
+  "id": "WE-OS|FE",
+  "method": "FE",
+  "kind": "corpus",
+  "fitset": "WE-OS",
+  "tau": "12",
+  "unit": "months",
+  "worked": true
+ },
+ {
+  "scope": "B",
+  "id": "WE-OS|diff",
+  "kind": "corpus",
+  "mode": "diff",
+  "fitset": "WE-OS",
+  "tau": "12",
+  "unit": "months",
+  "worked": true
+ },
+ {
+  "scope": "A",
+  "id": "WE-PFS|REML",
+  "method": "REML",
+  "kind": "corpus",
+  "fitset": "WE-PFS",
+  "tau": "12",
+  "unit": "months",
+  "worked": true
+ },
+ {
+  "scope": "A",
+  "id": "WE-PFS|PM",
+  "method": "PM",
+  "kind": "corpus",
+  "fitset": "WE-PFS",
+  "tau": "12",
+  "unit": "months",
+  "worked": true
+ },
+ {
+  "scope": "A",
+  "id": "WE-PFS|DL",
+  "method": "DL",
+  "kind": "corpus",
+  "fitset": "WE-PFS",
+  "tau": "12",
+  "unit": "months",
+  "worked": true
+ },
+ {
+  "scope": "A",
+  "id": "WE-PFS|FE",
+  "method": "FE",
+  "kind": "corpus",
+  "fitset": "WE-PFS",
+  "tau": "12",
+  "unit": "months",
+  "worked": true
+ },
+ {
+  "scope": "B",
+  "id": "WE-PFS|diff",
+  "kind": "corpus",
+  "mode": "diff",
+  "fitset": "WE-PFS",
+  "tau": "12",
+  "unit": "months",
+  "worked": true
+ }
+]

@@ -1,0 +1,11 @@
+﻿oracle self-checks (page-independent): 80/80
+original  numeric 1790/3754 checks passed; spec 0/17; outside N/N (no stable reference) 0 checks; harness errors 0
+fixed     numeric 3711/3754 checks passed; spec 17/17; outside N/N (no stable reference) 0 checks; harness errors 0
+legacy    numeric 39/3754 checks passed; spec 0/17; outside N/N (no stable reference) 0 checks; harness errors 360
+planted P1 (DL estimate +1e-8 x max(1,|R|): TS-binary-k02-none|DL|z): REJECTED (44 failing checks vs 43 in baseline)
+planted P2 (configuration dropped: TS-binary-k02-none|FE|z): REJECTED (53 failing checks vs 43 in baseline)
+planted P3 (REML tau2 +1e-4 x max(1,|R|): TS-binary-k03-none|REML|z): REJECTED (44 failing checks vs 43 in baseline)
+planted P4 (one-stage continuous estimate +1e-3 x max(1,|R|): OS-lmm-K05-none-nocov): REJECTED (44 failing checks vs 43 in baseline)
+planted P5 (one-stage binary tau2 +1e-3 x max(1,|R|): OS-glmm-K05-low-nocov): REJECTED (44 failing checks vs 43 in baseline)
+PLANTED DEFECTS: 5/5 rejected
+GATE FAIL

@@ -1,0 +1,21 @@
+﻿fresh copy dir: (TEMP)\p60_fresh_20261103151226 ; copy commit (COMMIT file): b4512ff210c563a3a3173a37104526bb35c37915
+verify_archive: 50 files listed, 0 problems
+START 2026-11-03T15:12:30.2643040+00:00 free_GB=6.08 :: C:\Program Files\R\R-4.6.0\bin\x64\Rterm.exe --vanilla --no-echo --file=R/validate.R --args --recapture
+archive copy commit: b4512ff210c563a3a3173a37104526bb35c37915 
+oracle: 27 study sets, 351 two-stage configs, 8 LMM, 8 GLMM; self-checks 80/80
+oracle self-checks (page-independent): 80/80
+recapture original: identical
+recapture fixed   : identical
+recapture legacy  : identical
+original  numeric 1790/3754 checks passed; spec 0/17; outside N/N (no stable reference) 0 checks; harness errors 0
+fixed     numeric 3754/3754 checks passed; spec 17/17; outside N/N (no stable reference) 0 checks; harness errors 0
+legacy    numeric 39/3754 checks passed; spec 0/17; outside N/N (no stable reference) 0 checks; harness errors 360
+planted P1 (DL estimate +1e-8 x max(1,|R|): TS-binary-k02-none|DL|z): REJECTED (1 failing checks vs 0 in baseline)
+planted P2 (configuration dropped: TS-binary-k02-none|FE|z): REJECTED (10 failing checks vs 0 in baseline)
+planted P3 (REML tau2 +1e-4 x max(1,|R|): TS-binary-k03-none|REML|z): REJECTED (1 failing checks vs 0 in baseline)
+planted P4 (one-stage continuous estimate +1e-3 x max(1,|R|): OS-lmm-K05-none-nocov): REJECTED (1 failing checks vs 0 in baseline)
+planted P5 (one-stage binary tau2 +1e-3 x max(1,|R|): OS-glmm-K05-low-nocov): REJECTED (1 failing checks vs 0 in baseline)
+PLANTED DEFECTS: 5/5 rejected
+expected/paper_values.json gate counts: MATCH 
+GATE PASS
+END 2026-11-03T15:13:46.1815021+00:00 pid=39992 exit=0 peak_MB=363

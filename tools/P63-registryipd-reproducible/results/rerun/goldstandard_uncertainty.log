@@ -1,0 +1,25 @@
+{
+  "coverage": "16/17 (94%)",
+  "width": 2.29,
+  "per_dataset": [
+    "gbsg: trueHR 0.695 in [0.4757,0.9548] YES",
+    "rotterdam: trueHR 1.495 in [0.8962,2.0629] YES",
+    "pbc: trueHR 0.944 in [0.7343,1.7781] YES",
+    "diabetic: trueHR 0.46 in [0.2874,0.6296] YES",
+    "nwtco: trueHR 5.115 in [3.3295,8.5697] YES",
+    "myeloid: trueHR 0.708 in [0.4163,0.884] YES",
+    "kidtran: trueHR 0.907 in [0.6438,1.7831] YES",
+    "udca2: trueHR 0.445 in [0.3102,0.6679] YES",
+    "retinopathy: trueHR 0.46 in [0.272,0.6227] YES",
+    "mgus2: trueHR 1.223 in [0.7352,1.3774] YES",
+    "flchain: trueHR 1.1 in [0.6098,1.4416] YES",
+    "nafld1: trueHR 1.05 in [0.3556,3.564] YES",
+    "prostateSurvival: trueHR 5.485 in [1.9377,18.8079] YES",
+    "ebmt3: trueHR 1.285 in [0.7411,1.5943] YES",
+    "ebmt1: trueHR 3.966 in [3.6603,7.0961] YES",
+    "pneumon: trueHR 2.237 in [1.5036,3.3923] YES",
+    "bfeed: trueHR 1.245 in [1.4485,3.3683] NO"
+  ]
+}
+
+--- stderr ---

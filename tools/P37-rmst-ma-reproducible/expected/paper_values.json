@@ -1,0 +1,1166 @@
+{
+ "note": "Every value here was read from files produced by the actual runs (results/, data/); none typed by hand.",
+ "gate": {
+  "original": {
+   "exit_status": 1,
+   "lines": [
+    "Scope A (allmeta rmst-ma): 4142/4484 checks pass",
+    "Scope B (rmst-meta dashboard): 2159/2912 checks pass",
+    "Corpus and oracle-side checks (inventory, survRM2 P1 refusals): 51/51 checks pass",
+    "  of which worked example (WE-*) scope A: 494/494 checks pass",
+    "  of which worked example (WE-*) scope B: 140/168 checks pass",
+    "GATE FAIL (1095 failing checks)"
+   ]
+  },
+  "fixed": {
+   "exit_status": 1,
+   "lines": [
+    "Scope A (allmeta rmst-ma): 4484/4484 checks pass",
+    "Scope B (rmst-meta dashboard): 2910/2912 checks pass",
+    "Corpus and oracle-side checks (inventory, survRM2 P1 refusals): 51/51 checks pass",
+    "  of which worked example (WE-*) scope A: 494/494 checks pass",
+    "  of which worked example (WE-*) scope B: 168/168 checks pass",
+    "GATE FAIL (2 failing checks)"
+   ]
+  },
+  "plant_perturb": {
+   "exit_status": 1,
+   "lines": [
+    "Scope A (allmeta rmst-ma): 4483/4484 checks pass",
+    "Scope B (rmst-meta dashboard): 2910/2912 checks pass",
+    "Corpus and oracle-side checks (inventory, survRM2 P1 refusals): 51/51 checks pass",
+    "  of which worked example (WE-*) scope A: 494/494 checks pass",
+    "  of which worked example (WE-*) scope B: 168/168 checks pass",
+    "GATE FAIL (3 failing checks)"
+   ]
+  },
+  "plant_drop": {
+   "exit_status": 1,
+   "lines": [
+    "Scope A (allmeta rmst-ma): 4436/4437 checks pass",
+    "Scope B (rmst-meta dashboard): 2910/2912 checks pass",
+    "Corpus and oracle-side checks (inventory, survRM2 P1 refusals): 51/51 checks pass",
+    "  of which worked example (WE-*) scope A: 494/494 checks pass",
+    "  of which worked example (WE-*) scope B: 168/168 checks pass",
+    "GATE FAIL (3 failing checks)"
+   ]
+  },
+  "plant_string": {
+   "exit_status": 1,
+   "lines": [
+    "Scope A (allmeta rmst-ma): 4483/4484 checks pass",
+    "Scope B (rmst-meta dashboard): 2910/2912 checks pass",
+    "Corpus and oracle-side checks (inventory, survRM2 P1 refusals): 51/51 checks pass",
+    "  of which worked example (WE-*) scope A: 494/494 checks pass",
+    "  of which worked example (WE-*) scope B: 168/168 checks pass",
+    "GATE FAIL (3 failing checks)"
+   ]
+  }
+ },
+ "per_quantity_original": {
+  "R": {
+   "corpus inventory": {
+    "n": 20,
+    "pass": 20,
+    "maxdiff": 0
+   },
+   "horizon within follow-up": {
+    "n": 20,
+    "pass": 20,
+    "maxdiff": 0
+   },
+   "P1 tau beyond follow-up refused by survRM2": {
+    "n": 11,
+    "pass": 11,
+    "maxdiff": 0
+   }
+  },
+  "A": {
+   "ledger inventory": {
+    "n": 25,
+    "pass": 25,
+    "maxdiff": 0
+   },
+   "coverage": {
+    "n": 112,
+    "pass": 112,
+    "maxdiff": 0
+   },
+   "method selected": {
+    "n": 112,
+    "pass": 112,
+    "maxdiff": 0
+   },
+   "k": {
+    "n": 104,
+    "pass": 96,
+    "maxdiff": 0
+   },
+   "membership": {
+    "n": 104,
+    "pass": 96,
+    "maxdiff": 0
+   },
+   "inputs exact": {
+    "n": 104,
+    "pass": 96,
+    "maxdiff": 0
+   },
+   "mu": {
+    "n": 104,
+    "pass": 96,
+    "maxdiff": 0.05646402461534573
+   },
+   "se": {
+    "n": 104,
+    "pass": 96,
+    "maxdiff": 0.12665574230451054
+   },
+   "ciLo": {
+    "n": 104,
+    "pass": 50,
+    "maxdiff": 0.09139541636003083
+   },
+   "ciHi": {
+    "n": 104,
+    "pass": 76,
+    "maxdiff": 0.785908166679797
+   },
+   "tau2": {
+    "n": 104,
+    "pass": 98,
+    "maxdiff": 1
+   },
+   "I2": {
+    "n": 104,
+    "pass": 96,
+    "maxdiff": 0.10126320013016754
+   },
+   "piLo": {
+    "n": 78,
+    "pass": 72,
+    "maxdiff": 0.3339598841630527
+   },
+   "piHi": {
+    "n": 78,
+    "pass": 72,
+    "maxdiff": 0.6483316063551109
+   },
+   "headline": {
+    "n": 104,
+    "pass": 96,
+    "maxdiff": 0
+   },
+   "table rows": {
+    "n": 104,
+    "pass": 96,
+    "maxdiff": 0
+   },
+   "table label": {
+    "n": 340,
+    "pass": 316,
+    "maxdiff": 0
+   },
+   "table diff/SE": {
+    "n": 680,
+    "pass": 632,
+    "maxdiff": 0
+   },
+   "table study CI": {
+    "n": 340,
+    "pass": 316,
+    "maxdiff": 0
+   },
+   "weight": {
+    "n": 340,
+    "pass": 322,
+    "maxdiff": 0.024050522853274945
+   },
+   "table weight % sign": {
+    "n": 340,
+    "pass": 340,
+    "maxdiff": 0
+   },
+   "table weight": {
+    "n": 340,
+    "pass": 316,
+    "maxdiff": 0
+   },
+   "table pooled row": {
+    "n": 520,
+    "pass": 480,
+    "maxdiff": 0
+   },
+   "PI absent (FE)": {
+    "n": 26,
+    "pass": 26,
+    "maxdiff": 0
+   },
+   "refusal": {
+    "n": 8,
+    "pass": 8,
+    "maxdiff": 0
+   },
+   "console errors": {
+    "n": 1,
+    "pass": 1,
+    "maxdiff": 0
+   }
+  },
+  "B": {
+   "ledger inventory": {
+    "n": 26,
+    "pass": 26,
+    "maxdiff": 0
+   },
+   "coverage": {
+    "n": 48,
+    "pass": 48,
+    "maxdiff": 0
+   },
+   "no run error": {
+    "n": 48,
+    "pass": 48,
+    "maxdiff": 0
+   },
+   "input mode": {
+    "n": 40,
+    "pass": 40,
+    "maxdiff": 0
+   },
+   "k": {
+    "n": 45,
+    "pass": 43,
+    "maxdiff": 0
+   },
+   "membership": {
+    "n": 45,
+    "pass": 43,
+    "maxdiff": 0
+   },
+   "study diff": {
+    "n": 142,
+    "pass": 136,
+    "maxdiff": 3.6837455830388164
+   },
+   "study SE": {
+    "n": 142,
+    "pass": 136,
+    "maxdiff": 0.41696638334665936
+   },
+   "REML converged": {
+    "n": 45,
+    "pass": 45,
+    "maxdiff": 0
+   },
+   "REML est": {
+    "n": 45,
+    "pass": 43,
+    "maxdiff": 0.05257560033999289
+   },
+   "REML se": {
+    "n": 45,
+    "pass": 43,
+    "maxdiff": 0.12183115067468527
+   },
+   "REML ciLo": {
+    "n": 45,
+    "pass": 19,
+    "maxdiff": 0.08895257478196379
+   },
+   "REML ciHi": {
+    "n": 45,
+    "pass": 35,
+    "maxdiff": 0.7727070586129254
+   },
+   "REML tau2": {
+    "n": 45,
+    "pass": 43,
+    "maxdiff": 1
+   },
+   "REML I2": {
+    "n": 45,
+    "pass": 35,
+    "maxdiff": 0.3390377564847676
+   },
+   "Q": {
+    "n": 90,
+    "pass": 86,
+    "maxdiff": 0.033801596916546314
+   },
+   "p(Q)": {
+    "n": 90,
+    "pass": 2,
+    "maxdiff": 0.18696477514415233
+   },
+   "REML PI lo (t k-1)": {
+    "n": 45,
+    "pass": 0,
+    "maxdiff": 14.924806799712567
+   },
+   "REML PI hi (t k-1)": {
+    "n": 45,
+    "pass": 0,
+    "maxdiff": 3.072312142669745
+   },
+   "REML HKSJ est": {
+    "n": 45,
+    "pass": 43,
+    "maxdiff": 0.05257560033999289
+   },
+   "REML HKSJ se": {
+    "n": 45,
+    "pass": 43,
+    "maxdiff": 0.12646069733649157
+   },
+   "REML HKSJ ciLo": {
+    "n": 45,
+    "pass": 0,
+    "maxdiff": 0.2663484440954018
+   },
+   "REML HKSJ ciHi": {
+    "n": 45,
+    "pass": 0,
+    "maxdiff": 0.5628992123792435
+   },
+   "DL est": {
+    "n": 45,
+    "pass": 43,
+    "maxdiff": 0.052197207749875366
+   },
+   "DL se": {
+    "n": 45,
+    "pass": 43,
+    "maxdiff": 0.12612252647880293
+   },
+   "DL ciLo": {
+    "n": 45,
+    "pass": 19,
+    "maxdiff": 0.09112466290409288
+   },
+   "DL ciHi": {
+    "n": 45,
+    "pass": 35,
+    "maxdiff": 0.7845186024775551
+   },
+   "DL tau2": {
+    "n": 45,
+    "pass": 43,
+    "maxdiff": 1
+   },
+   "DL I2": {
+    "n": 45,
+    "pass": 43,
+    "maxdiff": 0.10019703897245905
+   },
+   "DL PI lo (t k-1)": {
+    "n": 45,
+    "pass": 0,
+    "maxdiff": 14.924806799712567
+   },
+   "DL PI hi (t k-1)": {
+    "n": 45,
+    "pass": 0,
+    "maxdiff": 3.045717561288787
+   },
+   "DL HKSJ est": {
+    "n": 45,
+    "pass": 43,
+    "maxdiff": 0.052197207749875366
+   },
+   "DL HKSJ se": {
+    "n": 45,
+    "pass": 43,
+    "maxdiff": 0.12663426889504226
+   },
+   "DL HKSJ ciLo": {
+    "n": 45,
+    "pass": 0,
+    "maxdiff": 0.2663667830814367
+   },
+   "DL HKSJ ciHi": {
+    "n": 45,
+    "pass": 0,
+    "maxdiff": 0.563167208340225
+   },
+   "LOO length": {
+    "n": 45,
+    "pass": 43,
+    "maxdiff": 0
+   },
+   "LOO omitted label": {
+    "n": 142,
+    "pass": 136,
+    "maxdiff": 0
+   },
+   "LOO est": {
+    "n": 142,
+    "pass": 136,
+    "maxdiff": 1.2970375601225694
+   },
+   "LOO ciLo": {
+    "n": 142,
+    "pass": 63,
+    "maxdiff": 0.4647579329880827
+   },
+   "LOO ciHi": {
+    "n": 142,
+    "pass": 105,
+    "maxdiff": 2.048079449422959
+   },
+   "LOO I2": {
+    "n": 122,
+    "pass": 101,
+    "maxdiff": 0.4812065287262831
+   },
+   "Egger intercept": {
+    "n": 35,
+    "pass": 33,
+    "maxdiff": 0.591076502331143
+   },
+   "Egger interceptSE": {
+    "n": 35,
+    "pass": 33,
+    "maxdiff": 0.6474162161476513
+   },
+   "Egger slope": {
+    "n": 35,
+    "pass": 33,
+    "maxdiff": 0.468470660348704
+   },
+   "Egger slopeSE": {
+    "n": 35,
+    "pass": 33,
+    "maxdiff": 0.6242678146688901
+   },
+   "Egger t": {
+    "n": 35,
+    "pass": 32,
+    "maxdiff": 0.30851159318493077
+   },
+   "Egger p": {
+    "n": 35,
+    "pass": 19,
+    "maxdiff": 0.23226907000137909
+   },
+   "Egger df": {
+    "n": 35,
+    "pass": 33,
+    "maxdiff": 0
+   },
+   "two-arm diff vs survRM2 unadjusted": {
+    "n": 57,
+    "pass": 57,
+    "maxdiff": 0
+   },
+   "LOO I2 (single study)": {
+    "n": 20,
+    "pass": 20,
+    "maxdiff": 0
+   },
+   "Egger absent (k < 3)": {
+    "n": 10,
+    "pass": 10,
+    "maxdiff": 0
+   },
+   "refusal": {
+    "n": 2,
+    "pass": 2,
+    "maxdiff": 0
+   },
+   "mixed horizons: no combined estimate": {
+    "n": 1,
+    "pass": 0,
+    "maxdiff": 0
+   },
+   "console errors": {
+    "n": 1,
+    "pass": 1,
+    "maxdiff": 0
+   }
+  }
+ },
+ "per_quantity_fixed": {
+  "R": {
+   "corpus inventory": {
+    "n": 20,
+    "pass": 20,
+    "maxdiff": 0
+   },
+   "horizon within follow-up": {
+    "n": 20,
+    "pass": 20,
+    "maxdiff": 0
+   },
+   "P1 tau beyond follow-up refused by survRM2": {
+    "n": 11,
+    "pass": 11,
+    "maxdiff": 0
+   }
+  },
+  "A": {
+   "ledger inventory": {
+    "n": 25,
+    "pass": 25,
+    "maxdiff": 0
+   },
+   "coverage": {
+    "n": 112,
+    "pass": 112,
+    "maxdiff": 0
+   },
+   "method selected": {
+    "n": 112,
+    "pass": 112,
+    "maxdiff": 0
+   },
+   "k": {
+    "n": 104,
+    "pass": 104,
+    "maxdiff": 0
+   },
+   "membership": {
+    "n": 104,
+    "pass": 104,
+    "maxdiff": 0
+   },
+   "inputs exact": {
+    "n": 104,
+    "pass": 104,
+    "maxdiff": 0
+   },
+   "mu": {
+    "n": 104,
+    "pass": 104,
+    "maxdiff": 6.368810858384519e-14
+   },
+   "se": {
+    "n": 104,
+    "pass": 104,
+    "maxdiff": 2.2151724898833436e-13
+   },
+   "ciLo": {
+    "n": 104,
+    "pass": 104,
+    "maxdiff": 5.104687789981403e-13
+   },
+   "ciHi": {
+    "n": 104,
+    "pass": 104,
+    "maxdiff": 5.009022658933968e-13
+   },
+   "tau2": {
+    "n": 104,
+    "pass": 104,
+    "maxdiff": 9.498829015756929e-13
+   },
+   "I2": {
+    "n": 104,
+    "pass": 104,
+    "maxdiff": 1.2806977700563493e-12
+   },
+   "piLo": {
+    "n": 78,
+    "pass": 78,
+    "maxdiff": 2.3221424783059774e-12
+   },
+   "piHi": {
+    "n": 78,
+    "pass": 78,
+    "maxdiff": 8.777313574681994e-13
+   },
+   "headline": {
+    "n": 104,
+    "pass": 104,
+    "maxdiff": 0
+   },
+   "table rows": {
+    "n": 104,
+    "pass": 104,
+    "maxdiff": 0
+   },
+   "table label": {
+    "n": 340,
+    "pass": 340,
+    "maxdiff": 0
+   },
+   "table diff/SE": {
+    "n": 680,
+    "pass": 680,
+    "maxdiff": 0
+   },
+   "table study CI": {
+    "n": 340,
+    "pass": 340,
+    "maxdiff": 0
+   },
+   "weight": {
+    "n": 340,
+    "pass": 340,
+    "maxdiff": 6.161915129628575e-13
+   },
+   "table weight % sign": {
+    "n": 340,
+    "pass": 340,
+    "maxdiff": 0
+   },
+   "table weight": {
+    "n": 340,
+    "pass": 340,
+    "maxdiff": 0
+   },
+   "table pooled row": {
+    "n": 520,
+    "pass": 520,
+    "maxdiff": 0
+   },
+   "PI absent (FE)": {
+    "n": 26,
+    "pass": 26,
+    "maxdiff": 0
+   },
+   "refusal": {
+    "n": 8,
+    "pass": 8,
+    "maxdiff": 0
+   },
+   "console errors": {
+    "n": 1,
+    "pass": 1,
+    "maxdiff": 0
+   }
+  },
+  "B": {
+   "ledger inventory": {
+    "n": 26,
+    "pass": 26,
+    "maxdiff": 0
+   },
+   "coverage": {
+    "n": 48,
+    "pass": 48,
+    "maxdiff": 0
+   },
+   "no run error": {
+    "n": 48,
+    "pass": 48,
+    "maxdiff": 0
+   },
+   "input mode": {
+    "n": 40,
+    "pass": 40,
+    "maxdiff": 0
+   },
+   "k": {
+    "n": 45,
+    "pass": 45,
+    "maxdiff": 0
+   },
+   "membership": {
+    "n": 45,
+    "pass": 45,
+    "maxdiff": 0
+   },
+   "study diff": {
+    "n": 142,
+    "pass": 142,
+    "maxdiff": 0
+   },
+   "study SE": {
+    "n": 142,
+    "pass": 142,
+    "maxdiff": 0
+   },
+   "REML converged": {
+    "n": 45,
+    "pass": 45,
+    "maxdiff": 0
+   },
+   "REML est": {
+    "n": 45,
+    "pass": 45,
+    "maxdiff": 6.357146369632898e-14
+   },
+   "REML se": {
+    "n": 45,
+    "pass": 45,
+    "maxdiff": 2.212674488077937e-13
+   },
+   "REML ciLo": {
+    "n": 45,
+    "pass": 45,
+    "maxdiff": 5.179886830215098e-13
+   },
+   "REML ciHi": {
+    "n": 45,
+    "pass": 45,
+    "maxdiff": 5.009022658933968e-13
+   },
+   "REML tau2": {
+    "n": 45,
+    "pass": 45,
+    "maxdiff": 9.52162316617469e-13
+   },
+   "REML I2": {
+    "n": 45,
+    "pass": 45,
+    "maxdiff": 1.2794765247292617e-12
+   },
+   "Q": {
+    "n": 90,
+    "pass": 90,
+    "maxdiff": 8.227914142398724e-16
+   },
+   "p(Q)": {
+    "n": 90,
+    "pass": 90,
+    "maxdiff": 1.2212453270876722e-15
+   },
+   "REML PI lo (t k-1)": {
+    "n": 45,
+    "pass": 45,
+    "maxdiff": 2.30593322214645e-12
+   },
+   "REML PI hi (t k-1)": {
+    "n": 45,
+    "pass": 45,
+    "maxdiff": 8.721068233105403e-13
+   },
+   "REML HKSJ est": {
+    "n": 45,
+    "pass": 45,
+    "maxdiff": 6.357146369632898e-14
+   },
+   "REML HKSJ se": {
+    "n": 45,
+    "pass": 45,
+    "maxdiff": 1.0968004703785123e-13
+   },
+   "REML HKSJ ciLo": {
+    "n": 45,
+    "pass": 45,
+    "maxdiff": 1.8582419722341836e-13
+   },
+   "REML HKSJ ciHi": {
+    "n": 45,
+    "pass": 45,
+    "maxdiff": 7.023776126944187e-14
+   },
+   "DL est": {
+    "n": 45,
+    "pass": 45,
+    "maxdiff": 7.105427357601002e-15
+   },
+   "DL se": {
+    "n": 45,
+    "pass": 45,
+    "maxdiff": 3.541184340756235e-16
+   },
+   "DL ciLo": {
+    "n": 45,
+    "pass": 45,
+    "maxdiff": 1.4210854715202004e-14
+   },
+   "DL ciHi": {
+    "n": 45,
+    "pass": 45,
+    "maxdiff": 1.2562759076131153e-15
+   },
+   "DL tau2": {
+    "n": 45,
+    "pass": 45,
+    "maxdiff": 6.964738315485467e-16
+   },
+   "DL I2": {
+    "n": 45,
+    "pass": 45,
+    "maxdiff": 2.220446049250313e-16
+   },
+   "DL PI lo (t k-1)": {
+    "n": 45,
+    "pass": 45,
+    "maxdiff": 8.048637714584902e-15
+   },
+   "DL PI hi (t k-1)": {
+    "n": 45,
+    "pass": 45,
+    "maxdiff": 2.314088366826073e-15
+   },
+   "DL HKSJ est": {
+    "n": 45,
+    "pass": 45,
+    "maxdiff": 7.105427357601002e-15
+   },
+   "DL HKSJ se": {
+    "n": 45,
+    "pass": 45,
+    "maxdiff": 3.726159689964102e-16
+   },
+   "DL HKSJ ciLo": {
+    "n": 45,
+    "pass": 45,
+    "maxdiff": 1.2647859265776217e-14
+   },
+   "DL HKSJ ciHi": {
+    "n": 45,
+    "pass": 45,
+    "maxdiff": 3.57978280298303e-15
+   },
+   "LOO length": {
+    "n": 45,
+    "pass": 45,
+    "maxdiff": 0
+   },
+   "LOO omitted label": {
+    "n": 142,
+    "pass": 142,
+    "maxdiff": 0
+   },
+   "LOO est": {
+    "n": 142,
+    "pass": 142,
+    "maxdiff": 1.0912957056166443e-13
+   },
+   "LOO ciLo": {
+    "n": 142,
+    "pass": 142,
+    "maxdiff": 4.043614613727234e-13
+   },
+   "LOO ciHi": {
+    "n": 142,
+    "pass": 142,
+    "maxdiff": 5.009022658933968e-13
+   },
+   "LOO I2": {
+    "n": 122,
+    "pass": 122,
+    "maxdiff": 1.6475709685437323e-12
+   },
+   "Egger intercept": {
+    "n": 35,
+    "pass": 35,
+    "maxdiff": 5.88418203051333e-15
+   },
+   "Egger interceptSE": {
+    "n": 35,
+    "pass": 35,
+    "maxdiff": 1.8043367156474413e-15
+   },
+   "Egger slope": {
+    "n": 35,
+    "pass": 35,
+    "maxdiff": 3.774758283725532e-15
+   },
+   "Egger slopeSE": {
+    "n": 35,
+    "pass": 35,
+    "maxdiff": 3.1562890521911484e-15
+   },
+   "Egger t": {
+    "n": 35,
+    "pass": 34,
+    "maxdiff": 0.30851159318493077
+   },
+   "Egger p": {
+    "n": 35,
+    "pass": 34,
+    "maxdiff": 0.1546375608812286
+   },
+   "Egger df": {
+    "n": 35,
+    "pass": 35,
+    "maxdiff": 0
+   },
+   "two-arm diff vs survRM2 unadjusted": {
+    "n": 57,
+    "pass": 57,
+    "maxdiff": 0
+   },
+   "LOO I2 (single study)": {
+    "n": 20,
+    "pass": 20,
+    "maxdiff": 0
+   },
+   "Egger absent (k < 3)": {
+    "n": 10,
+    "pass": 10,
+    "maxdiff": 0
+   },
+   "refusal": {
+    "n": 2,
+    "pass": 2,
+    "maxdiff": 0
+   },
+   "mixed horizons: no combined estimate": {
+    "n": 1,
+    "pass": 1,
+    "maxdiff": 0
+   },
+   "console errors": {
+    "n": 1,
+    "pass": 1,
+    "maxdiff": 0
+   }
+  }
+ },
+ "worked_example_checks": {
+  "original": {
+   "A": {
+    "n": 494,
+    "pass": 494
+   },
+   "B": {
+    "n": 168,
+    "pass": 140
+   }
+  },
+  "fixed": {
+   "A": {
+    "n": 494,
+    "pass": 494
+   },
+   "B": {
+    "n": 168,
+    "pass": 168
+   }
+  }
+ },
+ "remaining_fixed_failures": [
+  {
+   "scope": "B",
+   "qty": "Egger t",
+   "id": "P6-identical|diff",
+   "app": 0.36421567954234185,
+   "ref": "0.67272727272727262",
+   "normdiff": 0.30851159318493077,
+   "tol": 1e-09
+  },
+  {
+   "scope": "B",
+   "qty": "Egger p",
+   "id": "P6-identical|diff",
+   "app": 0.7776398117472216,
+   "ref": "0.62300225086599303",
+   "normdiff": 0.1546375608812286,
+   "tol": 1e-09
+  }
+ ],
+ "corpus": {
+  "n_inputs": 20,
+  "ids": [
+   "veteran@tau1",
+   "veteran@tau2",
+   "pbc@tau1",
+   "pbc@tau2",
+   "colon@tau1",
+   "colon@tau2",
+   "gbsg@tau1",
+   "gbsg@tau2",
+   "rotterdam@tau1",
+   "rotterdam@tau2",
+   "lung@tau1",
+   "lung@tau2",
+   "cgd@tau1",
+   "cgd@tau2",
+   "ovarian@tau1",
+   "ovarian@tau2",
+   "retinopathy@tau1",
+   "retinopathy@tau2",
+   "myeloid@tau1",
+   "myeloid@tau2"
+  ],
+  "k": [
+   4,
+   4,
+   3,
+   3,
+   4,
+   4,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   4,
+   3,
+   2,
+   1,
+   2,
+   2,
+   2,
+   2
+  ],
+  "tau": [
+   "103",
+   "52",
+   "4427",
+   "2214",
+   "2716",
+   "1358",
+   "2205",
+   "1102",
+   "5334",
+   "2667",
+   "814",
+   "407",
+   "274",
+   "137",
+   "1040",
+   "520",
+   "66",
+   "33",
+   "2344",
+   "1172"
+  ],
+  "n_trial_rows": 58,
+  "p1_refusals": "11/11",
+  "metadat_rd_screened": 116,
+  "metadat_hits": [
+   "dat.bartos2023.Rd",
+   "dat.stowe2010.Rd"
+  ],
+  "ledger_entries": 43
+ },
+ "reference": {
+  "n_fit_sets": 23,
+  "warnings": 0,
+  "reml_relative_threshold_fits": 33,
+  "leave1out_na": 4,
+  "loo_vs_leave1out_maxdiff": "1.9633627710365267e-12",
+  "versions": {
+   "R": "4.6.0",
+   "metafor": "5.2.1",
+   "survRM2": "1.0.4",
+   "survival": "3.8.6",
+   "metadat": "1.6.0",
+   "jsonlite": "2.0.0"
+  }
+ },
+ "worked_example_reference": {
+  "WE-OS": {
+   "REML": {
+    "mu": "1.254713655128854",
+    "se": "0.28881344337061976",
+    "ciLo": "0.68864970787144097",
+    "ciHi": "1.8207776023862672",
+    "tau2": "0",
+    "I2": "0",
+    "Q": "1.8716796358057826",
+    "pQ": "0.86660042331967779",
+    "piLo": "0.51229506371276179",
+    "piHi": "1.9971322465449464",
+    "hksj_adhoc": {
+     "se": "0.28881344337061976",
+     "ciLo": "0.51229506371276146",
+     "ciHi": "1.9971322465449466"
+    },
+    "egger": {
+     "intercept": "0.77397147404812028",
+     "interceptSE": "2.9643690423788982",
+     "slope": "0.70956513840663338",
+     "slopeSE": "2.0971297383215868",
+     "t": "0.26109147106293157",
+     "df": 4,
+     "p": "0.80691350676886231"
+    }
+   },
+   "PM": {
+    "mu": "1.254713655128854",
+    "se": "0.28881344337061976",
+    "ciLo": "0.68864970787144097",
+    "ciHi": "1.8207776023862672",
+    "tau2": "0",
+    "I2": "0",
+    "Q": "1.8716796358057826",
+    "pQ": "0.86660042331967779",
+    "piLo": "0.51229506371276179",
+    "piHi": "1.9971322465449464"
+   },
+   "DL": {
+    "mu": "1.254713655128854",
+    "se": "0.28881344337061976",
+    "ciLo": "0.68864970787144097",
+    "ciHi": "1.8207776023862672",
+    "tau2": "0",
+    "I2": "0",
+    "Q": "1.8716796358057826",
+    "pQ": "0.86660042331967779",
+    "piLo": "0.51229506371276179",
+    "piHi": "1.9971322465449464"
+   },
+   "FE": {
+    "mu": "1.254713655128854",
+    "se": "0.28881344337061976",
+    "ciLo": "0.68864970787144097",
+    "ciHi": "1.8207776023862672",
+    "tau2": "0",
+    "I2": "0",
+    "Q": "1.8716796358057826",
+    "pQ": "0.86660042331967779"
+   }
+  },
+  "WE-PFS": {
+   "REML": {
+    "mu": "1.9035948308852639",
+    "se": "0.24893531915078773",
+    "ciLo": "1.415690570869736",
+    "ciHi": "2.3914990909007918",
+    "tau2": "0.094790778505238857",
+    "I2": "25.570897302648184",
+    "Q": "6.7510254619245371",
+    "pQ": "0.23982506249564883",
+    "piLo": "0.88582758913070792",
+    "piHi": "2.9213620726398197",
+    "hksj_adhoc": {
+     "se": "0.2501132397881185",
+     "ciLo": "1.2606582798337764",
+     "ciHi": "2.5465313819367514"
+    },
+    "egger": {
+     "intercept": "5.5124452623359668",
+     "interceptSE": "3.0505338124086836",
+     "slope": "-0.97342006695963768",
+     "slopeSE": "1.5923987520159641",
+     "t": "1.8070428329340078",
+     "df": 4,
+     "p": "0.14504518395055072"
+    }
+   },
+   "PM": {
+    "mu": "1.9042639040099327",
+    "se": "0.25017729989058524",
+    "ciLo": "1.4139254064749094",
+    "ciHi": "2.3946024015449563",
+    "tau2": "0.098378482427642078",
+    "I2": "26.284335338044016",
+    "Q": "6.7510254619245371",
+    "pQ": "0.23982506249564883",
+    "piLo": "0.87292813482962273",
+    "piHi": "2.935599673190243"
+   },
+   "DL": {
+    "mu": "1.903938233791451",
+    "se": "0.24957083022607202",
+    "ciLo": "1.4147883949565896",
+    "ciHi": "2.3930880726263126",
+    "tau2": "0.096624077867729932",
+    "I2": "25.937177571025877",
+    "Q": "6.7510254619245371",
+    "pQ": "0.23982506249564883",
+    "piLo": "0.87921494363504049",
+    "piHi": "2.9286615239478615"
+   },
+   "FE": {
+    "mu": "1.8800681932195813",
+    "se": "0.213108297833944",
+    "ciLo": "1.4623836046584158",
+    "ciHi": "2.2977527817807468",
+    "tau2": "0",
+    "I2": "25.937177571025874",
+    "Q": "6.7510254619245371",
+    "pQ": "0.23982506249564883"
+   }
+  }
+ }
+}

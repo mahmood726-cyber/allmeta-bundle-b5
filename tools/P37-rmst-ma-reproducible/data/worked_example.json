@@ -1,0 +1,118 @@
+[
+  {
+    "id": "WE-OS",
+    "dataset": "oncolo/oyag175",
+    "horizon": "12 months",
+    "tau": "12",
+    "unit": "months",
+    "k": 6,
+    "trials": [
+      {
+        "label": "CONCUR",
+        "therapy": "Regorafenib",
+        "diff": "1.6699999999999999",
+        "se": "0.85715860763341878",
+        "ci_lo_published": "-0.01",
+        "ci_hi_published": "3.3500000000000001"
+      },
+      {
+        "label": "CORRECT",
+        "therapy": "Regorafenib",
+        "diff": "0.81999999999999995",
+        "se": "0.68368603227903646",
+        "ci_lo_published": "-0.52000000000000002",
+        "ci_hi_published": "2.1600000000000001"
+      },
+      {
+        "label": "FRESCO",
+        "therapy": "Fruquintinib",
+        "diff": "1.6100000000000001",
+        "se": "0.66837962857129685",
+        "ci_lo_published": "0.29999999999999999",
+        "ci_hi_published": "2.9199999999999999"
+      },
+      {
+        "label": "FRESCO-2",
+        "therapy": "Fruquintinib",
+        "diff": "1.54",
+        "se": "0.73215631068687859",
+        "ci_lo_published": "0.10000000000000001",
+        "ci_hi_published": "2.9700000000000002"
+      },
+      {
+        "label": "RECOURSE",
+        "therapy": "TAS-102",
+        "diff": "1.3500000000000001",
+        "se": "0.63011361930194787",
+        "ci_lo_published": "0.11",
+        "ci_hi_published": "2.5800000000000001"
+      },
+      {
+        "label": "TERRA",
+        "therapy": "TAS-102",
+        "diff": "0.60999999999999999",
+        "se": "0.73215631068687859",
+        "ci_lo_published": "-0.82999999999999996",
+        "ci_hi_published": "2.04"
+      }
+    ]
+  },
+  {
+    "id": "WE-PFS",
+    "dataset": "oncolo/oyag175",
+    "horizon": "12 months",
+    "tau": "12",
+    "unit": "months",
+    "k": 6,
+    "trials": [
+      {
+        "label": "CONCUR",
+        "therapy": "Regorafenib",
+        "diff": "2.4500000000000002",
+        "se": "0.67348176314054342",
+        "ci_lo_published": "1.1299999999999999",
+        "ci_hi_published": "3.77"
+      },
+      {
+        "label": "CORRECT",
+        "therapy": "Regorafenib",
+        "diff": "1.3200000000000001",
+        "se": "0.46174317851681201",
+        "ci_lo_published": "0.40999999999999998",
+        "ci_hi_published": "2.2200000000000002"
+      },
+      {
+        "label": "FRESCO",
+        "therapy": "Fruquintinib",
+        "diff": "2.29",
+        "se": "0.4898049186476679",
+        "ci_lo_published": "1.3300000000000001",
+        "ci_hi_published": "3.25"
+      },
+      {
+        "label": "FRESCO-2",
+        "therapy": "Fruquintinib",
+        "diff": "2.8300000000000001",
+        "se": "0.58419440817872892",
+        "ci_lo_published": "1.6799999999999999",
+        "ci_hi_published": "3.9700000000000002"
+      },
+      {
+        "label": "RECOURSE",
+        "therapy": "TAS-102",
+        "diff": "1.47",
+        "se": "0.46429424580143519",
+        "ci_lo_published": "0.56000000000000005",
+        "ci_hi_published": "2.3799999999999999"
+      },
+      {
+        "label": "TERRA",
+        "therapy": "TAS-102",
+        "diff": "1.52",
+        "se": "0.54337733162475654",
+        "ci_lo_published": "0.45000000000000001",
+        "ci_hi_published": "2.5800000000000001"
+      }
+    ]
+  }
+]

@@ -1,0 +1,125 @@
+{
+  "gate": {
+    "original": {
+      "numeric": {
+        "passed": 1790,
+        "total": 3754
+      },
+      "spec": {
+        "passed": 0,
+        "total": 17
+      },
+      "outside_no_stable_reference": 0
+    },
+    "fixed": {
+      "numeric": {
+        "passed": 3754,
+        "total": 3754
+      },
+      "spec": {
+        "passed": 17,
+        "total": 17
+      },
+      "outside_no_stable_reference": 0
+    },
+    "legacy": {
+      "numeric": {
+        "passed": 39,
+        "total": 3754
+      },
+      "spec": {
+        "passed": 0,
+        "total": 17
+      },
+      "outside_no_stable_reference": 0
+    },
+    "oracle_selfchecks": {
+      "passed": 80,
+      "total": 80
+    },
+    "planted": {
+      "P1": true,
+      "P2": true,
+      "P3": true,
+      "P4": true,
+      "P5": true
+    }
+  },
+  "gate_source": "results/gate_counts.json (written by R/validate.R)",
+  "intermediate_fixed_v1": {
+    "commit": "c90874e2dd6e6f2cca563b576c271d3d7d9a1c8c",
+    "numeric": "3711/3754",
+    "spec": "17/17",
+    "note": "first fix commit, before the one-stage continuous ML fix",
+    "source": "results/history/validate_fixed_v1_c90874e.txt"
+  },
+  "commits": {
+    "allmeta_original": "93870dbcf0aa25e478868f9526d2cc7ed3c01be2",
+    "page_last_commit": "6036f3b6c1fd404b6da7916460faa8b3ebaf56bc",
+    "allmeta_fixed_branch": "f1000/p60-ipdma",
+    "allmeta_fixed": "39e56f29530d69fd1cda754253c4ffd6e1fed04b",
+    "legacy_repo": "ipd-meta-analysis-pro",
+    "legacy": "5c783ae2453c0af8201abc143ad9a7bd0255edd9",
+    "source": "app/SOURCE_SHA256"
+  },
+  "corpus": {
+    "two_stage_datasets": 27,
+    "two_stage_configurations": 351,
+    "one_stage_continuous_datasets": 8,
+    "one_stage_binary_datasets": 8,
+    "patient_rows": 42377,
+    "base_seed": 20261103,
+    "source": "corpus/corpus.json (R/build_corpus.R)"
+  },
+  "original_by_category": {
+    "one_stage_glmm": "39/48",
+    "one_stage_lmm": "39/88",
+    "two_stage": "1229/2214",
+    "two_stage_hksj": "311/1134",
+    "two_stage_study": "172/270"
+  },
+  "original_by_category_source": "results/checks-original.csv",
+  "failure_attribution": {
+    "F1 binary log-OR: 0.5 added to every cell of every study": 1104,
+    "F2 normal CDF approximation (error up to 7.5e-8)": 62,
+    "F3 t quantile for the wrong tail probability": 168,
+    "F4+F3 prediction interval: t with k-2 df, and wrong t quantile": 408,
+    "F5 Cox fit: tied times not handled (neither Efron nor Breslow)": 117,
+    "F6 HKSJ: reported SE is the unadjusted one": 31,
+    "F7 REML/ML Fisher scoring stopped at a tau2 step of 1e-5": 16,
+    "F8a one-stage continuous PI with z": 16,
+    "F8b one-stage continuous fit not at the ML estimate (EM + clamped covariance)": 33,
+    "F9 one-stage binary PQL: tau2 = 0 boundary not reached (EM stopped at 50 iterations)": 9
+  },
+  "failure_attribution_source": "results/failure_attribution.csv (R/attribution.R; first matching cause, post hoc)",
+  "fixed_max_rel_diff": {
+    "two_stage": 1.30797658586039e-07,
+    "two_stage_hksj": 1.09057151443384e-09,
+    "two_stage_study": 7.49249828846388e-11,
+    "one_stage_lmm": 1.29733476100791e-06,
+    "one_stage_glmm": 5.1801514890093e-07,
+    "source": "results/checks-fixed.csv"
+  },
+  "descriptive": {
+    "pql_vs_glmer_laplace_max_abs_logOR": 0.00310589744112699,
+    "pql_vs_glmer_agq20_max_abs_logOR": 0.003094715612038,
+    "metafor_default_threshold_max_rel_tau2_gap": 2.62356550293705e-05,
+    "lme4_singular_fits": 5,
+    "source": "refs/oracle.json (R/oracle.R)"
+  },
+  "app_regression_tests": {
+    "original": "2/22 pass",
+    "fixed_v1": "21/22 pass",
+    "fixed": "22/22 pass",
+    "source": "tests_app/output_original.txt, tests_app/output_fixed_v1.txt, tests_app/output_fixed.txt"
+  },
+  "legacy_page": {
+    "note": "loads dev/modules/export_schema_module.js, which is not in its repository; runAnalysis() then throws (normalizeResultsSchema is not defined) and OneStageGLMM is absent",
+    "harness_errors": 360,
+    "source": "captured/legacy.json"
+  },
+  "worked_example": {
+    "status": "none",
+    "reason": "no IPD dataset with a confirmed CC BY (or equivalent open) licence was available without a download; candidate needing a decision: metadat::dat.huber2000 (601 patients, 5 trials; metadat package licence GPL (>= 2); licence of the source article, Int J Immunopharmacol 2000, not confirmed)"
+  }
+}

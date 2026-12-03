@@ -1,0 +1,327 @@
+{
+  "n_datasets": 29,
+  "true_HR_in_95pct_credible_interval": "28/29 (97%)",
+  "median_CI_width_fold": 2.46,
+  "per_dataset": [
+    {
+      "ds": "gbsg",
+      "true_HR": 0.695,
+      "ci": [
+        0.4757,
+        0.9548
+      ],
+      "est": 0.6641,
+      "covered": true,
+      "width_fold": 2.01
+    },
+    {
+      "ds": "rotterdam",
+      "true_HR": 1.495,
+      "ci": [
+        0.8962,
+        2.0629
+      ],
+      "est": 1.4816,
+      "covered": true,
+      "width_fold": 2.3
+    },
+    {
+      "ds": "pbc",
+      "true_HR": 0.944,
+      "ci": [
+        0.7343,
+        1.7781
+      ],
+      "est": 1.1166,
+      "covered": true,
+      "width_fold": 2.42
+    },
+    {
+      "ds": "diabetic",
+      "true_HR": 0.46,
+      "ci": [
+        0.2874,
+        0.6296
+      ],
+      "est": 0.4247,
+      "covered": true,
+      "width_fold": 2.19
+    },
+    {
+      "ds": "nwtco",
+      "true_HR": 5.115,
+      "ci": [
+        3.3295,
+        8.5697
+      ],
+      "est": 5.4688,
+      "covered": true,
+      "width_fold": 2.57
+    },
+    {
+      "ds": "myeloid",
+      "true_HR": 0.708,
+      "ci": [
+        0.4163,
+        0.884
+      ],
+      "est": 0.6212,
+      "covered": true,
+      "width_fold": 2.12
+    },
+    {
+      "ds": "kidtran",
+      "true_HR": 0.907,
+      "ci": [
+        0.6438,
+        1.7831
+      ],
+      "est": 1.0629,
+      "covered": true,
+      "width_fold": 2.77
+    },
+    {
+      "ds": "udca2",
+      "true_HR": 0.445,
+      "ci": [
+        0.3102,
+        0.6679
+      ],
+      "est": 0.4644,
+      "covered": true,
+      "width_fold": 2.15
+    },
+    {
+      "ds": "retinopathy",
+      "true_HR": 0.46,
+      "ci": [
+        0.272,
+        0.6227
+      ],
+      "est": 0.4257,
+      "covered": true,
+      "width_fold": 2.29
+    },
+    {
+      "ds": "mgus2",
+      "true_HR": 1.223,
+      "ci": [
+        0.7352,
+        1.3774
+      ],
+      "est": 1.0053,
+      "covered": true,
+      "width_fold": 1.87
+    },
+    {
+      "ds": "flchain",
+      "true_HR": 1.1,
+      "ci": [
+        0.6098,
+        1.4416
+      ],
+      "est": 0.9595,
+      "covered": true,
+      "width_fold": 2.36
+    },
+    {
+      "ds": "nafld1",
+      "true_HR": 1.05,
+      "ci": [
+        0.3556,
+        3.564
+      ],
+      "est": 1.1602,
+      "covered": true,
+      "width_fold": 10.02
+    },
+    {
+      "ds": "prostateSurvival",
+      "true_HR": 5.485,
+      "ci": [
+        1.9377,
+        18.8079
+      ],
+      "est": 6.1775,
+      "covered": true,
+      "width_fold": 9.71
+    },
+    {
+      "ds": "ebmt3",
+      "true_HR": 1.285,
+      "ci": [
+        0.7411,
+        1.5943
+      ],
+      "est": 1.1646,
+      "covered": true,
+      "width_fold": 2.15
+    },
+    {
+      "ds": "ebmt1",
+      "true_HR": 3.966,
+      "ci": [
+        3.6603,
+        7.0961
+      ],
+      "est": 5.1795,
+      "covered": true,
+      "width_fold": 1.94
+    },
+    {
+      "ds": "pneumon",
+      "true_HR": 2.237,
+      "ci": [
+        1.5036,
+        3.3923
+      ],
+      "est": 2.2402,
+      "covered": true,
+      "width_fold": 2.26
+    },
+    {
+      "ds": "bfeed",
+      "true_HR": 1.245,
+      "ci": [
+        1.4485,
+        3.3683
+      ],
+      "est": 2.1944,
+      "covered": false,
+      "width_fold": 2.33
+    },
+    {
+      "ds": "cbio_luad",
+      "true_HR": 2.65,
+      "ci": [
+        1.7918,
+        5.9251
+      ],
+      "est": 3.5819,
+      "covered": true,
+      "width_fold": 3.31
+    },
+    {
+      "ds": "cbio_coadread",
+      "true_HR": 3.107,
+      "ci": [
+        0.8143,
+        6.6092
+      ],
+      "est": 2.5613,
+      "covered": true,
+      "width_fold": 8.12
+    },
+    {
+      "ds": "cbio_stad",
+      "true_HR": 2.194,
+      "ci": [
+        1.1274,
+        3.2278
+      ],
+      "est": 2.0379,
+      "covered": true,
+      "width_fold": 2.86
+    },
+    {
+      "ds": "cbio_kirc",
+      "true_HR": 4.052,
+      "ci": [
+        1.907,
+        6.0486
+      ],
+      "est": 4.1123,
+      "covered": true,
+      "width_fold": 3.17
+    },
+    {
+      "ds": "cbio_hnsc",
+      "true_HR": 1.762,
+      "ci": [
+        0.6277,
+        2.8974
+      ],
+      "est": 1.4718,
+      "covered": true,
+      "width_fold": 4.62
+    },
+    {
+      "ds": "cbio_skcm",
+      "true_HR": 1.67,
+      "ci": [
+        1.1058,
+        2.7184
+      ],
+      "est": 1.7457,
+      "covered": true,
+      "width_fold": 2.46
+    },
+    {
+      "ds": "cbio_blca",
+      "true_HR": 2.234,
+      "ci": [
+        0.975,
+        3.1253
+      ],
+      "est": 1.8745,
+      "covered": true,
+      "width_fold": 3.21
+    },
+    {
+      "ds": "cbio_brca",
+      "true_HR": 2.695,
+      "ci": [
+        0.589,
+        10.3826
+      ],
+      "est": 3.3364,
+      "covered": true,
+      "width_fold": 17.63
+    },
+    {
+      "ds": "cbio2_brcaMETABRIC_grade",
+      "true_HR": 1.626,
+      "ci": [
+        0.6936,
+        1.8464
+      ],
+      "est": 1.1796,
+      "covered": true,
+      "width_fold": 2.66
+    },
+    {
+      "ds": "cbio2_brcaMETABRIC_er_status",
+      "true_HR": 1.16,
+      "ci": [
+        0.7437,
+        1.8452
+      ],
+      "est": 1.1229,
+      "covered": true,
+      "width_fold": 2.48
+    },
+    {
+      "ds": "cbio2_brcaMETABRIC_tumor_stage",
+      "true_HR": 1.812,
+      "ci": [
+        0.8939,
+        2.1535
+      ],
+      "est": 1.4933,
+      "covered": true,
+      "width_fold": 2.41
+    },
+    {
+      "ds": "cbio2_crc_stage_at_diagnosis",
+      "true_HR": 1.032,
+      "ci": [
+        0.4946,
+        2.554
+      ],
+      "est": 1.0464,
+      "covered": true,
+      "width_fold": 5.16
+    }
+  ],
+  "finding": "On TRUE patient-level data, the multiple-imputation 95% credible interval covers the true HR in 28/29 datasets — the honest uncertainty band genuinely contains the ground-truth effect, not just the registry-reported one."
+}

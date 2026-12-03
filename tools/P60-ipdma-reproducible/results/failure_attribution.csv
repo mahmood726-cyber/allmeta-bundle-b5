@@ -1,0 +1,11 @@
+"cause","failing_checks"
+"F1 binary log-OR: 0.5 added to every cell of every study",1104
+"F2 normal CDF approximation (error up to 7.5e-8)",62
+"F3 t quantile for the wrong tail probability",168
+"F4+F3 prediction interval: t with k-2 df, and wrong t quantile",408
+"F5 Cox fit: tied times not handled (neither Efron nor Breslow)",117
+"F6 HKSJ: reported SE is the unadjusted one",31
+"F7 REML/ML Fisher scoring stopped at a tau2 step of 1e-5",16
+"F8a one-stage continuous PI with z",16
+"F8b one-stage continuous fit not at the ML estimate (EM + clamped covariance)",33
+"F9 one-stage binary PQL: tau2 = 0 boundary not reached (EM stopped at 50 iterations)",9

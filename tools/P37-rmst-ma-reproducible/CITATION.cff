@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "Please cite this validation archive."
+title: "Restricted mean survival time meta-analysis in the browser: validation against the R packages metafor and survRM2"
+type: software
+authors:
+  - family-names: Ahmad
+    given-names: Mahmood
+version: 1.0.0
+license: MIT
+references:
+  - type: software
+    title: allmeta
+    authors:
+      - family-names: Ahmad
+        given-names: Mahmood
+    url: https://github.com/mahmood726-cyber/allmeta
+    notes: "isDerivedFrom; rmst-ma page at main 31e48df21ba12b1d69618417387714e5d897811b plus app/allmeta-fix.patch (local branch f1000/p37-rmst-ma, not merged at archive build time)"
+  - type: software
+    title: rmst-meta
+    authors:
+      - family-names: Ahmad
+        given-names: Mahmood
+    url: https://github.com/mahmood726-cyber/rmst-meta
+    notes: "isDerivedFrom; rmst-meta.html at master d2f70cc4ecbcdc3328d6d1bfae1eb3595150b852 plus app/rmst-meta-fix.patch (local branch f1000/p37-rmst-meta, not merged)"
+  - type: software
+    title: allmeta
+    authors:
+      - family-names: Ahmad
+        given-names: Mahmood
+    version: "<ALLMETA_RELEASE>"
+    url: "<ALLMETA_RELEASE>"
+    notes: "isDerivedFrom; the next allmeta release (pending); DOI <ALLMETA_RELEASE_DOI>"

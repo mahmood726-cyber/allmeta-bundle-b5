@@ -1,0 +1,70 @@
+id,line,displayed,quantity,source
+C01,33,"76,067",AACT trials with posted results,realipd/census_full_aact.json
+C02,33,zero,structured number-at-risk rows,realipd/census_full_aact.json
+C03,34,288-~600 (0.4-0.8%),trials posting a reconstructable curve (strict-broad) and share of C01,realipd/census_full_aact.json
+C04,36,28,adequately-sized (>=100/arm) true-IPD datasets (abstract),realipd/goldstandard_results.json
+C05,37,51,real true-IPD datasets,realipd/goldstandard_results.json
+C06,37,14 TCGA + 6 non-TCGA,cBioPortal cohorts,realipd/goldstandard_results.json; validate/goldstandard.js CONFIGS
+C07,38,1.15,curve-only HR median fold >=100/arm,realipd/goldstandard_results.json
+C08,39,1.12 (excluding the 8 heavily-censored TCGA),curve-only HR median fold excluding 8 TCGA,realipd/goldstandard_results.json
+C09,39,~3%,curve-only median error,realipd/goldstandard_results.json
+C10,39,~2%,curve-only RMST error,realipd/goldstandard_results.json
+C11,40-42,14 TCGA: 1.56 -> 1.05,TCGA curve-only vs censoring-informed median fold,realipd/goldstandard_results.json; titman_qp_results.json
+C12,42,8 cohorts >=100/arm all within 20%,TCGA >=100/arm within 20% (censoring-informed),realipd/goldstandard_results.json
+C13,43,1.04 (28/29 within 20%),censoring-informed median fold >=100/arm,realipd/goldstandard_results.json; titman_qp_results.json
+C14,46,28/29 (97%),MI 95% interval covers true HR,realipd/goldstandard_uncertainty.json
+C15,46,~2.3x,median interval width,realipd/goldstandard_uncertainty.json
+C16,46,bfeed sole miss,coverage miss,realipd/goldstandard_uncertainty.json
+C17,49,16 pp,aidssi naive 1-KM overstatement,realipd/goldstandard_cr_results.json
+C18,49,6 pp,aidssi AJ error,realipd/goldstandard_cr_results.json
+C19,50,1.40 / 1.15 / 1.08 (K=3/5/12),anchor-density HR fold,realipd/sensitivity_anchors.json
+C20,51,N~137,very small trials,unknown
+C21,52,1.10,published-HR median fold,realipd/cohort_pubmed_validation.json
+C22,53,17/20,recon HR in published CI,realipd/cohort_pubmed_validation.json
+C23,53,12,of which no registry HR,realipd/cohort_pubmed_validation.json
+C24,55,17/20,credible interval covers published HR,realipd/cohort_uncertainty_validation.json
+C25,56,~80%,registry HR vs published HR agreement,realipd/cohort_pubmed_validation.json
+C26,62,~6%,pooled HR difference recon vs true,realipd/ipd_meta_fidelity_results.json
+C27,63,tau2 0.15 -> 0.20,heterogeneity true vs recon,realipd/ipd_meta_fidelity_results.json
+C28,103,288,strict curve posters,realipd/census_full_aact.json
+C29,105,~514-605,broad curve posters,realipd/census_full_aact.json
+C30,106,"3,263",Tier B reconstructable,realipd/census_full_aact.json; tierb_scale.json
+C31,107,77-112,curve + HR (strict-broad),realipd/census_full_aact.json
+C32,108,21.8%,curve-posters also posting HR,realipd/census_full_aact.json
+C33,110,57,endpoint-clean held-out comparisons,realipd/gallery_expanded.json
+C34,111,47/57 (82%),recon HR within registry CI,realipd/gallery_expanded.json
+C35,112,24/25 (96%),same-outcome subset within CI,realipd/gallery_expanded.json
+C36,114,3-4,median timepoints of curve posters,realipd/census_full_aact.json; coverage_census.json
+C37,115,~34%,share posting >=5-6 timepoints,realipd/census_full_aact.json; coverage_census.json
+C38,136,1.15 -> 1.05,anchor-exact vs QP median fold,realipd/titman_qp_results.json
+C39,139,Nine checks,self-audit checks,src/engine.js selfAudit
+C40,159-160,30 trials; 83 -> 94%; ~1.1,AACT-internal same-outcome,realipd/gallery_results.json
+C41,165-166,0.47-0.48 vs 0.48; 11/4 vs 11.0/3.9,RADIANT-4 HR and medians,examples/examples.js NCT01524783; validate/fusion_real_trial_radiant4.json
+C42,175-176,1.10; 17/20 (85%),published HR fold and CI,realipd/cohort_pubmed_validation.json
+C43,177,~7% (OS and clean-PFS ~3%),published median agreement,realipd/pubmed_median_validation.json; cohort_pubmed_validation.json
+C44,178,17/20 vs 28/29,coverage real vs clean,realipd/cohort_uncertainty_validation.json; goldstandard_uncertainty.json
+C45,179,~80%,registry vs published agreement,realipd/cohort_pubmed_validation.json
+C46,186,29 adequately-sized,>=100/arm count (section 4),realipd/goldstandard_results.json
+C47,187,1.15 (15/25 within 20%),curve-only fold and within-20% count,realipd/goldstandard_results.json
+C48,187,1.12 / 13/17 excluding TCGA,curve-only excluding TCGA,realipd/goldstandard_results.json
+C49,188,Wilms 5.1->5.2; melanoma 4.4->4.0; TCGA-LUAD 2.65->2.67,true -> curve-only HR,realipd/goldstandard_results.json
+C50,189,Gehan 0.22->0.20,true -> curve-only HR,realipd/goldstandard_results.json
+C51,191-193,1.56 -> 1.05; colorectal 3.11 -> 1.70 -> 3.28,TCGA folds and colorectal HRs,realipd/goldstandard_results.json
+C52,194,bfeed fold 1.75,worst case,realipd/goldstandard_results.json
+C53,198-199,28/29 (97%); 2.3x; 83/90/97/97%,coverage and calibration,realipd/goldstandard_uncertainty.json; uncertainty_calibration_results.json
+C54,203,~1 pp (colon),AJ error colon,realipd/goldstandard_cr_results.json
+C55,206,e(3)~1.40 e(5)~1.15 e(>=12)~1.08,anchor density,realipd/sensitivity_anchors.json
+C56,238,0.148 vs 0.139; 17/25,head-to-head equal density,realipd/headtohead_results.json
+C57,240,0.041 vs 0.148,dense digitised vs registry,realipd/headtohead_results.json
+C58,248-250,1.09 (9/10); 1.30 (p90 18.7x),real raster pipeline,validate/real_pipeline_headtohead_results.json
+C59,253,~9%; ~12%; ~5%,pipeline comparison,validate/real_pipeline_headtohead_results.json; goldstandard_results.json; titman_qp_results.json
+C60,263,~1.5,advanced curve-only estimators on TCGA,realipd/advanced_estimators_results.json
+C61,266,1.05,QP on TCGA,realipd/titman_qp_results.json
+C62,275-276,1.05; 20/20 within 20%,NAR fusion,realipd/nar_fusion_results.json
+C63,286-287,~15%; 8/155; 26,abstract HR lever,realipd/abstract_events_coverage.json; harvest/enrich_cohort.py output
+C64,289-290,2.64 vs 2.50; 14 cohorts; tau2 0.20 vs 0.15,IPD-MA fidelity,realipd/ipd_meta_fidelity_results.json
+C65,294,~0.4-0.8%; ~34% with >=6 timepoints,curve subset,realipd/census_full_aact.json
+C66,300,~36%,registered trials never publishing results,unknown
+C67,306,N~137,very small trials,unknown
+C68,307,51,open datasets,realipd/goldstandard_results.json
+C69,310-312,~7%; 40-58%; bmt 58%->14%,Tier B RMST,realipd/tierb_validation_results.json

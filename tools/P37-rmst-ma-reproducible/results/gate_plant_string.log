@@ -1,0 +1,10 @@
+PLANT D3: veteran@tau1|REML headline altered
+  A headline: 103/104 max normdiff 0.00e+0
+  B Egger t: 34/35 max normdiff 3.09e-1
+  B Egger p: 34/35 max normdiff 1.55e-1
+Scope A (allmeta rmst-ma): 4483/4484 checks pass
+Scope B (rmst-meta dashboard): 2910/2912 checks pass
+Corpus and oracle-side checks (inventory, survRM2 P1 refusals): 51/51 checks pass
+  of which worked example (WE-*) scope A: 494/494 checks pass
+  of which worked example (WE-*) scope B: 168/168 checks pass
+GATE FAIL (3 failing checks)

@@ -1,0 +1,202 @@
+{
+ "page": "allmeta/surrogate-validation/index.html",
+ "loaded": [
+  "../shared/surrogate-v1.js",
+  "SKIP ../shared/toast.js",
+  "inline",
+  "SKIP ../hub/shared/a11y-landmarks.js"
+ ],
+ "configs": {
+  "W1_ovarian_centres": {
+   "result": {
+    "ok": true,
+    "k": 39,
+    "slope": 0.940122144475964,
+    "intercept": 0.03541319826919656,
+    "r2_naive": 0.9085796548422717,
+    "pearson": 0.9480490883067972,
+    "Q": 30.834865454270734,
+    "df": 38,
+    "i2": 0,
+    "r2_adj": null,
+    "adj_degenerate": true,
+    "adj_reason": "after removing within-trial sampling variance, the between-trial variance of the TRUE final effect is ~0 — too little signal (or k too small) to estimate a stable adjusted R²; it would explode/clip at 1.0 and is not interpretable.",
+    "ste": -0.03766872047135569,
+    "loo": [
+     {
+      "left_out": "Centre -4",
+      "r2": 0.9087026120269757
+     },
+     {
+      "left_out": "Centre -3",
+      "r2": 0.9085764533314012
+     },
+     {
+      "left_out": "Centre 2",
+      "r2": 0.9091168077298136
+     },
+     {
+      "left_out": "Centre 3",
+      "r2": 0.90838738432541
+     },
+     {
+      "left_out": "Centre 4",
+      "r2": 0.9051446698552982
+     },
+     {
+      "left_out": "Centre 6",
+      "r2": 0.9010055628502157
+     },
+     {
+      "left_out": "Centre 8",
+      "r2": 0.9095610392139007
+     },
+     {
+      "left_out": "Centre 11",
+      "r2": 0.9142564979795134
+     },
+     {
+      "left_out": "Centre 13",
+      "r2": 0.9087044144194636
+     },
+     {
+      "left_out": "Centre 19",
+      "r2": 0.9089409295917386
+     },
+     {
+      "left_out": "Centre 20",
+      "r2": 0.9076757686687922
+     },
+     {
+      "left_out": "Centre 21",
+      "r2": 0.917712912106785
+     },
+     {
+      "left_out": "Centre 22",
+      "r2": 0.9079287571761872
+     },
+     {
+      "left_out": "Centre 26",
+      "r2": 0.907876600473944
+     },
+     {
+      "left_out": "Centre 29",
+      "r2": 0.9074703696846049
+     },
+     {
+      "left_out": "Centre 31",
+      "r2": 0.9157017571460101
+     },
+     {
+      "left_out": "Centre 34",
+      "r2": 0.9149840081374343
+     },
+     {
+      "left_out": "Centre 37",
+      "r2": 0.9071907797899569
+     },
+     {
+      "left_out": "Centre 38",
+      "r2": 0.9082569147147694
+     },
+     {
+      "left_out": "Centre 41",
+      "r2": 0.9087157472478462
+     },
+     {
+      "left_out": "Centre 46",
+      "r2": 0.9089648998112858
+     },
+     {
+      "left_out": "Centre 47",
+      "r2": 0.9099153571625516
+     },
+     {
+      "left_out": "Centre 49",
+      "r2": 0.8979272510702072
+     },
+     {
+      "left_out": "Centre 55",
+      "r2": 0.8973680940306088
+     },
+     {
+      "left_out": "Centre 57",
+      "r2": 0.9036206558601593
+     },
+     {
+      "left_out": "Centre 61",
+      "r2": 0.9087925518759201
+     },
+     {
+      "left_out": "Centre 63",
+      "r2": 0.9084519773436677
+     },
+     {
+      "left_out": "Centre 65",
+      "r2": 0.8951117313208159
+     },
+     {
+      "left_out": "Centre 100",
+      "r2": 0.911955816502663
+     },
+     {
+      "left_out": "Centre 101",
+      "r2": 0.9076524834390989
+     },
+     {
+      "left_out": "Centre 102",
+      "r2": 0.9050076596891208
+     },
+     {
+      "left_out": "Centre 103",
+      "r2": 0.9257560334127469
+     },
+     {
+      "left_out": "Centre 104",
+      "r2": 0.9085005115233686
+     },
+     {
+      "left_out": "Centre 105",
+      "r2": 0.9055459832572924
+     },
+     {
+      "left_out": "Centre 106",
+      "r2": 0.9140320772106957
+     },
+     {
+      "left_out": "Centre 107",
+      "r2": 0.9095638495305753
+     },
+     {
+      "left_out": "Centre 108",
+      "r2": 0.9116415118195882
+     },
+     {
+      "left_out": "Centre 109",
+      "r2": 0.908061400853852
+     },
+     {
+      "left_out": "Centre 111",
+      "r2": 0.9076467694920104
+     }
+    ],
+    "loo_min": 0.8951117313208159,
+    "loo_max": 0.9257560334127469,
+    "verdict": "Surrogacy is UNDETERMINED — the final-outcome effects barely vary across trials (I² 0%), so a trial-level R² cannot be estimated. A naive R² of 0.91 here is an artefact, not evidence of surrogacy."
+   },
+   "display": {
+    "stats": {
+     "Adjusted R²": "refused",
+     "Naive R²": "0.91",
+     "Pearson r": "0.95",
+     "I² (final)": "0%",
+     "Slope": "0.940",
+     "STE": "-0.04"
+    },
+    "loo": "0.90–0.93",
+    "verdict_class": "bad",
+    "message": null
+   }
+  }
+ }
+}

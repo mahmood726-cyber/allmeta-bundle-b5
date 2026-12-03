@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this validation archive, please cite it as below."
+title: "Network meta-analysis of time-to-event outcomes under non-proportional hazards in the browser: validation archive (nma-survival-reproducible)"
+version: 1.0.0
+date-released: "<RELEASE_DATE>"
+doi: "<ARCHIVE_DOI>"
+license: MIT
+authors:
+  - family-names: Ahmad
+    given-names: Mahmood
+  - family-names: Agbeshie
+    given-names: Gabriel Kwaku
+  - family-names: Oyewole
+    given-names: Arun
+  - family-names: Muhumuza
+    given-names: Christine
+  - name: "<ONCOLOGIST_COAUTHOR>"
+  - family-names: Woo
+    given-names: Andrew
+references:
+  - type: software
+    title: "allmeta"
+    notes: "Validated source: <ALLMETA_RELEASE> (<ALLMETA_RELEASE_DOI>), commit 72fe82d31b63b7ff3b2a1c8f32d864ae59d9e3d1 (original); corrections on local branch f1000/p49-nmasurv"

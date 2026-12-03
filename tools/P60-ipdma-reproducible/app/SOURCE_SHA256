@@ -1,0 +1,11 @@
+# Snapshots are the git blob bytes (git show <commit>:<path>; LF line endings, as served), then tools/redact_emails.py.
+# source = sha256 of the blob bytes; archived = sha256 of the file in app/.
+original: github.com/mahmood726-cyber/allmeta @ 93870dbcf0aa25e478868f9526d2cc7ed3c01be2 : IPD-Meta-Pro/ipd-meta-pro.html (blob 8650b910b9cc48ef554c325c0952aec6118fd419; last commit touching the path 6036f3b6c1fd404b6da7916460faa8b3ebaf56bc)
+  source   b40e1b7d48d59f90afe22d4249f1a21b0f14f46a65c8e577a2c0cf16e737db36
+  archived 9b8b14e2ae03a009b95085e8c301f9fab57de3f1ff436268e94609d74aa7c705  app/original/ipd-meta-pro.html
+fixed:    local branch f1000/p60-ipdma of allmeta @ 39e56f29530d69fd1cda754253c4ffd6e1fed04b (not pushed) : IPD-Meta-Pro/ipd-meta-pro.html (blob 037003a9c5e0cd28e2d106d3eb2a5ac17b27a5e8)
+  source   852dbe062a4d749e76592bd3e5940475e46d4a243199a4ab30ab441cb0579197
+  archived 6350e2882feb4ae45f61d19ff703b6668689e09f44ec7ec5eab3e25f88d0e9d9  app/fixed/ipd-meta-pro.html
+legacy:   github.com/mahmood726-cyber/ipd-meta-analysis-pro @ 5c783ae2453c0af8201abc143ad9a7bd0255edd9 : ipd-meta-pro.html
+  source   0405d5d98ff5be268975a17f937e86c1cfc2dc1e46ad9956beee06ca27b89adc
+  archived 97af60dbcb1ec163aa9f31c4f8ff0c58d29620dbcc625c2c653f55fef7f67940  app/legacy/ipd-meta-pro.html

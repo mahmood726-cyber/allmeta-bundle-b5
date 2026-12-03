@@ -1,0 +1,8 @@
+Fresh-copy run (3 Nov 2026, baseimage, R 4.6.0, Node 24.13.0)
+Copy: git archive of commit 2853c5a214bf10db87ca32f2d1de79b3c6d25a97 extracted to a temporary folder outside the lane,
+with a COMMIT file holding that sha (printed by validate.R as "archive copy commit").
+Command: Rscript --no-environ R/validate.R --recapture   (packages from P52_RLIB)
+Result: recaptures identical (4/4); oracle self-checks 555/555; pre-registered rules original 4401/4423, fixed 4412/4423;
+amended rules original 4403/4423, fixed 4423/4423; planted defects 3/3 rejected; worked example 61/61 (both pages);
+expected/paper_values.json gate counts MATCH; GATE PASS; exit 0.
+python -I verify_archive.py after the run: 55 files listed, 0 problems; exit 0.

@@ -1,0 +1,148 @@
+{
+ "_note": "Every number used in the paper, with the file it comes from. The 'gate' block is compared with results/gate_counts.json by R/validate.R.",
+ "values": [
+  {
+   "name": "Gate 1 corpus",
+   "value": "57 configurations (C1 4 IPDfromKM examples, PR 13 probes, RG 40 random) + 2 KM-engine probes; IPDfromKM refuses 1 (PR08)",
+   "source": "corpus/corpus.json; refs/oracle.json"
+  },
+  {
+   "name": "Gate 1 original page",
+   "value": "240/677 checks",
+   "source": "results/checks-original.csv; results/summary-original.csv"
+  },
+  {
+   "name": "Gate 1 corrected page",
+   "value": "677/677 checks",
+   "source": "results/checks-fixed.csv"
+  },
+  {
+   "name": "Original page, Radiationdata radio (with at-risk table): events / median",
+   "value": "126 vs IPDfromKM 134; median 16.6 vs 14.8 months",
+   "source": "results/checks-original.csv rows C1_radio_nrisk Q2/Q9"
+  },
+  {
+   "name": "Original page, Radiationdata radioplus (with at-risk table): events / median",
+   "value": "103 vs 110; median 30.25 vs 25.4",
+   "source": "results/checks-original.csv rows C1_radioplus_nrisk Q2/Q9"
+  },
+  {
+   "name": "Original page KM engine on IPDfromKM IPD (Q10)",
+   "value": "58/58 agree",
+   "source": "results/summary-original.csv"
+  },
+  {
+   "name": "Original page median engine (Q11)",
+   "value": "54/58 agree; the 4 failures are curves with S exactly 0.5 on a plateau, where survfit takes the midpoint (K1 50 vs 50.5; PR09 50 vs 50.25; RG12 21.305 vs 21.8285; RG35 12.281 vs 13.4485)",
+   "source": "results/checks-original.csv"
+  },
+  {
+   "name": "Planted defects",
+   "value": "pre-registered set 2/3 rejected (P1 below tolerance floor); amended set A1 3/3",
+   "source": "results/gate_counts.json; PREREG A1"
+  },
+  {
+   "name": "Gate 2 pre-registered X1 wasserstein vector",
+   "value": "figures 24/24, arms 48/48, legend identity 48/48, accurate (IAE <= 0.01) 48/48, median IAE 0.00146",
+   "source": "results/gate2-summary.csv"
+  },
+  {
+   "name": "Gate 2 pre-registered X2 kmcurve vector",
+   "value": "figures 0/24, accurate 0/48 (tick labels outside its 14-pt band)",
+   "source": "results/gate2-summary.csv; PREREG A2"
+  },
+  {
+   "name": "Gate 2 pre-registered X3 kmcurve raster (supplied calibration)",
+   "value": "figures 24/24, arms 48/48, accurate 0/48, median IAE 0.060",
+   "source": "results/gate2-summary.csv"
+  },
+  {
+   "name": "Gate 2 A2 (labels close to axis) X2",
+   "value": "figures 24/24, arms 48/48, accurate 0/48, median IAE 0.084",
+   "source": "results/gate2_close-summary.csv"
+  },
+  {
+   "name": "Gate 2 A2 X1 / X3",
+   "value": "X1 48/48 accurate; X3 0/48",
+   "source": "results/gate2_close-summary.csv"
+  },
+  {
+   "name": "Worked example (QUEST, colour digitiser, corrected page)",
+   "value": "events placebo 460 vs published 467, QLQX 384 vs 389; HR 0.80 (0.70-0.92) vs published 0.78 (0.68-0.90); medians not reached (not reported)",
+   "source": "results/worked_example.csv"
+  },
+  {
+   "name": "Worked example (X3 digitiser)",
+   "value": "events 635 / 643 vs 467 / 389; HR 0.79 (0.70-0.88)",
+   "source": "results/worked_example.csv"
+  }
+ ],
+ "gate": {
+  "gate1": {
+   "original": {
+    "passed": 240,
+    "total": 677
+   },
+   "fixed": {
+    "passed": 677,
+    "total": 677
+   },
+   "planted": {
+    "P1_prereg": false,
+    "P1_A1": true,
+    "P2": true,
+    "P3": true
+   }
+  },
+  "gate2": {
+   "prereg": {
+    "controls_ok": true,
+    "X1": {
+     "figures_returned": 24,
+     "arms_returned": 48,
+     "identity_resolved": 48,
+     "accurate": 48,
+     "curves": 48
+    },
+    "X2": {
+     "figures_returned": 0,
+     "arms_returned": 0,
+     "identity_resolved": 0,
+     "accurate": 0,
+     "curves": 48
+    },
+    "X3": {
+     "figures_returned": 24,
+     "arms_returned": 48,
+     "identity_resolved": 0,
+     "accurate": 0,
+     "curves": 48
+    }
+   },
+   "A2_close": {
+    "controls_ok": true,
+    "X1": {
+     "figures_returned": 24,
+     "arms_returned": 48,
+     "identity_resolved": 48,
+     "accurate": 48,
+     "curves": 48
+    },
+    "X2": {
+     "figures_returned": 24,
+     "arms_returned": 48,
+     "identity_resolved": 48,
+     "accurate": 0,
+     "curves": 48
+    },
+    "X3": {
+     "figures_returned": 24,
+     "arms_returned": 48,
+     "identity_resolved": 0,
+     "accurate": 0,
+     "curves": 48
+    }
+   }
+  }
+ }
+}

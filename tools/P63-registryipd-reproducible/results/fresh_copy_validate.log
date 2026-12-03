@@ -1,0 +1,49 @@
+verify_archive: 370 files listed, 0 problems
+﻿exit=0 peakMB=1015 pid=35868 end=2026-11-03T16:50:25.1248919+00:00
+archive copy commit: f7c50086ffd9769f5347df6a21303965b9c2ebed 
+corpus: 33 gold files, c2 109 arms / 54 trials, aj 13 configurations
+corpus rebuild: identical 
+oracle: c1 886 comparisons, c2 109 arms, aj 13 configurations in 13.4 s; R peak 307 MB
+oracle rebuild: identical 
+oracle self-checks (app-independent): 70/70
+recapture original-index : identical
+recapture original-dist  : identical
+recapture fixed-index    : identical
+recapture fixed-dist     : identical
+Gate 1 original-index  8004/8093 checks
+Gate 2 original-index  62/327 agreement checks (reported, not required)
+Gate 1 original-dist   7995/8093 checks
+Gate 2 original-dist   62/327 agreement checks (reported, not required)
+Gate 1 fixed-index     8093/8093 checks
+Gate 2 fixed-index     62/327 agreement checks (reported, not required)
+Gate 1 fixed-dist      8093/8093 checks
+Gate 2 fixed-dist      62/327 agreement checks (reported, not required)
+planted P1 (one KM S x (1+1e-8) [pre-registered]): NOT REJECTED (0 failing checks vs 0)
+planted P1a (first KM S in [0.5, 1) x (1+1e-8) [A2, post hoc]): REJECTED (1 failing checks vs 0)
+planted P2 (one comparison dropped): REJECTED (9 failing checks vs 0)
+planted P3 (one Cox log-HR +1e-6): REJECTED (1 failing checks vs 0)
+planted P4 (one QP event time +1e-6): REJECTED (1 failing checks vs 0)
+PLANTED DEFECTS on fixed-index: pre-registered set 3/4 rejected; amended set (A2) 4/4 rejected
+goldstandard: exit 0 in 5 s
+titman_qp: exit 1 in 3 s (no output)
+goldstandard_uncertainty: exit 0 in 14 s
+uncertainty_calibration: exit 0 in 23 s
+goldstandard_cr: exit 0 in 0 s
+sensitivity_anchors: exit 0 in 40 s
+headtohead: exit 0 in 8 s
+tierb_validation: exit 0 in 2 s
+advanced_estimators: exit 1 in 12 s (no output)
+goldstandard: 32/32 rows reproduced (20 cBioPortal rows not re-computable)
+titman_qp: 0/null rows reproduced (- cBioPortal rows not re-computable)
+goldstandard_uncertainty: 17/17 rows reproduced (12 cBioPortal rows not re-computable)
+uncertainty_calibration: 17/17 rows reproduced (12 cBioPortal rows not re-computable)
+goldstandard_cr: 0/3 rows reproduced (0 cBioPortal rows not re-computable)
+sensitivity_anchors: 0/7 rows reproduced (0 cBioPortal rows not re-computable)
+headtohead: 0/25 rows reproduced (0 cBioPortal rows not re-computable)
+tierb_validation: 15/15 rows reproduced (15 cBioPortal rows not re-computable)
+advanced_estimators: 0/null rows reproduced (- cBioPortal rows not re-computable)
+Gate 3 committed manifest HR vs R Cox on the committed rows: 876/886 (2 comparisons with an empty arm)
+trace: 69 claims; R 7, C 40, W 19, U 3
+PAPER.md trace: 69 claims; R 7, C 40, W 19, U 3
+expected/paper_values.json gate counts: MATCH 
+GATE PASS

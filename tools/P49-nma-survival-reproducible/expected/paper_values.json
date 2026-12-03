@@ -1,0 +1,71 @@
+{
+  "gate": {
+    "original": {
+      "passed": 1792,
+      "total": 2164
+    },
+    "fixed": {
+      "passed": 2164,
+      "total": 2164
+    },
+    "oracle_selfchecks": {
+      "S1": {
+        "passed": 12,
+        "total": 12
+      },
+      "S2S3": {
+        "passed": 92,
+        "total": 92
+      }
+    },
+    "planted": {
+      "P1": true,
+      "P2": true,
+      "P3": true
+    }
+  },
+  "sources": {
+    "gate": "results/gate_counts.json (written by R/validate.R)",
+    "table1": "results/table1.csv",
+    "failures_by_case": "results/failure_attribution_by_case.csv",
+    "max_relerr_fixed": "results/max_relerr_fixed.csv",
+    "truth_recovery": "results/truth_recovery.csv",
+    "oracle_selfchecks": "results/oracle-selfcheck-S1.csv, results/oracle-selfchecks.csv"
+  },
+  "commits": {
+    "allmeta_original": "72fe82d31b63b7ff3b2a1c8f32d864ae59d9e3d1",
+    "allmeta_fix_branch": "f1000/p49-nmasurv (local, not pushed)",
+    "allmeta_fix_commits": ["d75060a (tests)", "21c9db5 (engine)", "a181d17 (page)"]
+  },
+  "corpus": {
+    "cases": 15,
+    "configurations": 34,
+    "arm_interval_rows": 665,
+    "checks": 2164
+  },
+  "original_failures_by_cause": {
+    "multi_arm_intervals_refused_C05_C06": 306,
+    "pooled_mixed_references_C12": 20,
+    "page_crash_on_refused_interval_C13_cc0": 46,
+    "total": 372
+  },
+  "max_relerr_fixed": {
+    "logHR": 6.77e-15,
+    "SE": 9.71e-16,
+    "tau2": 6.38e-16,
+    "pooled_logHR": 4.44e-15,
+    "pooled_SE": 6.52e-16
+  },
+  "truth_recovery_descriptive": {
+    "replicates": 400,
+    "design": "C04 loop, non-PH, FE, 3 intervals x 3 treatments",
+    "coverage95_range": [0.930, 0.970],
+    "max_abs_bias_cc0.5": 0.028513,
+    "max_abs_bias_cc0": 0.023228
+  },
+  "worked_example": {
+    "status": "NOT DONE in this archive",
+    "candidate": "Jansen JP. BMC Med Res Methodol 2011;11:61, doi:10.1186/1471-2288-11-61, Table 1 (licence statement: Creative Commons Attribution 2.0)",
+    "reason": "the table could not be transcribed deterministically in this lane (only language-model readings of the article XML were available; two readings disagreed on one cell)"
+  }
+}

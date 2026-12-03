@@ -1,0 +1,408 @@
+{
+  "gate": {
+    "pre_registered_rules": {
+      "original": {
+        "passed": 4401,
+        "total": 4423,
+        "ties": 0
+      },
+      "fixed": {
+        "passed": 4412,
+        "total": 4423,
+        "ties": 0
+      }
+    },
+    "amended_rules_A1_A2": {
+      "original": {
+        "passed": 4403,
+        "total": 4423,
+        "ties": 0
+      },
+      "fixed": {
+        "passed": 4423,
+        "total": 4423,
+        "ties": 0
+      }
+    },
+    "oracle_selfchecks": {
+      "passed": 555,
+      "total": 555
+    },
+    "planted": {
+      "P1": true,
+      "P2": true,
+      "P3": true
+    },
+    "worked_example": {
+      "original": {
+        "passed": 61,
+        "total": 61,
+        "ties": 0
+      },
+      "fixed": {
+        "passed": 61,
+        "total": 61,
+        "ties": 0
+      }
+    }
+  },
+  "failing_checks_by_configuration": {
+    "original_pre_registered": {
+      "value": {
+        "E05_zero_var_s": 11,
+        "E06_constant_f": 10,
+        "E11_adj_clip": 1
+      },
+      "source": "results/checks-original-pre-registered.csv"
+    },
+    "original_amended": {
+      "value": {
+        "E05_zero_var_s": 11,
+        "E06_constant_f": 9
+      },
+      "source": "results/checks-original.csv"
+    },
+    "fixed_pre_registered": {
+      "value": {
+        "E06_constant_f": 10,
+        "E11_adj_clip": 1
+      },
+      "source": "results/checks-fixed-pre-registered.csv"
+    }
+  },
+  "corpus": {
+    "configurations": {
+      "value": 113,
+      "source": "corpus/corpus.json"
+    },
+    "grid_sets": 96,
+    "edge_sets": 17
+  },
+  "worked_example": {
+    "data": "Surrogate 3.4.3 data(Ovarian); licence GPL-2 | GPL-3 (package); not CC BY; decision pending",
+    "centres_total": {
+      "value": 50,
+      "source": "results/worked_example_stage1.csv"
+    },
+    "centres_included": {
+      "value": 39,
+      "source": "results/worked_example_stage1.csv"
+    },
+    "centres_with_identical_PFS_and_OS_logHR": {
+      "value": 7,
+      "source": "results/worked_example_stage1.csv"
+    },
+    "page": {
+      "value": {
+        "k": 39,
+        "slope": 0.940122144475964,
+        "intercept": 0.0354131982691966,
+        "r2_naive": 0.908579654842272,
+        "pearson": 0.948049088306797,
+        "Q": 30.8348654542707,
+        "df": 38,
+        "i2": 0,
+        "adj_degenerate": true,
+        "ste": -0.0376687204713557,
+        "loo_min": 0.895111731320816,
+        "loo_max": 0.925756033412747
+      },
+      "source": "captured/worked_example-fixed.json"
+    },
+    "page_r2_adj": {
+      "value": "refused (adj_degenerate TRUE: Q <= k - 1)",
+      "source": "captured/worked_example-fixed.json"
+    },
+    "TwoStageSurvSurv_weighted_R2ht": {
+      "value": {
+        "R2.ht": 0.918440250881021,
+        "Standard Error": 0.0260543402708143,
+        "CI lower limit": 0.867374682309273,
+        "CI upper limit": 0.969505819452768
+      },
+      "source": "results/worked_example_package.json"
+    },
+    "TwoStageSurvSurv_unweighted_R2ht": {
+      "value": {
+        "R2.ht": 0.89879707383935,
+        "Standard Error": 0.0319817806268616,
+        "CI lower limit": 0.83611393564924,
+        "CI upper limit": 0.961480212029459
+      },
+      "source": "results/worked_example_package.json"
+    }
+  },
+  "montecarlo": {
+    "value": [
+      {
+        "R2_true": 0.9,
+        "k": 5,
+        "se_pattern": "hom",
+        "rho_w": 0,
+        "reps": 1000,
+        "mean_naive_r2": 0.6329,
+        "mean_adjusted_r2_when_reported": 0.8145,
+        "adjusted_refused_rate": 0.095,
+        "adjusted_clipped_at_1_rate": 0.387
+      },
+      {
+        "R2_true": 0.9,
+        "k": 5,
+        "se_pattern": "hom",
+        "rho_w": 0.6,
+        "reps": 1000,
+        "mean_naive_r2": 0.7628,
+        "mean_adjusted_r2_when_reported": 0.9416,
+        "adjusted_refused_rate": 0.109,
+        "adjusted_clipped_at_1_rate": 0.598
+      },
+      {
+        "R2_true": 0.9,
+        "k": 5,
+        "se_pattern": "het",
+        "rho_w": 0,
+        "reps": 1000,
+        "mean_naive_r2": 0.655,
+        "mean_adjusted_r2_when_reported": 0.7581,
+        "adjusted_refused_rate": 0.207,
+        "adjusted_clipped_at_1_rate": 0.334
+      },
+      {
+        "R2_true": 0.9,
+        "k": 5,
+        "se_pattern": "het",
+        "rho_w": 0.6,
+        "reps": 1000,
+        "mean_naive_r2": 0.7805,
+        "mean_adjusted_r2_when_reported": 0.9372,
+        "adjusted_refused_rate": 0.212,
+        "adjusted_clipped_at_1_rate": 0.606
+      },
+      {
+        "R2_true": 0.9,
+        "k": 30,
+        "se_pattern": "hom",
+        "rho_w": 0,
+        "reps": 1000,
+        "mean_naive_r2": 0.627,
+        "mean_adjusted_r2_when_reported": 0.7941,
+        "adjusted_refused_rate": 0,
+        "adjusted_clipped_at_1_rate": 0.02
+      },
+      {
+        "R2_true": 0.9,
+        "k": 30,
+        "se_pattern": "hom",
+        "rho_w": 0.6,
+        "reps": 1000,
+        "mean_naive_r2": 0.7834,
+        "mean_adjusted_r2_when_reported": 0.9683,
+        "adjusted_refused_rate": 0,
+        "adjusted_clipped_at_1_rate": 0.49
+      },
+      {
+        "R2_true": 0.9,
+        "k": 30,
+        "se_pattern": "het",
+        "rho_w": 0,
+        "reps": 1000,
+        "mean_naive_r2": 0.7383,
+        "mean_adjusted_r2_when_reported": 0.7262,
+        "adjusted_refused_rate": 0.007,
+        "adjusted_clipped_at_1_rate": 0.135
+      },
+      {
+        "R2_true": 0.9,
+        "k": 30,
+        "se_pattern": "het",
+        "rho_w": 0.6,
+        "reps": 1000,
+        "mean_naive_r2": 0.8321,
+        "mean_adjusted_r2_when_reported": 0.9755,
+        "adjusted_refused_rate": 0.003,
+        "adjusted_clipped_at_1_rate": 0.748
+      },
+      {
+        "R2_true": 0.5,
+        "k": 5,
+        "se_pattern": "hom",
+        "rho_w": 0,
+        "reps": 1000,
+        "mean_naive_r2": 0.427,
+        "mean_adjusted_r2_when_reported": 0.5648,
+        "adjusted_refused_rate": 0.117,
+        "adjusted_clipped_at_1_rate": 0.152
+      },
+      {
+        "R2_true": 0.5,
+        "k": 5,
+        "se_pattern": "hom",
+        "rho_w": 0.6,
+        "reps": 1000,
+        "mean_naive_r2": 0.5271,
+        "mean_adjusted_r2_when_reported": 0.693,
+        "adjusted_refused_rate": 0.098,
+        "adjusted_clipped_at_1_rate": 0.228
+      },
+      {
+        "R2_true": 0.5,
+        "k": 5,
+        "se_pattern": "het",
+        "rho_w": 0,
+        "reps": 1000,
+        "mean_naive_r2": 0.4696,
+        "mean_adjusted_r2_when_reported": 0.579,
+        "adjusted_refused_rate": 0.224,
+        "adjusted_clipped_at_1_rate": 0.183
+      },
+      {
+        "R2_true": 0.5,
+        "k": 5,
+        "se_pattern": "het",
+        "rho_w": 0.6,
+        "reps": 1000,
+        "mean_naive_r2": 0.5321,
+        "mean_adjusted_r2_when_reported": 0.7043,
+        "adjusted_refused_rate": 0.216,
+        "adjusted_clipped_at_1_rate": 0.27
+      },
+      {
+        "R2_true": 0.5,
+        "k": 30,
+        "se_pattern": "hom",
+        "rho_w": 0,
+        "reps": 1000,
+        "mean_naive_r2": 0.3495,
+        "mean_adjusted_r2_when_reported": 0.443,
+        "adjusted_refused_rate": 0,
+        "adjusted_clipped_at_1_rate": 0
+      },
+      {
+        "R2_true": 0.5,
+        "k": 30,
+        "se_pattern": "hom",
+        "rho_w": 0.6,
+        "reps": 1000,
+        "mean_naive_r2": 0.4742,
+        "mean_adjusted_r2_when_reported": 0.6014,
+        "adjusted_refused_rate": 0,
+        "adjusted_clipped_at_1_rate": 0.002
+      },
+      {
+        "R2_true": 0.5,
+        "k": 30,
+        "se_pattern": "het",
+        "rho_w": 0,
+        "reps": 1000,
+        "mean_naive_r2": 0.4236,
+        "mean_adjusted_r2_when_reported": 0.4424,
+        "adjusted_refused_rate": 0.007,
+        "adjusted_clipped_at_1_rate": 0.015
+      },
+      {
+        "R2_true": 0.5,
+        "k": 30,
+        "se_pattern": "het",
+        "rho_w": 0.6,
+        "reps": 1000,
+        "mean_naive_r2": 0.482,
+        "mean_adjusted_r2_when_reported": 0.6993,
+        "adjusted_refused_rate": 0.008,
+        "adjusted_clipped_at_1_rate": 0.069
+      },
+      {
+        "R2_true": 0,
+        "k": 5,
+        "se_pattern": "hom",
+        "rho_w": 0,
+        "reps": 1000,
+        "mean_naive_r2": 0.2668,
+        "mean_adjusted_r2_when_reported": 0.3651,
+        "adjusted_refused_rate": 0.087,
+        "adjusted_clipped_at_1_rate": 0.079
+      },
+      {
+        "R2_true": 0,
+        "k": 5,
+        "se_pattern": "hom",
+        "rho_w": 0.6,
+        "reps": 1000,
+        "mean_naive_r2": 0.2482,
+        "mean_adjusted_r2_when_reported": 0.3301,
+        "adjusted_refused_rate": 0.092,
+        "adjusted_clipped_at_1_rate": 0.058
+      },
+      {
+        "R2_true": 0,
+        "k": 5,
+        "se_pattern": "het",
+        "rho_w": 0,
+        "reps": 1000,
+        "mean_naive_r2": 0.3033,
+        "mean_adjusted_r2_when_reported": 0.3552,
+        "adjusted_refused_rate": 0.21,
+        "adjusted_clipped_at_1_rate": 0.065
+      },
+      {
+        "R2_true": 0,
+        "k": 5,
+        "se_pattern": "het",
+        "rho_w": 0.6,
+        "reps": 1000,
+        "mean_naive_r2": 0.3174,
+        "mean_adjusted_r2_when_reported": 0.3943,
+        "adjusted_refused_rate": 0.209,
+        "adjusted_clipped_at_1_rate": 0.098
+      },
+      {
+        "R2_true": 0,
+        "k": 30,
+        "se_pattern": "hom",
+        "rho_w": 0,
+        "reps": 1000,
+        "mean_naive_r2": 0.0333,
+        "mean_adjusted_r2_when_reported": 0.0427,
+        "adjusted_refused_rate": 0,
+        "adjusted_clipped_at_1_rate": 0
+      },
+      {
+        "R2_true": 0,
+        "k": 30,
+        "se_pattern": "hom",
+        "rho_w": 0.6,
+        "reps": 1000,
+        "mean_naive_r2": 0.0417,
+        "mean_adjusted_r2_when_reported": 0.0536,
+        "adjusted_refused_rate": 0,
+        "adjusted_clipped_at_1_rate": 0
+      },
+      {
+        "R2_true": 0,
+        "k": 30,
+        "se_pattern": "het",
+        "rho_w": 0,
+        "reps": 1000,
+        "mean_naive_r2": 0.0622,
+        "mean_adjusted_r2_when_reported": 0.0567,
+        "adjusted_refused_rate": 0.006,
+        "adjusted_clipped_at_1_rate": 0
+      },
+      {
+        "R2_true": 0,
+        "k": 30,
+        "se_pattern": "het",
+        "rho_w": 0.6,
+        "reps": 1000,
+        "mean_naive_r2": 0.0646,
+        "mean_adjusted_r2_when_reported": 0.0933,
+        "adjusted_refused_rate": 0.008,
+        "adjusted_clipped_at_1_rate": 0
+      }
+    ],
+    "source": "results/montecarlo.csv"
+  },
+  "app": {
+    "original_commit": "72fe82d31b63b7ff3b2a1c8f32d864ae59d9e3d1",
+    "fixed_commit": "a2d8eefb4e363c343bd72aac8c67705d9fc51583 (local branch f1000/p52-surrogate, not pushed)"
+  }
+}

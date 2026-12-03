@@ -1,0 +1,218 @@
+{
+ "gate": {
+  "gate1": {
+   "original-index": {
+    "passed": 8004,
+    "total": 8093
+   },
+   "original-dist": {
+    "passed": 7995,
+    "total": 8093
+   },
+   "fixed-index": {
+    "passed": 8093,
+    "total": 8093
+   },
+   "fixed-dist": {
+    "passed": 8093,
+    "total": 8093
+   }
+  },
+  "oracle_selfchecks": {
+   "passed": 70,
+   "total": 70
+  },
+  "gate2": {
+   "original-index": {
+    "passed": 62,
+    "total": 327
+   },
+   "original-dist": {
+    "passed": 62,
+    "total": 327
+   },
+   "fixed-index": {
+    "passed": 62,
+    "total": 327
+   },
+   "fixed-dist": {
+    "passed": 62,
+    "total": 327
+   }
+  },
+  "planted": {
+   "P1": false,
+   "P1a": true,
+   "P2": true,
+   "P3": true,
+   "P4": true
+  },
+  "gate3_rerun": {
+   "goldstandard": {
+    "reproduced": 32,
+    "comparable": 32,
+    "cbio_rows_not_recomputable": 20,
+    "committed_rows": 52
+   },
+   "titman_qp": {
+    "reproduced": 0,
+    "comparable": null,
+    "note": "no re-run output"
+   },
+   "goldstandard_uncertainty": {
+    "reproduced": 17,
+    "comparable": 17,
+    "cbio_rows_not_recomputable": 12,
+    "committed_rows": 29
+   },
+   "uncertainty_calibration": {
+    "reproduced": 17,
+    "comparable": 17,
+    "cbio_rows_not_recomputable": 12,
+    "committed_rows": 29
+   },
+   "goldstandard_cr": {
+    "reproduced": 0,
+    "comparable": 3,
+    "cbio_rows_not_recomputable": 0,
+    "committed_rows": 3
+   },
+   "sensitivity_anchors": {
+    "reproduced": 0,
+    "comparable": 7,
+    "cbio_rows_not_recomputable": 0,
+    "committed_rows": 7
+   },
+   "headtohead": {
+    "reproduced": 0,
+    "comparable": 25,
+    "cbio_rows_not_recomputable": 0,
+    "committed_rows": 25
+   },
+   "tierb_validation": {
+    "reproduced": 15,
+    "comparable": 15,
+    "cbio_rows_not_recomputable": 15,
+    "committed_rows": 30
+   },
+   "advanced_estimators": {
+    "reproduced": 0,
+    "comparable": null,
+    "note": "no re-run output"
+   }
+  },
+  "gate3_manifest": {
+   "passed": 876,
+   "total": 886,
+   "empty_arm_comparisons": 2
+  },
+  "trace": {
+   "R": 7,
+   "C": 40,
+   "W": 19,
+   "U": 3
+  }
+ },
+ "values": {
+  "gate1_original_index": {
+   "value": "8004/8093",
+   "file": "results/gate1-original-index.csv"
+  },
+  "gate1_original_dist": {
+   "value": "7995/8093",
+   "file": "results/gate1-original-dist.csv"
+  },
+  "gate1_fixed_index": {
+   "value": "8093/8093",
+   "file": "results/gate1-fixed-index.csv"
+  },
+  "gate1_fixed_dist": {
+   "value": "8093/8093",
+   "file": "results/gate1-fixed-dist.csv"
+  },
+  "gate1_original_failures": {
+   "value": "index: 89 G1b step medians (exact 0.5 plateaus); dist: the same 89 + 9 G1e Cox (divergent Newton fits, beta about +-30)",
+   "file": "results/gate1-summary-original-*.csv"
+  },
+  "oracle_selfchecks": {
+   "value": "70/70 (QP closed form = quadprog::solve.QP)",
+   "file": "results/oracle-selfchecks.csv"
+  },
+  "planted_preregistered": {
+   "value": "3/4 (P1 change 9.1e-10 below TOL)",
+   "file": "results/gate_counts.json"
+  },
+  "planted_amended_A2": {
+   "value": "4/4",
+   "file": "results/gate_counts.json"
+  },
+  "gate2_events_equal": {
+   "value": "8/109 arms",
+   "file": "results/gate2-fixed-index.csv"
+  },
+  "gate2_censored_equal": {
+   "value": "8/109 arms",
+   "file": "results/gate2-fixed-index.csv"
+  },
+  "gate2_median_equal": {
+   "value": "46/109 arms",
+   "file": "results/gate2-fixed-index.csv"
+  },
+  "gate2_hr_ratio": {
+   "value": "54 trials: median fold 1.066 engine-Guyot vs IPDfromKM; 24/54 within 5%, 46/54 within 20%, max 2.29 (bfeed)",
+   "file": "results/gate2-hr-fixed-index.csv"
+  },
+  "gate3_rerun_goldstandard": {
+   "value": "32/32 non-cBioPortal rows reproduced; 20 cBioPortal rows not re-computable",
+   "file": "results/gate3-rerun.csv"
+  },
+  "gate3_rerun_uncertainty": {
+   "value": "17/17 (12 cBioPortal not re-computable)",
+   "file": "results/gate3-rerun.csv"
+  },
+  "gate3_rerun_calibration": {
+   "value": "17/17 (12 cBioPortal not re-computable)",
+   "file": "results/gate3-rerun.csv"
+  },
+  "gate3_rerun_tierb": {
+   "value": "15/15 (15 cBioPortal not re-computable)",
+   "file": "results/gate3-rerun.csv"
+  },
+  "gate3_rerun_cr": {
+   "value": "0/3 (committed file not reproduced by the pinned script: aidssi AJ max error 6.0 pp committed vs 3.4 pp re-run)",
+   "file": "results/gate3-rerun.csv"
+  },
+  "gate3_rerun_sensitivity_anchors": {
+   "value": "0/7 (committed 14 datasets; pinned configurations give 17; K=3 fold 1.402 committed vs 1.373 re-run)",
+   "file": "results/gate3-rerun.csv"
+  },
+  "gate3_rerun_headtohead": {
+   "value": "0/25 (committed 25 datasets; re-run 31; equal-density median |log HR| registry 0.042 vs digitised 0.059, 18/31; dense digitised 0.037 vs registry 0.042, 15/31)",
+   "file": "results/rerun/headtohead_results.json"
+  },
+  "gate3_rerun_not_runnable": {
+   "value": "titman_qp.js and advanced_estimators.js stop when no TCGA rows are present",
+   "file": "results/rerun/titman_qp.log; results/rerun/advanced_estimators.log"
+  },
+  "gate3_manifest": {
+   "value": "876/886 committed manifest HRs = R Cox on the committed rows (9 divergent fits stored as HR 0 or ~1e13; 1 unexplained 0.898 vs 0.884); 2 comparisons with an empty arm",
+   "file": "results/gate3-manifest-hr.csv"
+  },
+  "trace": {
+   "value": "69 claims: R 7, C 40, W 19, U 3 (first run before A4: R 1, C 47, W 17, U 4)",
+   "file": "results/trace.csv"
+  },
+  "repo_npm_test": {
+   "value": "original 31/31; fixed 31/31 (+ p63 tests 5/5: 2 failed before the fix)",
+   "file": "README.md"
+  },
+  "repo_verify_headlines": {
+   "value": "original 33/33; fixed 33/33",
+   "file": "README.md"
+  },
+  "worked_example": {
+   "value": "RADIANT-4 NCT01524783: default (QP) HR 0.577 (0.43-0.78), events 106/77 vs 107/77 in the record, medians 10.3/3.9 mo (registry curve 0.5-crossing 10.5/3.9); Guyot HR 0.477; anchor-exact 0.469; posted HR 0.48 (0.35-0.67)",
+   "file": "results/worked_example.csv"
+  }
+ }
+}

@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this validation archive, please cite it as below."
+title: "Trial-level surrogate endpoint validation in the browser: validation archive (surrogate-reproducible)"
+version: 1.0.0
+date-released: "<RELEASE_DATE>"
+doi: "<ARCHIVE_DOI>"
+license: MIT
+authors:
+  - family-names: Ahmad
+    given-names: Mahmood
+references:
+  - type: software
+    title: "allmeta"
+    notes: "Validated source: <ALLMETA_RELEASE> (<ALLMETA_RELEASE_DOI>), commit 72fe82d31b63b7ff3b2a1c8f32d864ae59d9e3d1"

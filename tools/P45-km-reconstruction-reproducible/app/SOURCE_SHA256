@@ -1,0 +1,17 @@
+516da14e1327c6e57d7586400f1a7b44d576d9b1fbba24429407ba363e999f54  app/original/allmeta/km-reconstructor/index.html
+12a0738da4bcd6e57383b6af80f7a382e88c47e8284918fdbba51962f0d5e73a  app/original/allmeta/shared/km-fusion-v1.js
+df708adbce3eb2398dafa0c4514eb5fd562427c57fd981b89085b4b80bfd45d8  app/fixed/allmeta/km-reconstructor/index.html
+12a0738da4bcd6e57383b6af80f7a382e88c47e8284918fdbba51962f0d5e73a  app/fixed/allmeta/shared/km-fusion-v1.js
+fc9d9f00fda1f483e49c147e4462afe4efb44b47a884aa9a5d81fec32e806c23  app/fixed/allmeta/shared/km-guyot-v1.js
+# app/original = allmeta@72fe82d31b63b7ff3b2a1c8f32d864ae59d9e3d1 (git show blobs); app/fixed = allmeta@bd85c942b02f5ab5c6bc113629ca7e3184c0d9d2 (branch f1000/p45-km-reconstruction, local)
+9ef93bba7449dd90d4d56d657049842fc7ff0b073fb669b79daf267d68c1c8c6  gate2/vendor/kmcurve/LICENSE
+fe98c3da9d692fe6d2a78a419c2790362778b05acdec1f46cfc463b7a94f4a9c  gate2/vendor/kmcurve/manual_calibration.py
+39fef3f950e5f47df5709990533255472f0436b4a52cc0f09ce7bb235a5d5d7c  gate2/vendor/kmcurve/raster_km.py
+d7301aaf27b83ac1e79768c05ea50e371a15ca4ccb57da089f67e4559fd16bbb  gate2/vendor/kmcurve/vector_km.py
+c74cfc9a835dff7901cc4c5c1b8d68b013641b49be18c76c6e526b67a9d8d5dd  gate2/vendor/kmcurve/__pycache__/manual_calibration.cpython-313.pyc
+bea9e5ef6547e444f685ffa8d9975a5d5116c50500a4bfe6ba61cc6d1dfb4d80  gate2/vendor/kmcurve/__pycache__/raster_km.cpython-313.pyc
+843a6918e5da835f53526a683ac8859e9a4c9612f0b5cd886c5850b1a96d82c0  gate2/vendor/kmcurve/__pycache__/vector_km.cpython-313.pyc
+9ef93bba7449dd90d4d56d657049842fc7ff0b073fb669b79daf267d68c1c8c6  gate2/vendor/wasserstein/LICENSE
+3848021e633943c044e0851ebf98372039ba0ae4d0f48c3ccb83aadca39ed2d1  gate2/vendor/wasserstein/vector_km_extractor.py
+e240ac474b592fd6df2fcb44bffd419f510850c8dfb62f3f71a956deab7846b5  gate2/vendor/wasserstein/__pycache__/vector_km_extractor.cpython-313.pyc
+# gate2/vendor/kmcurve = kmcurve@b33b683b905fd27e7d4a81c96550b3c9e3abfc91 (ipd_km_pipeline/*.py, LICENSE); gate2/vendor/wasserstein = wasserstein@ec7b9c8aa04f85e4f2d15cd0b55192bdb6cb28df

@@ -1,0 +1,580 @@
+From e98b587270ea687e921f80a3b8fdf7820de00efd Mon Sep 17 00:00:00 2001
+From: "Claude Opus 5 (lane)" <noreply@anthropic.com>
+Date: Sat, 31 Oct 2026 11:43:58 +0000
+Subject: [PATCH 1/2] test: failing paper-37 exactness and input-safety tests
+ for rmst-meta.html
+
+Paper 37 validation (RMST meta-analysis vs R 4.6.0 / metafor 5.2-1 / survRM2 1.0-4) found, on d2f70cc:
+normal quantile ~1e-9 approximation; t quantile from a 4-decimal table / Cornish-Fisher; t CDF by
+bisection on it (Egger p off by up to 0.23); p(Q) by Wilson-Hilferty; prediction interval t(k-2), k>=3
+(stated convention t(k-1), k>=2); REML I2 Q-based (metafor: tau2-based); rows with different horizons
+tau* pooled into one estimate; CSV parseFloat accepting "1.2abc". tests/test_p37_rmst_exactness.py:
+8 tests, all fail on d2f70cc (page-level tests use tests/p37_page_harness.cjs with linkedom on NODE_PATH).
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+---
+ tests/p37_page_harness.cjs       |  34 +++++++++
+ tests/test_p37_rmst_exactness.py | 123 +++++++++++++++++++++++++++++++
+ 2 files changed, 157 insertions(+)
+ create mode 100644 tests/p37_page_harness.cjs
+ create mode 100644 tests/test_p37_rmst_exactness.py
+
+diff --git a/tests/p37_page_harness.cjs b/tests/p37_page_harness.cjs
+new file mode 100644
+index 0000000..8280113
+--- /dev/null
++++ b/tests/p37_page_harness.cjs
+@@ -0,0 +1,34 @@
++// Paper-37 test harness: run rmst-meta.html's inline script under Node + linkedom, paste a CSV, click Import CSV and Run,
++// and print {meta, dataErrors} as JSON.   node p37_page_harness.cjs <rmst-meta.html> <csv-file>
++// linkedom is resolved from NODE_PATH; the pytest wrapper skips when it is not available.
++'use strict';
++const fs = require('fs'), vm = require('vm');
++const { parseHTML } = require('linkedom');
++const [pageFile, csvFile] = process.argv.slice(2);
++const { window, document } = parseHTML(fs.readFileSync(pageFile, 'utf8'));
++const SelProto = Object.getPrototypeOf(document.createElement('select'));
++Object.defineProperty(SelProto, 'value', { configurable: true,
++  get() { const o = this.querySelector('option[selected]') || this.querySelector('option'); return o ? o.getAttribute('value') : ''; },
++  set(v) { for (const o of this.querySelectorAll('option')) { if (o.getAttribute('value') === String(v)) o.setAttribute('selected', ''); else o.removeAttribute('selected'); } } });
++const InProto = Object.getPrototypeOf(document.createElement('input'));
++const VALID_FLOAT = /^-?(?:\d+(?:\.\d*)?|\.\d+)(?:[eE][-+]?\d+)?$/; // HTML <input type=number> value sanitisation
++Object.defineProperty(InProto, 'value', { configurable: true,
++  get() { const v = this.hasAttribute('data-live') ? this.getAttribute('data-live') : (this.getAttribute('value') || ''); return this.getAttribute('type') === 'number' ? (VALID_FLOAT.test(v.trim()) ? v.trim() : '') : v; },
++  set(v) { this.setAttribute('data-live', String(v)); } });
++window.matchMedia = () => ({ matches: false, addEventListener() {}, removeEventListener() {} });
++window.localStorage = { getItem: () => null, setItem() {}, removeItem() {} };
++window.window = window; window.self = window;
++for (const k of ['setTimeout', 'clearTimeout', 'Math', 'JSON', 'Number', 'String', 'Array', 'Object', 'isFinite', 'parseFloat', 'parseInt', 'isNaN', 'Error', 'TypeError', 'RangeError', 'Date', 'RegExp', 'Promise']) window[k] = globalThis[k];
++window.Blob = class {}; window.URL = { createObjectURL: () => 'blob:x', revokeObjectURL() {} };
++window.XMLSerializer = class { serializeToString(el) { return el.outerHTML; } };
++const ctx = vm.createContext(window);
++const saved = { warn: console.warn, log: console.log }; console.warn = () => {}; console.log = () => {};
++for (const s of document.querySelectorAll('script')) if (!s.getAttribute('src')) vm.runInContext(s.textContent, ctx);
++const click = el => el.dispatchEvent(new window.Event('click', { bubbles: true }));
++document.getElementById('csv-area').value = fs.readFileSync(csvFile, 'utf8');
++click(document.getElementById('importCsvBtn'));
++click(document.getElementById('runAnalysis'));
++const meta = vm.runInContext('lastResults', ctx);
++Object.assign(console, saved);
++console.log(JSON.stringify({ meta: meta ? { k: meta.k, est: meta.est, names: meta.studies.map(s => s.name) } : null,
++  dataErrors: document.getElementById('dataErrors').textContent }));
+diff --git a/tests/test_p37_rmst_exactness.py b/tests/test_p37_rmst_exactness.py
+new file mode 100644
+index 0000000..a817bc0
+--- /dev/null
++++ b/tests/test_p37_rmst_exactness.py
+@@ -0,0 +1,123 @@
++"""Paper 37 (RMST meta-analysis validation vs metafor 5.2-1): exactness and input-safety tests for rmst-meta.html.
++
++Defects found by the paper-37 gate on master d2f70cc (each test below fails there):
++  1. normal quantile: Acklam approximation (relative error ~1e-9) -> CI limits off by >1e-9 for RMST in days;
++  2. t quantile: 4-decimal table at p = 0.975 and a Cornish-Fisher expansion elsewhere -> HKSJ/PI limits off by ~1e-5;
++     the t CDF was a bisection on that quantile -> Egger p-values off by up to 0.23;
++  3. p(Q): Wilson-Hilferty approximation of the chi-squared tail (error ~3e-3);
++  4. prediction interval used t(k-2) and required k >= 3; the stated convention (Cochrane Handbook v6.5, allmeta) is
++     t(k-1), k >= 2;
++  5. REML I2 was the Q-based DL formula; metafor reports the tau2-based I2 for REML;
++  6. rows with different horizons tau* were pooled into one RMST difference without warning;
++  7. CSV import used parseFloat, so "1.2abc" was imported as 1.2.
++Reference values: R 4.6.0 / metafor 5.2-1, printed with %.17g. The statistical functions are taken verbatim from the
++page's "Statistical Functions" block and run under Node; the page-level tests (6, 7) need linkedom on NODE_PATH and are
++skipped otherwise.
++"""
++from __future__ import annotations
++
++import json
++import os
++import shutil
++import subprocess
++from pathlib import Path
++
++import pytest
++
++ROOT = Path(__file__).resolve().parent.parent
++PAGE = ROOT / "rmst-meta.html"
++HARNESS = Path(__file__).resolve().parent / "p37_page_harness.cjs"
++NODE = shutil.which("node")
++pytestmark = pytest.mark.skipif(NODE is None, reason="node not installed")
++
++Y = [2.45, 1.32, 2.29, 2.83, 1.47, 1.52]
++S = [0.67, 0.46, 0.49, 0.585, 0.465, 0.545]
++# R 4.6.0 / metafor 5.2-1 on (Y, S): see the module docstring
++R = {
++    "qnorm975": 1.9599639845400536,
++    "qt975_1": 12.706204736174694,
++    "qt975_3": 3.1824463052837078,
++    "qt975_5": 2.5705818356363137,
++    "qt9_7": 1.4149239276505086,
++    "pnorm_m1.3": 0.096800484585610344,
++    "Q": 6.75684741119872,
++    "pQ": 0.23936098121996377,
++    "DL_tau2": 0.096886853914796844,
++    "REML_tau2": 0.095082480110977308,
++    "REML_I2": 25.640923964109401,
++    "REML_mu": 1.9036981430566522,
++    "REML_ciLo": 1.4157120865056823,
++    "REML_piLo": 0.88491700810442531,
++    "REML_piHi": 2.9224792780088791,
++    "adhoc_ciLo": 1.2607102892159101,
++    "adhoc_ciHi": 2.5466859968973941,
++    "egger_t": 1.8288357022612605,
++    "egger_p": 0.14141856235891162,
++}
++REL = 1e-9
++
++
++def _stats(expr: str):
++    html = PAGE.read_text(encoding="utf-8")
++    i = html.rindex("/*", 0, html.index("   Statistical Functions"))
++    j = html.rindex("/*", 0, html.index("   Run Analysis"))
++    script = html[i:j] + f"\nconsole.log(JSON.stringify({expr}));"
++    res = subprocess.run([NODE, "-e", script], capture_output=True, text=True, timeout=60, check=False)
++    assert res.returncode == 0, res.stderr
++    return json.loads(res.stdout.strip().splitlines()[-1])
++
++
++def close(a, b, tol=REL):
++    return abs(a - b) <= tol * max(1.0, abs(b))
++
++
++def test_normal_quantile_exact():
++    assert close(_stats("normalQuantile(0.975)"), R["qnorm975"], 1e-15)
++
++
++def test_t_quantile_exact():
++    got = _stats("[tQuantile(0.975, 1), tQuantile(0.975, 3), tQuantile(0.975, 5), tQuantile(0.9, 7)]")
++    for g, want in zip(got, [R["qt975_1"], R["qt975_3"], R["qt975_5"], R["qt9_7"]]):
++        assert close(g, want, 1e-12), (g, want)
++
++
++def test_heterogeneity_p_value_exact():
++    got = _stats(f"dlMeta({Y}, {S})")
++    assert close(got["Q"], R["Q"]) and close(got["pQ"], R["pQ"]), (got["Q"], got["pQ"])
++
++
++def test_reml_i2_hksj_and_prediction_interval_t_k_minus_1():
++    got = _stats(f"remlMeta({Y}, {S})")
++    assert close(got["tau2"], R["REML_tau2"], 1e-6)
++    assert close(got["I2"], R["REML_I2"]), (got["I2"], R["REML_I2"])
++    assert close(got["pi"][0], R["REML_piLo"]) and close(got["pi"][1], R["REML_piHi"]), got["pi"]
++    assert close(got["hksj"]["ci"][0], R["adhoc_ciLo"]) and close(got["hksj"]["ci"][1], R["adhoc_ciHi"]), got["hksj"]
++
++
++def test_prediction_interval_defined_at_k2():
++    assert _stats("remlMeta([1.0, 2.0], [0.5, 0.6])")["pi"] is not None
++
++
++def test_egger_p_value_exact():
++    got = _stats(f"eggerTest({Y}, {S})")
++    assert close(got["t"], R["egger_t"]) and close(got["pValue"], R["egger_p"]), (got["t"], got["pValue"])
++
++
++def _page(csv: str, tmp_path):
++    if subprocess.run([NODE, "-e", "require('linkedom')"], capture_output=True, env=os.environ).returncode != 0:
++        pytest.skip("linkedom not resolvable (set NODE_PATH)")
++    f = tmp_path / "in.csv"
++    f.write_text(csv, encoding="utf-8")
++    res = subprocess.run([NODE, str(HARNESS), str(PAGE), str(f)], capture_output=True, text=True, timeout=60, check=False)
++    assert res.returncode == 0, res.stderr
++    return json.loads(res.stdout.strip().splitlines()[-1])
++
++
++def test_mixed_horizons_not_pooled(tmp_path):
++    out = _page("study,rmst_diff,se_diff,tau\nA,1.2,0.4,12\nB,0.8,0.5,12\nC,2.1,0.6,24\nD,0.5,0.45,24", tmp_path)
++    assert out["meta"] is None and "horizon" in out["dataErrors"].lower(), out
++
++
++def test_malformed_csv_number_excluded(tmp_path):
++    out = _page("study,rmst_diff,se_diff,tau\nA,1.2abc,0.4,12\nB,0.8,0.5,12\nC,2.1,0.6,12\nD,0.5,0.45e,12", tmp_path)
++    assert out["meta"] is not None and out["meta"]["names"] == ["B", "C"], out
+-- 
+2.52.0.windows.1
+
+
+From aed1cc32b4a26e95c90db00591264d4ecf17520d Mon Sep 17 00:00:00 2001
+From: "Claude Opus 5 (lane)" <noreply@anthropic.com>
+Date: Sat, 31 Oct 2026 11:44:03 +0000
+Subject: [PATCH 2/2] fix: exact distribution functions, t(k-1) prediction
+ interval, REML I2, common-horizon and strict-CSV guards
+
+Root causes and fixes (paper-37 validation gate, R 4.6.0 / metafor 5.2-1):
+- normalQuantile: Acklam approximation -> Wichura AS 241 (R's qnorm algorithm);
+- normalCDF: Abramowitz-Stegun 26.2.17 (~1e-7) -> erfc via the regularised incomplete gamma;
+- tQuantile/tCDF: 4-decimal table + Cornish-Fisher, CDF by bisection on that quantile -> exact t CDF
+  (incomplete beta) inverted by bisection to machine precision;
+- p(Q): Wilson-Hilferty -> exact chi-squared upper tail;
+- prediction interval: t(0.975, k-1) for k >= 2 (Cochrane Handbook v6.5);
+- REML: I2 tau2-based as metafor reports; convergence to 1e-13 relative (max 1000 iterations);
+- runAnalysis refuses to pool rows with different horizons tau* and clears the previous result;
+- CSV import: a field must be a complete number (strictNum), otherwise the row is not pooled.
+Built by bench/rmst-meta-fix/make_fix.py (asserted replacements). tests/test_p37_rmst_exactness.py
+8/8 pass. Paper-37 gate, scope B: original 2159/2912 -> fixed 2910/2912 (the 2 remaining checks are the
+Egger t and p of the zero-residual probe P6-identical, where both R and the page return 0/0 rounding noise).
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+---
+ rmst-meta.html | 254 +++++++++++++++++++++++++++----------------------
+ 1 file changed, 139 insertions(+), 115 deletions(-)
+
+diff --git a/rmst-meta.html b/rmst-meta.html
+index 0872a2e..35f4517 100644
+--- a/rmst-meta.html
++++ b/rmst-meta.html
+@@ -588,12 +588,14 @@ document.getElementById('importCsvBtn').addEventListener('click', function() {
+   inputMode.dispatchEvent(new Event('change'));
+   studyContainer.innerHTML = '';
+ 
++  // a field must be a complete number: parseFloat would read '1.2abc' as 1.2
++  var strictNum = function(c) { return /^[-+]?(\d+\.?\d*|\.\d+)([eE][-+]?\d+)?$/.test(c) ? Number(c) : NaN; };
+   for (var i = startIdx; i < lines.length; i++) {
+     var cols = lines[i].split(/[,\t]/).map(function(c) { return c.trim(); });
+     if (testCols >= 6) {
+-      addStudyRow({ name: cols[0] || '', rmst1: parseFloat(cols[1]), se1: parseFloat(cols[2]), rmst2: parseFloat(cols[3]), se2: parseFloat(cols[4]), tau: parseFloat(cols[5]) });
++      addStudyRow({ name: cols[0] || '', rmst1: strictNum(cols[1]), se1: strictNum(cols[2]), rmst2: strictNum(cols[3]), se2: strictNum(cols[4]), tau: strictNum(cols[5]) });
+     } else {
+-      addStudyRow({ name: cols[0] || '', diff: parseFloat(cols[1]), seDiff: parseFloat(cols[2]), tau: parseFloat(cols[3]) });
++      addStudyRow({ name: cols[0] || '', diff: strictNum(cols[1]), seDiff: strictNum(cols[2]), tau: strictNum(cols[3]) });
+     }
+   }
+ });
+@@ -602,96 +604,128 @@ document.getElementById('importCsvBtn').addEventListener('click', function() {
+    Statistical Functions
+    ============================================================ */
+ 
+-/* Normal CDF (Abramowitz & Stegun 26.2.17) */
++/* log-Gamma (Lanczos, g = 7, n = 9; relative error ~1e-15 for x > 0) */
++function lnGamma(x) {
++  var c = [0.99999999999980993, 676.5203681218851, -1259.1392167224028, 771.32342877765313, -176.61502916214059,
++    12.507343278686905, -0.13857109526572012, 9.9843695780195716e-6, 1.5056327351493116e-7];
++  if (x < 0.5) return Math.log(Math.PI / Math.abs(Math.sin(Math.PI * x))) - lnGamma(1 - x);
++  x -= 1;
++  var a = c[0], t = x + 7.5;
++  for (var i = 1; i < 9; i++) a += c[i] / (x + i);
++  return 0.5 * Math.log(2 * Math.PI) + (x + 0.5) * Math.log(t) - t + Math.log(a);
++}
++
++/* Regularized incomplete gamma P(a, x) and Q(a, x) (series / Lentz continued fraction; Numerical Recipes 6.2) */
++function gammaPQ(a, x) {
++  if (!(x > 0)) return { P: 0, Q: 1 };
++  var gln = lnGamma(a), i;
++  if (x < a + 1) {
++    var ap = a, sum = 1 / a, del = sum;
++    for (i = 0; i < 10000; i++) { ap += 1; del *= x / ap; sum += del; if (Math.abs(del) < Math.abs(sum) * 1e-17) break; }
++    var P = sum * Math.exp(-x + a * Math.log(x) - gln);
++    return { P: P, Q: 1 - P };
++  }
++  var FPMIN = 1e-300, b = x + 1 - a, c = 1 / FPMIN, d = 1 / b, h = d;
++  for (i = 1; i < 10000; i++) {
++    var an = -i * (i - a); b += 2;
++    d = an * d + b; if (Math.abs(d) < FPMIN) d = FPMIN;
++    c = b + an / c; if (Math.abs(c) < FPMIN) c = FPMIN;
++    d = 1 / d; var dl = d * c; h *= dl;
++    if (Math.abs(dl - 1) < 1e-16) break;
++  }
++  var Q = Math.exp(-x + a * Math.log(x) - gln) * h;
++  return { P: 1 - Q, Q: Q };
++}
++
++/* Normal CDF via erfc(z) = Q(1/2, z^2): accurate to ~1e-15 relative (replaces Abramowitz & Stegun 26.2.17, error ~1e-7) */
+ function normalCDF(x) {
+-  if (x < -8) return 0;
+-  if (x > 8) return 1;
+-  var a1 = 0.254829592, a2 = -0.284496736, a3 = 1.421413741, a4 = -1.453152027, a5 = 1.061405429;
+-  var p = 0.3275911;
+-  var sign = x < 0 ? -1 : 1;
+-  x = Math.abs(x) / Math.SQRT2;
+-  var t = 1.0 / (1.0 + p * x);
+-  var y = 1.0 - (((((a5 * t + a4) * t) + a3) * t + a2) * t + a1) * t * Math.exp(-x * x);
+-  return 0.5 * (1.0 + sign * y);
++  if (!isFinite(x)) return x > 0 ? 1 : 0;
++  var z = x / Math.SQRT2, tail = 0.5 * gammaPQ(0.5, z * z).Q; // tail = P(N > |x|)
++  return x >= 0 ? 1 - tail : tail;
+ }
+ 
+-/* Normal quantile (rational approximation, Beasley-Springer-Moro) */
++/* Normal quantile: Wichura (1988) AS 241 (PPND16), the algorithm of R's qnorm(); relative error ~1e-16
++   (replaces Acklam's approximation, relative error ~1e-9) */
+ function normalQuantile(p) {
+   if (p <= 0) return -Infinity;
+   if (p >= 1) return Infinity;
+-  if (p === 0.5) return 0;
+-  // Rational approximation
+-  var a = [
+-    -3.969683028665376e+01, 2.209460984245205e+02,
+-    -2.759285104469687e+02, 1.383577518672690e+02,
+-    -3.066479806614716e+01, 2.506628277459239e+00
+-  ];
+-  var b = [
+-    -5.447609879822406e+01, 1.615858368580409e+02,
+-    -1.556989798598866e+02, 6.680131188771972e+01,
+-    -1.328068155288572e+01
+-  ];
+-  var c = [
+-    -7.784894002430293e-03, -3.223964580411365e-01,
+-    -2.400758277161838e+00, -2.549732539343734e+00,
+-    4.374664141464968e+00, 2.938163982698783e+00
+-  ];
+-  var d = [
+-    7.784695709041462e-03, 3.224671290700398e-01,
+-    2.445134137142996e+00, 3.754408661907416e+00
+-  ];
+-  var pLow = 0.02425, pHigh = 1 - pLow;
+-  var q, r;
+-  if (p < pLow) {
+-    q = Math.sqrt(-2 * Math.log(p));
+-    return (((((c[0]*q+c[1])*q+c[2])*q+c[3])*q+c[4])*q+c[5]) /
+-           ((((d[0]*q+d[1])*q+d[2])*q+d[3])*q+1);
+-  } else if (p <= pHigh) {
+-    q = p - 0.5;
+-    r = q * q;
+-    return (((((a[0]*r+a[1])*r+a[2])*r+a[3])*r+a[4])*r+a[5]) * q /
+-           (((((b[0]*r+b[1])*r+b[2])*r+b[3])*r+b[4])*r+1);
++  var q = p - 0.5, r, val;
++  if (Math.abs(q) <= 0.425) {
++    r = 0.180625 - q * q;
++    return q * (((((((r * 2509.0809287301226727 + 33430.575583588128105) * r + 67265.770927008700853) * r +
++      45921.953931549871457) * r + 13731.693765509461125) * r + 1971.5909503065514427) * r +
++      133.14166789178437745) * r + 3.387132872796366608) /
++      (((((((r * 5226.495278852545925 + 28729.085735721942674) * r + 39307.89580009271061) * r +
++      21213.794301586595867) * r + 5394.1960214247511077) * r + 687.1870074920579083) * r +
++      42.313330701600911252) * r + 1);
++  }
++  r = Math.sqrt(-Math.log(q < 0 ? p : 1 - p));
++  if (r <= 5) {
++    r -= 1.6;
++    val = (((((((r * 7.7454501427834140764e-4 + 0.0227238449892691845833) * r + 0.24178072517745061177) * r +
++      1.27045825245236838258) * r + 3.64784832476320460504) * r + 5.7694972214606914055) * r +
++      4.6303378461565452959) * r + 1.42343711074968357734) /
++      (((((((r * 1.05075007164441684324e-9 + 5.475938084995344946e-4) * r + 0.0151986665636164571966) * r +
++      0.14810397642748007459) * r + 0.68976733498510000455) * r + 1.6763848301838038494) * r +
++      2.05319162663775882187) * r + 1);
+   } else {
+-    q = Math.sqrt(-2 * Math.log(1 - p));
+-    return -(((((c[0]*q+c[1])*q+c[2])*q+c[3])*q+c[4])*q+c[5]) /
+-            ((((d[0]*q+d[1])*q+d[2])*q+d[3])*q+1);
++    r -= 5;
++    val = (((((((r * 2.01033439929228813265e-7 + 2.71155556874348757815e-5) * r + 0.0012426609473880784386) * r +
++      0.026532189526576123093) * r + 0.29656057182850489123) * r + 1.7848265399172913358) * r +
++      5.4637849111641143699) * r + 6.6579046435011037772) /
++      (((((((r * 2.04426310338993978564e-15 + 1.4215117583164458887e-7) * r + 1.8463183175100546818e-5) * r +
++      7.868691311456132591e-4) * r + 0.0148753612908506148525) * r + 0.13692988092273580531) * r +
++      0.59983220655588793769) * r + 1);
+   }
++  return q < 0 ? -val : val;
+ }
+ 
+-/* t-distribution quantile — exact table for small df, Cornish-Fisher for larger */
+-function tQuantile(p, df) {
+-  if (df <= 0) return normalQuantile(p);
+-  if (df >= 300) return normalQuantile(p);
+-  // Exact t_{0.975,df} lookup for df 1..30 (scipy.stats.t.ppf(0.975, df))
+-  var T975 = [0,
+-    12.7062,4.3027,3.1824,2.7764,2.5706,2.4469,2.3646,2.3060,2.2622,2.2281,
+-    2.2010,2.1788,2.1604,2.1448,2.1314,2.1199,2.1098,2.1009,2.0930,2.0860,
+-    2.0796,2.0739,2.0687,2.0639,2.0595,2.0555,2.0518,2.0484,2.0452,2.0423
+-  ];
+-  // For p=0.975 or p=0.025, use exact table
+-  if (df <= 30 && df === Math.floor(df)) {
+-    var z = normalQuantile(p);
+-    // For 0.975 and 0.025 specifically
+-    if (Math.abs(p - 0.975) < 1e-9) return T975[df];
+-    if (Math.abs(p - 0.025) < 1e-9) return -T975[df];
+-    // For other p values with small df, use exact formulas for df 1-2 and improved expansion otherwise
+-    if (df === 1) return Math.tan(Math.PI * (p - 0.5));
+-    if (df === 2) {
+-      var alpha2 = 2 * Math.min(p, 1 - p);
+-      var val = Math.sqrt(2.0 / alpha2 - 2.0);
+-      return p < 0.5 ? -val : val;
++/* Regularized incomplete beta I_x(a, b) (Lentz continued fraction; Numerical Recipes 6.4) */
++function betaInc(a, b, x) {
++  if (x <= 0) return 0;
++  if (x >= 1) return 1;
++  var bt = Math.exp(lnGamma(a + b) - lnGamma(a) - lnGamma(b) + a * Math.log(x) + b * Math.log(1 - x));
++  function cf(a, b, x) {
++    var FPMIN = 1e-300, qab = a + b, qap = a + 1, qam = a - 1, c = 1, d = 1 - qab * x / qap;
++    if (Math.abs(d) < FPMIN) d = FPMIN; d = 1 / d; var h = d;
++    for (var m = 1; m <= 10000; m++) {
++      var m2 = 2 * m, aa = m * (b - m) * x / ((qam + m2) * (a + m2));
++      d = 1 + aa * d; if (Math.abs(d) < FPMIN) d = FPMIN; c = 1 + aa / c; if (Math.abs(c) < FPMIN) c = FPMIN; d = 1 / d; h *= d * c;
++      aa = -(a + m) * (qab + m) * x / ((a + m2) * (qap + m2));
++      d = 1 + aa * d; if (Math.abs(d) < FPMIN) d = FPMIN; c = 1 + aa / c; if (Math.abs(c) < FPMIN) c = FPMIN; d = 1 / d;
++      var del = d * c; h *= del; if (Math.abs(del - 1) < 1e-16) break;
+     }
+-    // Cornish-Fisher 4-term expansion for other quantiles
+-    var g1 = (z * z * z + z) / (4 * df);
+-    var g2 = (5 * z * z * z * z * z + 16 * z * z * z + 3 * z) / (96 * df * df);
+-    var g3 = (3 * Math.pow(z,7) + 19 * Math.pow(z,5) + 17 * z * z * z - 15 * z) / (384 * df * df * df);
+-    return z + g1 + g2 + g3;
++    return h;
+   }
+-  // df > 30 or non-integer: Cornish-Fisher expansion
+-  var z2 = normalQuantile(p);
+-  var g1b = (z2 * z2 * z2 + z2) / (4 * df);
+-  var g2b = (5 * z2 * z2 * z2 * z2 * z2 + 16 * z2 * z2 * z2 + 3 * z2) / (96 * df * df);
+-  return z2 + g1b + g2b;
++  return x < (a + 1) / (a + b + 2) ? bt * cf(a, b, x) / a : 1 - bt * cf(b, a, 1 - x) / b;
++}
++
++/* Student t CDF (exact, via the incomplete beta function) */
++function tCDF(x, df) {
++  if (!isFinite(x)) return x > 0 ? 1 : 0;
++  var tail = 0.5 * betaInc(df / 2, 0.5, df / (df + x * x)); // P(T > |x|)
++  return x >= 0 ? 1 - tail : tail;
++}
++
++/* Student t quantile: bisection on the exact CDF to machine precision (replaces a 4-decimal lookup table and a
++   Cornish-Fisher expansion) */
++function tQuantile(p, df) {
++  if (!(df > 0)) return normalQuantile(p);
++  if (p <= 0) return -Infinity;
++  if (p >= 1) return Infinity;
++  if (p === 0.5) return 0;
++  if (p < 0.5) return -tQuantile(1 - p, df);
++  var lo = 0, hi = 1;
++  while (tCDF(hi, df) < p) { lo = hi; hi *= 2; }
++  for (var i = 0; i < 200; i++) { var m = 0.5 * (lo + hi); if (m <= lo || m >= hi) break; if (tCDF(m, df) < p) lo = m; else hi = m; }
++  return 0.5 * (lo + hi);
++}
++
++/* Upper-tail chi-squared probability P(X > x), exact (replaces the Wilson-Hilferty approximation) */
++function chi2Upper(x, df) {
++  if (!(df > 0)) return NaN;
++  if (!(x > 0)) return 1;
++  return gammaPQ(df / 2, x / 2).Q;
+ }
+ 
+ /* ---------- DerSimonian-Laird meta-analysis ---------- */
+@@ -730,10 +764,10 @@ function dlMeta(diffs, ses) {
+   // I-squared
+   var I2 = k > 1 ? Math.max(0, (Q - (k - 1)) / Q) * 100 : 0;
+ 
+-  // Prediction interval (requires k >= 3)
++  // Prediction interval: t(0.975, k - 1) (Cochrane Handbook v6.5), k >= 2
+   var pi = null;
+-  if (k >= 3) {
+-    var tVal = tQuantile(0.975, k - 2);
++  if (k >= 2) {
++    var tVal = tQuantile(0.975, k - 1);
+     var piHalf = tVal * Math.sqrt(tau2 + seRE * seRE);
+     pi = [muRE - piHalf, muRE + piHalf];
+   }
+@@ -763,7 +797,7 @@ function dlMeta(diffs, ses) {
+     tau2: tau2,
+     I2: I2,
+     Q: Q,
+-    pQ: 1 - chi2CDF(Q, k - 1),
++    pQ: chi2Upper(Q, k - 1),
+     pi: pi,
+     hksj: hksj,
+     weights: wiStar,
+@@ -772,29 +806,6 @@ function dlMeta(diffs, ses) {
+   };
+ }
+ 
+-/* Chi-squared CDF via regularized gamma (Wilson-Hilferty) */
+-function chi2CDF(x, df) {
+-  if (df <= 0 || x <= 0) return 0;
+-  // Wilson-Hilferty approximation
+-  var z = Math.pow(x / df, 1.0 / 3.0) - (1.0 - 2.0 / (9.0 * df));
+-  z = z / Math.sqrt(2.0 / (9.0 * df));
+-  return normalCDF(z);
+-}
+-
+-/* t-distribution CDF via bisection on tQuantile */
+-function tCDF(x, df) {
+-  if (df <= 0) return normalCDF(x);
+-  if (df >= 300) return normalCDF(x);
+-  // Bisection: find p such that tQuantile(p, df) = x
+-  var lo = 1e-12, hi = 1 - 1e-12, mid;
+-  for (var i = 0; i < 40; i++) {
+-    mid = (lo + hi) / 2;
+-    if (tQuantile(mid, df) < x) lo = mid;
+-    else hi = mid;
+-  }
+-  return (lo + hi) / 2;
+-}
+-
+ /* ---------- REML meta-analysis (Fisher scoring, Viechtbauer 2005) ---------- */
+ function remlMeta(diffs, ses) {
+   var k = diffs.length;
+@@ -821,7 +832,7 @@ function remlMeta(diffs, ses) {
+ 
+   // Fisher scoring iteration
+   var converged = false;
+-  var maxIter = 100;
++  var maxIter = 1000;
+   var iter;
+   for (iter = 0; iter < maxIter; iter++) {
+     var wiStar = vi.map(function(v) { return 1 / (v + tau2); });
+@@ -848,7 +859,7 @@ function remlMeta(diffs, ses) {
+     if (info <= 0) break; // degenerate, stop
+ 
+     var tau2New = Math.max(0, tau2 + score / info);
+-    if (Math.abs(tau2New - tau2) < 1e-8) {
++    if (Math.abs(tau2New - tau2) <= 1e-13 * Math.max(1, tau2)) {
+       tau2 = tau2New;
+       converged = true;
+       break;
+@@ -881,12 +892,14 @@ function remlMeta(diffs, ses) {
+ 
+   var z975 = normalQuantile(0.975);
+   var ci = [muRE - z975 * seRE, muRE + z975 * seRE];
+-  var I2 = k > 1 ? Math.max(0, (Q - (k - 1)) / Q) * 100 : 0;
++  // I2 for REML is tau2-based (as metafor reports it): 100 tau2 / (tau2 + s2), s2 the typical within-study variance
++  var s2 = (k - 1) * sumWFE / (sumWFE * sumWFE - sumW2FE);
++  var I2 = (tau2 + s2) > 0 ? 100 * tau2 / (tau2 + s2) : 0;
+ 
+-  // Prediction interval (k >= 3)
++  // Prediction interval: t(0.975, k - 1) (Cochrane Handbook v6.5), k >= 2
+   var pi = null;
+-  if (k >= 3) {
+-    var tVal = tQuantile(0.975, k - 2);
++  if (k >= 2) {
++    var tVal = tQuantile(0.975, k - 1);
+     var piHalf = tVal * Math.sqrt(tau2 + seRE * seRE);
+     pi = [muRE - piHalf, muRE + piHalf];
+   }
+@@ -916,7 +929,7 @@ function remlMeta(diffs, ses) {
+     tau2: tau2,
+     I2: I2,
+     Q: Q,
+-    pQ: 1 - chi2CDF(Q, k - 1),
++    pQ: chi2Upper(Q, k - 1),
+     pi: pi,
+     hksj: hksj,
+     weights: wiRE,
+@@ -1050,10 +1063,21 @@ function runAnalysis() {
+   errDiv.innerHTML = '';
+   var studies = collectStudies();
+   if (studies.length < 2) {
++    lastResults = null;
+     errDiv.innerHTML = '<div class="alert alert-warn">Need at least 2 valid studies to run meta-analysis.</div>';
+     return;
+   }
+ 
++  // RMST differences are comparable only at a common horizon: refuse to pool rows with different tau*
++  var horizons = [];
++  studies.forEach(function(s) { if (s.tau != null && horizons.indexOf(s.tau) < 0) horizons.push(s.tau); });
++  if (horizons.length > 1) {
++    lastResults = null;
++    errDiv.innerHTML = '<div class="alert alert-warn">Studies have different time horizons (tau* = ' + horizons.sort(function(a, b) { return a - b; }).join(', ') +
++      '). RMST differences are only comparable at a common horizon; analyse each horizon separately.</div>';
++    return;
++  }
++
+   var diffs = studies.map(function(s) { return s.diff; });
+   var ses = studies.map(function(s) { return s.seDiff; });
+ 
+@@ -1513,7 +1537,7 @@ function renderReport(meta) {
+     '(HKSJ) adjustment was applied for the confidence interval; the HKSJ variance was floored at the ' +
+     'standard random-effects variance to prevent narrower intervals (R&ouml;ver et al., 2015). ' +
+     'A 95% prediction interval was ' +
+-    'calculated (k &ge; 3). Leave-one-out sensitivity analysis was performed. ' +
++    'calculated with a t distribution on k &minus; 1 degrees of freedom (Cochrane Handbook v6.5). Leave-one-out sensitivity analysis was performed. ' +
+     'Funnel plot asymmetry was assessed using Egger\'s regression test. ' +
+     'Unlike the hazard ratio, the RMST difference does not assume proportional hazards and is ' +
+     'directly interpretable as the difference in mean event-free survival time up to the ' +
+-- 
+2.52.0.windows.1
+

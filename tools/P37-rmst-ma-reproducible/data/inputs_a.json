@@ -1,0 +1,562 @@
+[
+ {
+  "id": "veteran@tau1|REML",
+  "method": "REML",
+  "text": "veteran adeno, -7.8333333333333215, 16.218285766685593\nveteran large, -25.983333333333348, 11.445780194432324\nveteran smallcell, -8.0333333333333243, 10.863381121120444\nveteran squamous, -1.7151515151515326, 13.211160223810491"
+ },
+ {
+  "id": "veteran@tau1|PM",
+  "method": "PM",
+  "text": "veteran adeno, -7.8333333333333215, 16.218285766685593\nveteran large, -25.983333333333348, 11.445780194432324\nveteran smallcell, -8.0333333333333243, 10.863381121120444\nveteran squamous, -1.7151515151515326, 13.211160223810491"
+ },
+ {
+  "id": "veteran@tau1|DL",
+  "method": "DL",
+  "text": "veteran adeno, -7.8333333333333215, 16.218285766685593\nveteran large, -25.983333333333348, 11.445780194432324\nveteran smallcell, -8.0333333333333243, 10.863381121120444\nveteran squamous, -1.7151515151515326, 13.211160223810491"
+ },
+ {
+  "id": "veteran@tau1|FE",
+  "method": "FE",
+  "text": "veteran adeno, -7.8333333333333215, 16.218285766685593\nveteran large, -25.983333333333348, 11.445780194432324\nveteran smallcell, -8.0333333333333243, 10.863381121120444\nveteran squamous, -1.7151515151515326, 13.211160223810491"
+ },
+ {
+  "id": "veteran@tau2|REML",
+  "method": "REML",
+  "text": "veteran adeno, 3.7222222222222285, 7.7858974372005632\nveteran large, -4.1666666666666714, 4.5210925424921111\nveteran smallcell, -4.6111111111111072, 5.3757833512179252\nveteran squamous, -1.5560606060606119, 5.7922028962353131"
+ },
+ {
+  "id": "veteran@tau2|PM",
+  "method": "PM",
+  "text": "veteran adeno, 3.7222222222222285, 7.7858974372005632\nveteran large, -4.1666666666666714, 4.5210925424921111\nveteran smallcell, -4.6111111111111072, 5.3757833512179252\nveteran squamous, -1.5560606060606119, 5.7922028962353131"
+ },
+ {
+  "id": "veteran@tau2|DL",
+  "method": "DL",
+  "text": "veteran adeno, 3.7222222222222285, 7.7858974372005632\nveteran large, -4.1666666666666714, 4.5210925424921111\nveteran smallcell, -4.6111111111111072, 5.3757833512179252\nveteran squamous, -1.5560606060606119, 5.7922028962353131"
+ },
+ {
+  "id": "veteran@tau2|FE",
+  "method": "FE",
+  "text": "veteran adeno, 3.7222222222222285, 7.7858974372005632\nveteran large, -4.1666666666666714, 4.5210925424921111\nveteran smallcell, -4.6111111111111072, 5.3757833512179252\nveteran squamous, -1.5560606060606119, 5.7922028962353131"
+ },
+ {
+  "id": "pbc@tau1|REML",
+  "method": "REML",
+  "text": "pbc stage 2, -339.93694234227678, 328.76200017744594\npbc stage 3, 81.669754406196716, 293.66506974672882\npbc stage 4, -243.17771223725276, 342.7812485109888"
+ },
+ {
+  "id": "pbc@tau1|PM",
+  "method": "PM",
+  "text": "pbc stage 2, -339.93694234227678, 328.76200017744594\npbc stage 3, 81.669754406196716, 293.66506974672882\npbc stage 4, -243.17771223725276, 342.7812485109888"
+ },
+ {
+  "id": "pbc@tau1|DL",
+  "method": "DL",
+  "text": "pbc stage 2, -339.93694234227678, 328.76200017744594\npbc stage 3, 81.669754406196716, 293.66506974672882\npbc stage 4, -243.17771223725276, 342.7812485109888"
+ },
+ {
+  "id": "pbc@tau1|FE",
+  "method": "FE",
+  "text": "pbc stage 2, -339.93694234227678, 328.76200017744594\npbc stage 3, 81.669754406196716, 293.66506974672882\npbc stage 4, -243.17771223725276, 342.7812485109888"
+ },
+ {
+  "id": "pbc@tau2|REML",
+  "method": "REML",
+  "text": "pbc stage 2, -0.53858068181807539, 98.454267074091405\npbc stage 3, 44.49692410458556, 93.631887913433175\npbc stage 4, -1.3967494269097642, 156.49159041358837"
+ },
+ {
+  "id": "pbc@tau2|PM",
+  "method": "PM",
+  "text": "pbc stage 2, -0.53858068181807539, 98.454267074091405\npbc stage 3, 44.49692410458556, 93.631887913433175\npbc stage 4, -1.3967494269097642, 156.49159041358837"
+ },
+ {
+  "id": "pbc@tau2|DL",
+  "method": "DL",
+  "text": "pbc stage 2, -0.53858068181807539, 98.454267074091405\npbc stage 3, 44.49692410458556, 93.631887913433175\npbc stage 4, -1.3967494269097642, 156.49159041358837"
+ },
+ {
+  "id": "pbc@tau2|FE",
+  "method": "FE",
+  "text": "pbc stage 2, -0.53858068181807539, 98.454267074091405\npbc stage 3, 44.49692410458556, 93.631887913433175\npbc stage 4, -1.3967494269097642, 156.49159041358837"
+ },
+ {
+  "id": "colon@tau1|REML",
+  "method": "REML",
+  "text": "colon extent 1, -170.72499999999991, 361.21740274642775\ncolon extent 2, 295.01116986159514, 189.24817214980908\ncolon extent 3, 229.97781628467646, 87.012233807922158\ncolon extent 4, 55.716249999999491, 414.87730545696041"
+ },
+ {
+  "id": "colon@tau1|PM",
+  "method": "PM",
+  "text": "colon extent 1, -170.72499999999991, 361.21740274642775\ncolon extent 2, 295.01116986159514, 189.24817214980908\ncolon extent 3, 229.97781628467646, 87.012233807922158\ncolon extent 4, 55.716249999999491, 414.87730545696041"
+ },
+ {
+  "id": "colon@tau1|DL",
+  "method": "DL",
+  "text": "colon extent 1, -170.72499999999991, 361.21740274642775\ncolon extent 2, 295.01116986159514, 189.24817214980908\ncolon extent 3, 229.97781628467646, 87.012233807922158\ncolon extent 4, 55.716249999999491, 414.87730545696041"
+ },
+ {
+  "id": "colon@tau1|FE",
+  "method": "FE",
+  "text": "colon extent 1, -170.72499999999991, 361.21740274642775\ncolon extent 2, 295.01116986159514, 189.24817214980908\ncolon extent 3, 229.97781628467646, 87.012233807922158\ncolon extent 4, 55.716249999999491, 414.87730545696041"
+ },
+ {
+  "id": "colon@tau2|REML",
+  "method": "REML",
+  "text": "colon extent 1, -68.875, 127.42891860513845\ncolon extent 2, 104.10197368421041, 67.103928906633385\ncolon extent 3, 60.145147200967358, 35.224129573114894\ncolon extent 4, -62.744602272727434, 185.77836504225289"
+ },
+ {
+  "id": "colon@tau2|PM",
+  "method": "PM",
+  "text": "colon extent 1, -68.875, 127.42891860513845\ncolon extent 2, 104.10197368421041, 67.103928906633385\ncolon extent 3, 60.145147200967358, 35.224129573114894\ncolon extent 4, -62.744602272727434, 185.77836504225289"
+ },
+ {
+  "id": "colon@tau2|DL",
+  "method": "DL",
+  "text": "colon extent 1, -68.875, 127.42891860513845\ncolon extent 2, 104.10197368421041, 67.103928906633385\ncolon extent 3, 60.145147200967358, 35.224129573114894\ncolon extent 4, -62.744602272727434, 185.77836504225289"
+ },
+ {
+  "id": "colon@tau2|FE",
+  "method": "FE",
+  "text": "colon extent 1, -68.875, 127.42891860513845\ncolon extent 2, 104.10197368421041, 67.103928906633385\ncolon extent 3, 60.145147200967358, 35.224129573114894\ncolon extent 4, -62.744602272727434, 185.77836504225289"
+ },
+ {
+  "id": "gbsg@tau1|REML",
+  "method": "REML",
+  "text": "gbsg grade 1, 109.85881894949125, 138.00451077528027\ngbsg grade 2, 227.2011990503745, 75.350997941119672\ngbsg grade 3, 70.51138554338786, 150.61846228043825"
+ },
+ {
+  "id": "gbsg@tau1|PM",
+  "method": "PM",
+  "text": "gbsg grade 1, 109.85881894949125, 138.00451077528027\ngbsg grade 2, 227.2011990503745, 75.350997941119672\ngbsg grade 3, 70.51138554338786, 150.61846228043825"
+ },
+ {
+  "id": "gbsg@tau1|DL",
+  "method": "DL",
+  "text": "gbsg grade 1, 109.85881894949125, 138.00451077528027\ngbsg grade 2, 227.2011990503745, 75.350997941119672\ngbsg grade 3, 70.51138554338786, 150.61846228043825"
+ },
+ {
+  "id": "gbsg@tau1|FE",
+  "method": "FE",
+  "text": "gbsg grade 1, 109.85881894949125, 138.00451077528027\ngbsg grade 2, 227.2011990503745, 75.350997941119672\ngbsg grade 3, 70.51138554338786, 150.61846228043825"
+ },
+ {
+  "id": "gbsg@tau2|REML",
+  "method": "REML",
+  "text": "gbsg grade 1, 19.029866985662011, 32.558867325375594\ngbsg grade 2, 84.564944932175763, 26.757743136019858\ngbsg grade 3, -17.535811943665976, 60.876732314628299"
+ },
+ {
+  "id": "gbsg@tau2|PM",
+  "method": "PM",
+  "text": "gbsg grade 1, 19.029866985662011, 32.558867325375594\ngbsg grade 2, 84.564944932175763, 26.757743136019858\ngbsg grade 3, -17.535811943665976, 60.876732314628299"
+ },
+ {
+  "id": "gbsg@tau2|DL",
+  "method": "DL",
+  "text": "gbsg grade 1, 19.029866985662011, 32.558867325375594\ngbsg grade 2, 84.564944932175763, 26.757743136019858\ngbsg grade 3, -17.535811943665976, 60.876732314628299"
+ },
+ {
+  "id": "gbsg@tau2|FE",
+  "method": "FE",
+  "text": "gbsg grade 1, 19.029866985662011, 32.558867325375594\ngbsg grade 2, 84.564944932175763, 26.757743136019858\ngbsg grade 3, -17.535811943665976, 60.876732314628299"
+ },
+ {
+  "id": "rotterdam@tau1|REML",
+  "method": "REML",
+  "text": "rotterdam size <=20, -52.451776224343121, 132.59295496854008\nrotterdam size >50, 398.49429884752453, 248.78897762895465\nrotterdam size 20-50, 59.956566158650276, 138.39244222758202"
+ },
+ {
+  "id": "rotterdam@tau1|PM",
+  "method": "PM",
+  "text": "rotterdam size <=20, -52.451776224343121, 132.59295496854008\nrotterdam size >50, 398.49429884752453, 248.78897762895465\nrotterdam size 20-50, 59.956566158650276, 138.39244222758202"
+ },
+ {
+  "id": "rotterdam@tau1|DL",
+  "method": "DL",
+  "text": "rotterdam size <=20, -52.451776224343121, 132.59295496854008\nrotterdam size >50, 398.49429884752453, 248.78897762895465\nrotterdam size 20-50, 59.956566158650276, 138.39244222758202"
+ },
+ {
+  "id": "rotterdam@tau1|FE",
+  "method": "FE",
+  "text": "rotterdam size <=20, -52.451776224343121, 132.59295496854008\nrotterdam size >50, 398.49429884752453, 248.78897762895465\nrotterdam size 20-50, 59.956566158650276, 138.39244222758202"
+ },
+ {
+  "id": "rotterdam@tau2|REML",
+  "method": "REML",
+  "text": "rotterdam size <=20, -30.623451593384743, 44.992676752822192\nrotterdam size >50, 179.44675805797169, 114.04790375981759\nrotterdam size 20-50, -22.855762707831673, 54.094062231498384"
+ },
+ {
+  "id": "rotterdam@tau2|PM",
+  "method": "PM",
+  "text": "rotterdam size <=20, -30.623451593384743, 44.992676752822192\nrotterdam size >50, 179.44675805797169, 114.04790375981759\nrotterdam size 20-50, -22.855762707831673, 54.094062231498384"
+ },
+ {
+  "id": "rotterdam@tau2|DL",
+  "method": "DL",
+  "text": "rotterdam size <=20, -30.623451593384743, 44.992676752822192\nrotterdam size >50, 179.44675805797169, 114.04790375981759\nrotterdam size 20-50, -22.855762707831673, 54.094062231498384"
+ },
+ {
+  "id": "rotterdam@tau2|FE",
+  "method": "FE",
+  "text": "rotterdam size <=20, -30.623451593384743, 44.992676752822192\nrotterdam size >50, 179.44675805797169, 114.04790375981759\nrotterdam size 20-50, -22.855762707831673, 54.094062231498384"
+ },
+ {
+  "id": "lung@tau1|REML",
+  "method": "REML",
+  "text": "lung ECOG 0, 133.65588799313855, 77.595579704717764\nlung ECOG 1, 145.1504367200946, 48.006610116789055\nlung ECOG 2, 74.889754812995932, 59.999459940751791"
+ },
+ {
+  "id": "lung@tau1|PM",
+  "method": "PM",
+  "text": "lung ECOG 0, 133.65588799313855, 77.595579704717764\nlung ECOG 1, 145.1504367200946, 48.006610116789055\nlung ECOG 2, 74.889754812995932, 59.999459940751791"
+ },
+ {
+  "id": "lung@tau1|DL",
+  "method": "DL",
+  "text": "lung ECOG 0, 133.65588799313855, 77.595579704717764\nlung ECOG 1, 145.1504367200946, 48.006610116789055\nlung ECOG 2, 74.889754812995932, 59.999459940751791"
+ },
+ {
+  "id": "lung@tau1|FE",
+  "method": "FE",
+  "text": "lung ECOG 0, 133.65588799313855, 77.595579704717764\nlung ECOG 1, 145.1504367200946, 48.006610116789055\nlung ECOG 2, 74.889754812995932, 59.999459940751791"
+ },
+ {
+  "id": "lung@tau2|REML",
+  "method": "REML",
+  "text": "lung ECOG 0, 44.795064989358536, 30.318516731970327\nlung ECOG 1, 68.84503943806817, 23.03080051298836\nlung ECOG 2, 67.228741224257362, 37.035440837738072"
+ },
+ {
+  "id": "lung@tau2|PM",
+  "method": "PM",
+  "text": "lung ECOG 0, 44.795064989358536, 30.318516731970327\nlung ECOG 1, 68.84503943806817, 23.03080051298836\nlung ECOG 2, 67.228741224257362, 37.035440837738072"
+ },
+ {
+  "id": "lung@tau2|DL",
+  "method": "DL",
+  "text": "lung ECOG 0, 44.795064989358536, 30.318516731970327\nlung ECOG 1, 68.84503943806817, 23.03080051298836\nlung ECOG 2, 67.228741224257362, 37.035440837738072"
+ },
+ {
+  "id": "lung@tau2|FE",
+  "method": "FE",
+  "text": "lung ECOG 0, 44.795064989358536, 30.318516731970327\nlung ECOG 1, 68.84503943806817, 23.03080051298836\nlung ECOG 2, 67.228741224257362, 37.035440837738072"
+ },
+ {
+  "id": "cgd@tau1|REML",
+  "method": "REML",
+  "text": "cgd center Amsterdam, 1.4333333333333087, 22.4165087423874\ncgd center NIH, 31.933333333333366, 35.001166940186124\ncgd center Scripps Institute, 62.449999999999989, 45.019342717880718\ncgd center Univ. of Zurich, 28.031746031746025, 45.49222129185123"
+ },
+ {
+  "id": "cgd@tau1|PM",
+  "method": "PM",
+  "text": "cgd center Amsterdam, 1.4333333333333087, 22.4165087423874\ncgd center NIH, 31.933333333333366, 35.001166940186124\ncgd center Scripps Institute, 62.449999999999989, 45.019342717880718\ncgd center Univ. of Zurich, 28.031746031746025, 45.49222129185123"
+ },
+ {
+  "id": "cgd@tau1|DL",
+  "method": "DL",
+  "text": "cgd center Amsterdam, 1.4333333333333087, 22.4165087423874\ncgd center NIH, 31.933333333333366, 35.001166940186124\ncgd center Scripps Institute, 62.449999999999989, 45.019342717880718\ncgd center Univ. of Zurich, 28.031746031746025, 45.49222129185123"
+ },
+ {
+  "id": "cgd@tau1|FE",
+  "method": "FE",
+  "text": "cgd center Amsterdam, 1.4333333333333087, 22.4165087423874\ncgd center NIH, 31.933333333333366, 35.001166940186124\ncgd center Scripps Institute, 62.449999999999989, 45.019342717880718\ncgd center Univ. of Zurich, 28.031746031746025, 45.49222129185123"
+ },
+ {
+  "id": "cgd@tau2|REML",
+  "method": "REML",
+  "text": "cgd center NIH, 23.224242424242419, 14.510901229797279\ncgd center Scripps Institute, 28.25, 19.632462753052661\ncgd center Univ. of Zurich, 17.158730158730165, 19.642320680021516"
+ },
+ {
+  "id": "cgd@tau2|PM",
+  "method": "PM",
+  "text": "cgd center NIH, 23.224242424242419, 14.510901229797279\ncgd center Scripps Institute, 28.25, 19.632462753052661\ncgd center Univ. of Zurich, 17.158730158730165, 19.642320680021516"
+ },
+ {
+  "id": "cgd@tau2|DL",
+  "method": "DL",
+  "text": "cgd center NIH, 23.224242424242419, 14.510901229797279\ncgd center Scripps Institute, 28.25, 19.632462753052661\ncgd center Univ. of Zurich, 17.158730158730165, 19.642320680021516"
+ },
+ {
+  "id": "cgd@tau2|FE",
+  "method": "FE",
+  "text": "cgd center NIH, 23.224242424242419, 14.510901229797279\ncgd center Scripps Institute, 28.25, 19.632462753052661\ncgd center Univ. of Zurich, 17.158730158730165, 19.642320680021516"
+ },
+ {
+  "id": "ovarian@tau1|REML",
+  "method": "REML",
+  "text": "ovarian resid.ds 1, -113.375, 149.8109007702154\novarian resid.ds 2, 318.22142857142853, 179.00653567895191"
+ },
+ {
+  "id": "ovarian@tau1|PM",
+  "method": "PM",
+  "text": "ovarian resid.ds 1, -113.375, 149.8109007702154\novarian resid.ds 2, 318.22142857142853, 179.00653567895191"
+ },
+ {
+  "id": "ovarian@tau1|DL",
+  "method": "DL",
+  "text": "ovarian resid.ds 1, -113.375, 149.8109007702154\novarian resid.ds 2, 318.22142857142853, 179.00653567895191"
+ },
+ {
+  "id": "ovarian@tau1|FE",
+  "method": "FE",
+  "text": "ovarian resid.ds 1, -113.375, 149.8109007702154\novarian resid.ds 2, 318.22142857142853, 179.00653567895191"
+ },
+ {
+  "id": "ovarian@tau2|REML",
+  "method": "REML",
+  "text": "ovarian resid.ds 2, 180.79285714285714, 63.131836276477351"
+ },
+ {
+  "id": "ovarian@tau2|PM",
+  "method": "PM",
+  "text": "ovarian resid.ds 2, 180.79285714285714, 63.131836276477351"
+ },
+ {
+  "id": "ovarian@tau2|DL",
+  "method": "DL",
+  "text": "ovarian resid.ds 2, 180.79285714285714, 63.131836276477351"
+ },
+ {
+  "id": "ovarian@tau2|FE",
+  "method": "FE",
+  "text": "ovarian resid.ds 2, 180.79285714285714, 63.131836276477351"
+ },
+ {
+  "id": "retinopathy@tau1|REML",
+  "method": "REML",
+  "text": "retinopathy adult, 18.946692208675415, 3.6063548942431041\nretinopathy juvenile, 6.3239921518142381, 3.4357338378661439"
+ },
+ {
+  "id": "retinopathy@tau1|PM",
+  "method": "PM",
+  "text": "retinopathy adult, 18.946692208675415, 3.6063548942431041\nretinopathy juvenile, 6.3239921518142381, 3.4357338378661439"
+ },
+ {
+  "id": "retinopathy@tau1|DL",
+  "method": "DL",
+  "text": "retinopathy adult, 18.946692208675415, 3.6063548942431041\nretinopathy juvenile, 6.3239921518142381, 3.4357338378661439"
+ },
+ {
+  "id": "retinopathy@tau1|FE",
+  "method": "FE",
+  "text": "retinopathy adult, 18.946692208675415, 3.6063548942431041\nretinopathy juvenile, 6.3239921518142381, 3.4357338378661439"
+ },
+ {
+  "id": "retinopathy@tau2|REML",
+  "method": "REML",
+  "text": "retinopathy adult, 6.5666851317018384, 1.5669544652004816\nretinopathy juvenile, 2.0499115195415314, 1.4742300788813876"
+ },
+ {
+  "id": "retinopathy@tau2|PM",
+  "method": "PM",
+  "text": "retinopathy adult, 6.5666851317018384, 1.5669544652004816\nretinopathy juvenile, 2.0499115195415314, 1.4742300788813876"
+ },
+ {
+  "id": "retinopathy@tau2|DL",
+  "method": "DL",
+  "text": "retinopathy adult, 6.5666851317018384, 1.5669544652004816\nretinopathy juvenile, 2.0499115195415314, 1.4742300788813876"
+ },
+ {
+  "id": "retinopathy@tau2|FE",
+  "method": "FE",
+  "text": "retinopathy adult, 6.5666851317018384, 1.5669544652004816\nretinopathy juvenile, 2.0499115195415314, 1.4742300788813876"
+ },
+ {
+  "id": "myeloid@tau1|REML",
+  "method": "REML",
+  "text": "myeloid sex f, 70.176504556858163, 107.89746804047414\nmyeloid sex m, 470.11765143001867, 115.17052736636936"
+ },
+ {
+  "id": "myeloid@tau1|PM",
+  "method": "PM",
+  "text": "myeloid sex f, 70.176504556858163, 107.89746804047414\nmyeloid sex m, 470.11765143001867, 115.17052736636936"
+ },
+ {
+  "id": "myeloid@tau1|DL",
+  "method": "DL",
+  "text": "myeloid sex f, 70.176504556858163, 107.89746804047414\nmyeloid sex m, 470.11765143001867, 115.17052736636936"
+ },
+ {
+  "id": "myeloid@tau1|FE",
+  "method": "FE",
+  "text": "myeloid sex f, 70.176504556858163, 107.89746804047414\nmyeloid sex m, 470.11765143001867, 115.17052736636936"
+ },
+ {
+  "id": "myeloid@tau2|REML",
+  "method": "REML",
+  "text": "myeloid sex f, 38.287787615149114, 47.411989457021839\nmyeloid sex m, 198.82645689449214, 51.29393418592673"
+ },
+ {
+  "id": "myeloid@tau2|PM",
+  "method": "PM",
+  "text": "myeloid sex f, 38.287787615149114, 47.411989457021839\nmyeloid sex m, 198.82645689449214, 51.29393418592673"
+ },
+ {
+  "id": "myeloid@tau2|DL",
+  "method": "DL",
+  "text": "myeloid sex f, 38.287787615149114, 47.411989457021839\nmyeloid sex m, 198.82645689449214, 51.29393418592673"
+ },
+ {
+  "id": "myeloid@tau2|FE",
+  "method": "FE",
+  "text": "myeloid sex f, 38.287787615149114, 47.411989457021839\nmyeloid sex m, 198.82645689449214, 51.29393418592673"
+ },
+ {
+  "id": "P3-k1|REML",
+  "method": "REML",
+  "text": "rmst2.sample.data, -0.13692276486947819, 0.40898523021831679"
+ },
+ {
+  "id": "P3-k1|PM",
+  "method": "PM",
+  "text": "rmst2.sample.data, -0.13692276486947819, 0.40898523021831679"
+ },
+ {
+  "id": "P3-k1|DL",
+  "method": "DL",
+  "text": "rmst2.sample.data, -0.13692276486947819, 0.40898523021831679"
+ },
+ {
+  "id": "P3-k1|FE",
+  "method": "FE",
+  "text": "rmst2.sample.data, -0.13692276486947819, 0.40898523021831679"
+ },
+ {
+  "id": "P4-junk-suffix|REML",
+  "method": "REML",
+  "text": "veteran adeno, -7.8333333333333215abc, 16.218285766685593\nveteran large, -25.983333333333348, 11.445780194432324\nveteran smallcell, -8.0333333333333243, 10.863381121120444\nveteran squamous, -1.7151515151515326, 13.211160223810491"
+ },
+ {
+  "id": "P4-junk-suffix|PM",
+  "method": "PM",
+  "text": "veteran adeno, -7.8333333333333215abc, 16.218285766685593\nveteran large, -25.983333333333348, 11.445780194432324\nveteran smallcell, -8.0333333333333243, 10.863381121120444\nveteran squamous, -1.7151515151515326, 13.211160223810491"
+ },
+ {
+  "id": "P4-junk-suffix|DL",
+  "method": "DL",
+  "text": "veteran adeno, -7.8333333333333215abc, 16.218285766685593\nveteran large, -25.983333333333348, 11.445780194432324\nveteran smallcell, -8.0333333333333243, 10.863381121120444\nveteran squamous, -1.7151515151515326, 13.211160223810491"
+ },
+ {
+  "id": "P4-junk-suffix|FE",
+  "method": "FE",
+  "text": "veteran adeno, -7.8333333333333215abc, 16.218285766685593\nveteran large, -25.983333333333348, 11.445780194432324\nveteran smallcell, -8.0333333333333243, 10.863381121120444\nveteran squamous, -1.7151515151515326, 13.211160223810491"
+ },
+ {
+  "id": "P4-junk-exp|REML",
+  "method": "REML",
+  "text": "veteran adeno, -7.8333333333333215, 16.218285766685593e\nveteran large, -25.983333333333348, 11.445780194432324\nveteran smallcell, -8.0333333333333243, 10.863381121120444\nveteran squamous, -1.7151515151515326, 13.211160223810491"
+ },
+ {
+  "id": "P4-junk-exp|PM",
+  "method": "PM",
+  "text": "veteran adeno, -7.8333333333333215, 16.218285766685593e\nveteran large, -25.983333333333348, 11.445780194432324\nveteran smallcell, -8.0333333333333243, 10.863381121120444\nveteran squamous, -1.7151515151515326, 13.211160223810491"
+ },
+ {
+  "id": "P4-junk-exp|DL",
+  "method": "DL",
+  "text": "veteran adeno, -7.8333333333333215, 16.218285766685593e\nveteran large, -25.983333333333348, 11.445780194432324\nveteran smallcell, -8.0333333333333243, 10.863381121120444\nveteran squamous, -1.7151515151515326, 13.211160223810491"
+ },
+ {
+  "id": "P4-junk-exp|FE",
+  "method": "FE",
+  "text": "veteran adeno, -7.8333333333333215, 16.218285766685593e\nveteran large, -25.983333333333348, 11.445780194432324\nveteran smallcell, -8.0333333333333243, 10.863381121120444\nveteran squamous, -1.7151515151515326, 13.211160223810491"
+ },
+ {
+  "id": "P4-junk-doubleminus|REML",
+  "method": "REML",
+  "text": "veteran adeno, ---7.8333333333333215, 16.218285766685593\nveteran large, -25.983333333333348, 11.445780194432324\nveteran smallcell, -8.0333333333333243, 10.863381121120444\nveteran squamous, -1.7151515151515326, 13.211160223810491"
+ },
+ {
+  "id": "P4-junk-doubleminus|PM",
+  "method": "PM",
+  "text": "veteran adeno, ---7.8333333333333215, 16.218285766685593\nveteran large, -25.983333333333348, 11.445780194432324\nveteran smallcell, -8.0333333333333243, 10.863381121120444\nveteran squamous, -1.7151515151515326, 13.211160223810491"
+ },
+ {
+  "id": "P4-junk-doubleminus|DL",
+  "method": "DL",
+  "text": "veteran adeno, ---7.8333333333333215, 16.218285766685593\nveteran large, -25.983333333333348, 11.445780194432324\nveteran smallcell, -8.0333333333333243, 10.863381121120444\nveteran squamous, -1.7151515151515326, 13.211160223810491"
+ },
+ {
+  "id": "P4-junk-doubleminus|FE",
+  "method": "FE",
+  "text": "veteran adeno, ---7.8333333333333215, 16.218285766685593\nveteran large, -25.983333333333348, 11.445780194432324\nveteran smallcell, -8.0333333333333243, 10.863381121120444\nveteran squamous, -1.7151515151515326, 13.211160223810491"
+ },
+ {
+  "id": "P5-bad-se-missing|REML",
+  "method": "REML",
+  "text": "veteran adeno, -7.8333333333333215, 16.218285766685593\nveteran large, -25.983333333333348, 11.445780194432324\nveteran smallcell, -8.0333333333333243, 10.863381121120444\nveteran squamous, -1.7151515151515326, 13.211160223810491\nzero SE, 1.5, 0\nnegative SE, 1.5, -0.3\ntwo fields, 1.5"
+ },
+ {
+  "id": "P5-bad-se-missing|PM",
+  "method": "PM",
+  "text": "veteran adeno, -7.8333333333333215, 16.218285766685593\nveteran large, -25.983333333333348, 11.445780194432324\nveteran smallcell, -8.0333333333333243, 10.863381121120444\nveteran squamous, -1.7151515151515326, 13.211160223810491\nzero SE, 1.5, 0\nnegative SE, 1.5, -0.3\ntwo fields, 1.5"
+ },
+ {
+  "id": "P5-bad-se-missing|DL",
+  "method": "DL",
+  "text": "veteran adeno, -7.8333333333333215, 16.218285766685593\nveteran large, -25.983333333333348, 11.445780194432324\nveteran smallcell, -8.0333333333333243, 10.863381121120444\nveteran squamous, -1.7151515151515326, 13.211160223810491\nzero SE, 1.5, 0\nnegative SE, 1.5, -0.3\ntwo fields, 1.5"
+ },
+ {
+  "id": "P5-bad-se-missing|FE",
+  "method": "FE",
+  "text": "veteran adeno, -7.8333333333333215, 16.218285766685593\nveteran large, -25.983333333333348, 11.445780194432324\nveteran smallcell, -8.0333333333333243, 10.863381121120444\nveteran squamous, -1.7151515151515326, 13.211160223810491\nzero SE, 1.5, 0\nnegative SE, 1.5, -0.3\ntwo fields, 1.5"
+ },
+ {
+  "id": "P6-identical|REML",
+  "method": "REML",
+  "text": "same 1, 5, 1\nsame 2, 5, 2\nsame 3, 5, 3"
+ },
+ {
+  "id": "P6-identical|PM",
+  "method": "PM",
+  "text": "same 1, 5, 1\nsame 2, 5, 2\nsame 3, 5, 3"
+ },
+ {
+  "id": "P6-identical|DL",
+  "method": "DL",
+  "text": "same 1, 5, 1\nsame 2, 5, 2\nsame 3, 5, 3"
+ },
+ {
+  "id": "P6-identical|FE",
+  "method": "FE",
+  "text": "same 1, 5, 1\nsame 2, 5, 2\nsame 3, 5, 3"
+ },
+ {
+  "id": "WE-OS|REML",
+  "method": "REML",
+  "text": "CONCUR, 1.6699999999999999, 0.85715860763341878\nCORRECT, 0.81999999999999995, 0.68368603227903646\nFRESCO, 1.6100000000000001, 0.66837962857129685\nFRESCO-2, 1.54, 0.73215631068687859\nRECOURSE, 1.3500000000000001, 0.63011361930194787\nTERRA, 0.60999999999999999, 0.73215631068687859"
+ },
+ {
+  "id": "WE-OS|PM",
+  "method": "PM",
+  "text": "CONCUR, 1.6699999999999999, 0.85715860763341878\nCORRECT, 0.81999999999999995, 0.68368603227903646\nFRESCO, 1.6100000000000001, 0.66837962857129685\nFRESCO-2, 1.54, 0.73215631068687859\nRECOURSE, 1.3500000000000001, 0.63011361930194787\nTERRA, 0.60999999999999999, 0.73215631068687859"
+ },
+ {
+  "id": "WE-OS|DL",
+  "method": "DL",
+  "text": "CONCUR, 1.6699999999999999, 0.85715860763341878\nCORRECT, 0.81999999999999995, 0.68368603227903646\nFRESCO, 1.6100000000000001, 0.66837962857129685\nFRESCO-2, 1.54, 0.73215631068687859\nRECOURSE, 1.3500000000000001, 0.63011361930194787\nTERRA, 0.60999999999999999, 0.73215631068687859"
+ },
+ {
+  "id": "WE-OS|FE",
+  "method": "FE",
+  "text": "CONCUR, 1.6699999999999999, 0.85715860763341878\nCORRECT, 0.81999999999999995, 0.68368603227903646\nFRESCO, 1.6100000000000001, 0.66837962857129685\nFRESCO-2, 1.54, 0.73215631068687859\nRECOURSE, 1.3500000000000001, 0.63011361930194787\nTERRA, 0.60999999999999999, 0.73215631068687859"
+ },
+ {
+  "id": "WE-PFS|REML",
+  "method": "REML",
+  "text": "CONCUR, 2.4500000000000002, 0.67348176314054342\nCORRECT, 1.3200000000000001, 0.46174317851681201\nFRESCO, 2.29, 0.4898049186476679\nFRESCO-2, 2.8300000000000001, 0.58419440817872892\nRECOURSE, 1.47, 0.46429424580143519\nTERRA, 1.52, 0.54337733162475654"
+ },
+ {
+  "id": "WE-PFS|PM",
+  "method": "PM",
+  "text": "CONCUR, 2.4500000000000002, 0.67348176314054342\nCORRECT, 1.3200000000000001, 0.46174317851681201\nFRESCO, 2.29, 0.4898049186476679\nFRESCO-2, 2.8300000000000001, 0.58419440817872892\nRECOURSE, 1.47, 0.46429424580143519\nTERRA, 1.52, 0.54337733162475654"
+ },
+ {
+  "id": "WE-PFS|DL",
+  "method": "DL",
+  "text": "CONCUR, 2.4500000000000002, 0.67348176314054342\nCORRECT, 1.3200000000000001, 0.46174317851681201\nFRESCO, 2.29, 0.4898049186476679\nFRESCO-2, 2.8300000000000001, 0.58419440817872892\nRECOURSE, 1.47, 0.46429424580143519\nTERRA, 1.52, 0.54337733162475654"
+ },
+ {
+  "id": "WE-PFS|FE",
+  "method": "FE",
+  "text": "CONCUR, 2.4500000000000002, 0.67348176314054342\nCORRECT, 1.3200000000000001, 0.46174317851681201\nFRESCO, 2.29, 0.4898049186476679\nFRESCO-2, 2.8300000000000001, 0.58419440817872892\nRECOURSE, 1.47, 0.46429424580143519\nTERRA, 1.52, 0.54337733162475654"
+ }
+]

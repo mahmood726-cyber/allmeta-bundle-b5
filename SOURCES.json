@@ -1,0 +1,127 @@
+{
+  "bundle": "allmeta-bundle-b5",
+  "title": "Time-to-event and IPD synthesis in the browser: RMST, reconstructed IPD, surrogate endpoints, one/two-stage IPD",
+  "generated": "2026-12-03",
+  "tools": [
+    {
+      "paper": "P37",
+      "title": "Pooling restricted mean survival time differences in a web page: validation of two implementations against metafor and survRM2",
+      "archive": "rmst-ma-reproducible",
+      "folder": "tools/P37-rmst-ma-reproducible",
+      "source": "https://github.com/mahmood726-cyber/rmst-ma-reproducible",
+      "pinned_ref": "default branch master HEAD (= original lane history b6cf560 + one LICENSE commit). Not used: branch option-allmeta-v1.10.0 (2b5f3488) citing allmeta v1.10.0, pending Mahmood decision; its validated page corrections (PR #521) are not in v1.10.0",
+      "commit": "329f33ccec3a68fed7816d06757ca8b13b8fabb7",
+      "tree": "031e6c4e36101bf0132a61070436eb2e790f3f3d",
+      "file_count": 67,
+      "per_tool_doi": null,
+      "per_tool_doi_check": "no per-tool DOI: the GitHub repository has no release (gh release list empty, 3 Dec 2026)",
+      "allmeta_release_cited": "unfilled (<ALLMETA_RELEASE> placeholders; validated rmst-ma page = allmeta 7840de30, not merged to main)",
+      "licence": "MIT (LICENSE)",
+      "verifier": {
+        "command": "python verify_archive.py",
+        "result": "rc=0, 2s, run 3 Dec 2026 on the extracted folder (temp copy): ARCHIVE PASS (66 files; app snapshots 14; 2 patches replayed)"
+      },
+      "status": "public archive, not released; placeholders unfilled"
+    },
+    {
+      "paper": "P45",
+      "title": "Reconstructing pseudo individual patient data from Kaplan-Meier curves in a web page: agreement with IPDfromKM, and a check of automated curve extraction",
+      "archive": "km-reconstruction-reproducible",
+      "folder": "tools/P45-km-reconstruction-reproducible",
+      "source": "baseimage (lane machine) C:\\Users\\User\\lanes\\p45-km\\km-reconstruction-reproducible (local git repository, not on GitHub); copied by git bundle 27 Nov 2026, HEAD unchanged on 3 Dec",
+      "pinned_ref": "HEAD (= triage/staging HEAD f22ae68; the pack names no different archive commit)",
+      "commit": "f22ae6890acb09ee95dd20fada21a7ecc597aa91",
+      "tree": "2331b048ea5e9f2de244f1dd53435e683b277331",
+      "file_count": 165,
+      "per_tool_doi": null,
+      "per_tool_doi_check": "no per-tool DOI (archive not public)",
+      "allmeta_release_cited": "unfilled (<ALLMETA_RELEASE> placeholders; km-reconstructor page bytes in no allmeta commit)",
+      "licence": "LICENSE file says MIT with a note that app/fixed/allmeta/shared/km-guyot-v1.js follows IPDfromKM (GPL-2) line by line. Under decision D10 that file is GPL-2.0-only (see NOTICE and LICENSES/GPL-2.0-only.txt at the bundle top level).",
+      "verifier": {
+        "command": "python -I verify_archive.py",
+        "result": "rc=0, 2s, run 3 Dec 2026 on the extracted folder (temp copy): verify_archive: 164 files listed, 0 problems"
+      },
+      "status": "local archive, not public; placeholders unfilled; licence patches (D10 step AY7) not applied in the archive"
+    },
+    {
+      "paper": "P49",
+      "title": "Network meta-analysis of time-to-event outcomes under non-proportional hazards in the browser, checked against netmeta (proposed)",
+      "archive": "nma-survival-reproducible",
+      "folder": "tools/P49-nma-survival-reproducible",
+      "source": "baseimage (lane machine) C:\\Users\\User\\lanes\\p49-nmasurv\\nma-survival-reproducible (local git repository, not on GitHub); copied by git bundle 27 Nov 2026, HEAD unchanged on 3 Dec",
+      "pinned_ref": "HEAD (P49_REFROZEN_2026-11-13: archive 663c2ad)",
+      "commit": "663c2ade93b3e4163d7653453a0b6ee5046283fc",
+      "tree": "d98d811b7c039f13f8d90192984c08ce7f600b43",
+      "file_count": 49,
+      "per_tool_doi": null,
+      "per_tool_doi_check": "no per-tool DOI (archive not public)",
+      "allmeta_release_cited": "unfilled (<ALLMETA_RELEASE> placeholders)",
+      "licence": "MIT (LICENSE)",
+      "verifier": {
+        "command": "python -I verify_archive.py",
+        "result": "rc=0, 1s, run 3 Dec 2026 on the extracted folder (temp copy): verify_archive: 48 files listed, 0 problems"
+      },
+      "status": "local archive, not public; placeholders unfilled"
+    },
+    {
+      "paper": "P52",
+      "title": "Trial-level surrogate endpoint validation in the browser: a pre-registered check of a web page against R packages (proposed)",
+      "archive": "surrogate-reproducible",
+      "folder": "tools/P52-surrogate-reproducible",
+      "source": "baseimage (lane machine) C:\\Users\\User\\lanes\\p52-surrogate\\surrogate-reproducible (local git repository, not on GitHub); copied by git bundle 27 Nov 2026, HEAD unchanged on 3 Dec",
+      "pinned_ref": "HEAD (P52 fact sheet: archive edab49c)",
+      "commit": "edab49c5efff594a9ce6d4189de45e04625dc3c3",
+      "tree": "307ddc2a9772a4d19b0792bb08310d893418d473",
+      "file_count": 57,
+      "per_tool_doi": null,
+      "per_tool_doi_check": "no per-tool DOI (archive not public)",
+      "allmeta_release_cited": "unfilled (<ALLMETA_RELEASE> placeholders)",
+      "licence": "MIT (LICENSE)",
+      "verifier": {
+        "command": "python -I verify_archive.py",
+        "result": "rc=0, 1s, run 3 Dec 2026 on the extracted folder (temp copy): verify_archive: 56 files listed, 0 problems"
+      },
+      "status": "local archive, not public; placeholders unfilled"
+    },
+    {
+      "paper": "P60",
+      "title": "One-stage and two-stage individual participant data meta-analysis in the browser: a web page checked against R on a simulated corpus (proposed)",
+      "archive": "ipdma-reproducible",
+      "folder": "tools/P60-ipdma-reproducible",
+      "source": "baseimage (lane machine) C:\\Users\\User\\lanes\\p60-ipdma\\ipdma-reproducible (local git repository, not on GitHub); copied by git bundle 27 Nov 2026, HEAD unchanged on 3 Dec",
+      "pinned_ref": "HEAD (P60 fact sheet: HEAD aefaa18)",
+      "commit": "aefaa18d3be24605650813b36180042bc3398b4f",
+      "tree": "e7700b5a06da1751a91d6095924fdff20d90eefa",
+      "file_count": 52,
+      "per_tool_doi": null,
+      "per_tool_doi_check": "no per-tool DOI (archive not public)",
+      "allmeta_release_cited": "unfilled (<RELEASE_ALLMETA> and source-repository <RELEASE> placeholders)",
+      "licence": "MIT (LICENSE)",
+      "verifier": {
+        "command": "python -I verify_archive.py",
+        "result": "rc=0, 2s, run 3 Dec 2026 on the extracted folder (temp copy): verify_archive: 51 files listed, 0 problems"
+      },
+      "status": "local archive, not public; placeholders unfilled"
+    },
+    {
+      "paper": "P63",
+      "title": "Registry-native survival pseudo-IPD from ClinicalTrials.gov results tables: a web page checked against R",
+      "archive": "registryipd-reproducible",
+      "folder": "tools/P63-registryipd-reproducible",
+      "source": "baseimage (lane machine) C:\\Users\\User\\lanes\\p63-registryipd\\registryipd-reproducible (local git repository, not on GitHub); copied by git bundle 27 Nov 2026, HEAD unchanged on 3 Dec",
+      "pinned_ref": "HEAD (= triage/staging HEAD 0f98799)",
+      "commit": "0f98799ec3354ea4be5b57fdb7bb88f71b7c08e2",
+      "tree": "a8f95dafd49422d1fc5c8f70b187d95517ae4351",
+      "file_count": 372,
+      "per_tool_doi": null,
+      "per_tool_doi_check": "no per-tool DOI (archive not public)",
+      "allmeta_release_cited": "not applicable (source repo registry-ipd); <REGISTRYIPD_RELEASE> unfilled",
+      "licence": "MIT (LICENSE)",
+      "verifier": {
+        "command": "python -I verify_archive.py",
+        "result": "rc=0, 3s, run 3 Dec 2026 on the extracted folder (temp copy): verify_archive: 371 files listed, 0 problems"
+      },
+      "status": "local archive, not public; placeholders unfilled; PRIVACY: personal local paths in validated JSON"
+    }
+  ]
+}

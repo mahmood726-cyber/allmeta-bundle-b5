@@ -1,0 +1,14 @@
+
+colon: Observation (n=315, 177 recurrences, 13 competing deaths)
+  reconstructed AJ CIF vs TRUE AJ CIF: max abs err = 0.006
+  TRUE final recurrence CIF: Aalen-Johansen 0.584 vs naive 1-KM 0.593 (naive overestimates by 0.9 pp)
+
+colon: Levamisole+5FU (n=304, 119 recurrences, 15 competing deaths)
+  reconstructed AJ CIF vs TRUE AJ CIF: max abs err = 0.007
+  TRUE final recurrence CIF: Aalen-Johansen 0.394 vs naive 1-KM 0.401 (naive overestimates by 0.7 pp)
+
+AIDS (event) vs SI (competing) (n=329, 114 recurrences, 108 competing deaths)
+  reconstructed AJ CIF vs TRUE AJ CIF: max abs err = 0.034
+  TRUE final recurrence CIF: Aalen-Johansen 0.408 vs naive 1-KM 0.569 (naive overestimates by 16 pp)
+
+--- stderr ---

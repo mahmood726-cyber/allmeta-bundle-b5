@@ -1,0 +1,4 @@
+"extractor","figures_returned","figures","arms_returned","identity_resolved","accurate","curves","median_iae","max_iae","median_maxerr"
+"X1",24,24,48,48,48,48,0.00145478934195028,0.00148399363023139,0.0014765180158377
+"X2",0,24,0,0,0,48,NA,-Inf,NA
+"X3",24,24,48,0,0,48,0.0604266113397087,0.135175712373883,0.183080808080808

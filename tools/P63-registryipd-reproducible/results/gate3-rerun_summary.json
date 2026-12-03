@@ -1,0 +1,54 @@
+{
+ "goldstandard": {
+  "reproduced": 32,
+  "comparable": 32,
+  "cbio_rows_not_recomputable": 20,
+  "committed_rows": 52
+ },
+ "titman_qp": {
+  "reproduced": 0,
+  "comparable": null,
+  "note": "no re-run output"
+ },
+ "goldstandard_uncertainty": {
+  "reproduced": 17,
+  "comparable": 17,
+  "cbio_rows_not_recomputable": 12,
+  "committed_rows": 29
+ },
+ "uncertainty_calibration": {
+  "reproduced": 17,
+  "comparable": 17,
+  "cbio_rows_not_recomputable": 12,
+  "committed_rows": 29
+ },
+ "goldstandard_cr": {
+  "reproduced": 0,
+  "comparable": 3,
+  "cbio_rows_not_recomputable": 0,
+  "committed_rows": 3
+ },
+ "sensitivity_anchors": {
+  "reproduced": 0,
+  "comparable": 7,
+  "cbio_rows_not_recomputable": 0,
+  "committed_rows": 7
+ },
+ "headtohead": {
+  "reproduced": 0,
+  "comparable": 25,
+  "cbio_rows_not_recomputable": 0,
+  "committed_rows": 25
+ },
+ "tierb_validation": {
+  "reproduced": 15,
+  "comparable": 15,
+  "cbio_rows_not_recomputable": 15,
+  "committed_rows": 30
+ },
+ "advanced_estimators": {
+  "reproduced": 0,
+  "comparable": null,
+  "note": "no re-run output"
+ }
+}

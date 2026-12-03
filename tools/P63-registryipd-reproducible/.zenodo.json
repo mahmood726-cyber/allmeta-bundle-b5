@@ -1,0 +1,13 @@
+{
+  "title": "Registry-native survival pseudo-IPD from ClinicalTrials.gov results tables: validation archive (registryipd-reproducible)",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "Pre-registered validation of the registry-ipd web pages (survival pseudo-IPD reconstructed from ClinicalTrials.gov results tables): Kaplan-Meier, median, RMST, Cox and Aalen-Johansen estimators against R survival, the Titman-style QP against quadprog, the Guyot reconstruction against IPDfromKM, and a trace of every number in the manuscript. Reconstructed data are pseudo-IPD. Validated source: <REGISTRYIPD_RELEASE> (<REGISTRYIPD_RELEASE_DOI>).",
+  "creators": [
+    {"name": "Ahmad, Mahmood"}
+  ],
+  "related_identifiers": [
+    {"identifier": "<REGISTRYIPD_RELEASE_DOI>", "relation": "isSupplementTo", "scheme": "doi"}
+  ]
+}

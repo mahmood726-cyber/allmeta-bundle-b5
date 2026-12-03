@@ -1,0 +1,46 @@
+{
+  "original": {
+    "numeric": {
+      "passed": 1790,
+      "total": 3754
+    },
+    "spec": {
+      "passed": 0,
+      "total": 17
+    },
+    "outside_no_stable_reference": 0
+  },
+  "fixed": {
+    "numeric": {
+      "passed": 3754,
+      "total": 3754
+    },
+    "spec": {
+      "passed": 17,
+      "total": 17
+    },
+    "outside_no_stable_reference": 0
+  },
+  "legacy": {
+    "numeric": {
+      "passed": 39,
+      "total": 3754
+    },
+    "spec": {
+      "passed": 0,
+      "total": 17
+    },
+    "outside_no_stable_reference": 0
+  },
+  "oracle_selfchecks": {
+    "passed": 80,
+    "total": 80
+  },
+  "planted": {
+    "P1": true,
+    "P2": true,
+    "P3": true,
+    "P4": true,
+    "P5": true
+  }
+}

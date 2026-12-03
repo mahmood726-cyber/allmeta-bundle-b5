@@ -1,0 +1,5087 @@
+{
+  "seed": 20261103,
+  "cases": [
+    {
+      "id": "C01",
+      "desc": "star PH, k=2 per comparison",
+      "cc": [
+        0.5
+      ],
+      "models": [
+        "fe",
+        "re"
+      ],
+      "rows": [
+        {
+          "study": "t01",
+          "treatment": "A",
+          "interval": "1",
+          "events": 54,
+          "ptime": 925.1
+        },
+        {
+          "study": "t01",
+          "treatment": "B",
+          "interval": "1",
+          "events": 45,
+          "ptime": 945.56
+        },
+        {
+          "study": "t01",
+          "treatment": "A",
+          "interval": "2",
+          "events": 22,
+          "ptime": 575.79
+        },
+        {
+          "study": "t01",
+          "treatment": "B",
+          "interval": "2",
+          "events": 17,
+          "ptime": 626.23
+        },
+        {
+          "study": "t01",
+          "treatment": "A",
+          "interval": "3",
+          "events": 22,
+          "ptime": 593.69
+        },
+        {
+          "study": "t01",
+          "treatment": "B",
+          "interval": "3",
+          "events": 21,
+          "ptime": 716.54
+        },
+        {
+          "study": "t02",
+          "treatment": "A",
+          "interval": "1",
+          "events": 71,
+          "ptime": 872.93
+        },
+        {
+          "study": "t02",
+          "treatment": "B",
+          "interval": "1",
+          "events": 56,
+          "ptime": 934
+        },
+        {
+          "study": "t02",
+          "treatment": "A",
+          "interval": "2",
+          "events": 33,
+          "ptime": 463.65
+        },
+        {
+          "study": "t02",
+          "treatment": "B",
+          "interval": "2",
+          "events": 31,
+          "ptime": 540.77
+        },
+        {
+          "study": "t02",
+          "treatment": "A",
+          "interval": "3",
+          "events": 25,
+          "ptime": 371.2
+        },
+        {
+          "study": "t02",
+          "treatment": "B",
+          "interval": "3",
+          "events": 24,
+          "ptime": 455.89
+        },
+        {
+          "study": "t03",
+          "treatment": "A",
+          "interval": "1",
+          "events": 53,
+          "ptime": 918.33
+        },
+        {
+          "study": "t03",
+          "treatment": "C",
+          "interval": "1",
+          "events": 33,
+          "ptime": 982.92
+        },
+        {
+          "study": "t03",
+          "treatment": "A",
+          "interval": "2",
+          "events": 21,
+          "ptime": 547.37
+        },
+        {
+          "study": "t03",
+          "treatment": "C",
+          "interval": "2",
+          "events": 24,
+          "ptime": 685.72
+        },
+        {
+          "study": "t03",
+          "treatment": "A",
+          "interval": "3",
+          "events": 19,
+          "ptime": 549.66
+        },
+        {
+          "study": "t03",
+          "treatment": "C",
+          "interval": "3",
+          "events": 18,
+          "ptime": 763.42
+        },
+        {
+          "study": "t04",
+          "treatment": "A",
+          "interval": "1",
+          "events": 33,
+          "ptime": 960.47
+        },
+        {
+          "study": "t04",
+          "treatment": "C",
+          "interval": "1",
+          "events": 17,
+          "ptime": 1034.55
+        },
+        {
+          "study": "t04",
+          "treatment": "A",
+          "interval": "2",
+          "events": 23,
+          "ptime": 635.14
+        },
+        {
+          "study": "t04",
+          "treatment": "C",
+          "interval": "2",
+          "events": 18,
+          "ptime": 756.77
+        },
+        {
+          "study": "t04",
+          "treatment": "A",
+          "interval": "3",
+          "events": 18,
+          "ptime": 744.21
+        },
+        {
+          "study": "t04",
+          "treatment": "C",
+          "interval": "3",
+          "events": 15,
+          "ptime": 943.78
+        },
+        {
+          "study": "t05",
+          "treatment": "A",
+          "interval": "1",
+          "events": 65,
+          "ptime": 927.86
+        },
+        {
+          "study": "t05",
+          "treatment": "D",
+          "interval": "1",
+          "events": 57,
+          "ptime": 927.85
+        },
+        {
+          "study": "t05",
+          "treatment": "A",
+          "interval": "2",
+          "events": 25,
+          "ptime": 530.23
+        },
+        {
+          "study": "t05",
+          "treatment": "D",
+          "interval": "2",
+          "events": 36,
+          "ptime": 535.84
+        },
+        {
+          "study": "t05",
+          "treatment": "A",
+          "interval": "3",
+          "events": 23,
+          "ptime": 471.94
+        },
+        {
+          "study": "t05",
+          "treatment": "D",
+          "interval": "3",
+          "events": 24,
+          "ptime": 540.08
+        },
+        {
+          "study": "t06",
+          "treatment": "A",
+          "interval": "1",
+          "events": 49,
+          "ptime": 964.47
+        },
+        {
+          "study": "t06",
+          "treatment": "D",
+          "interval": "1",
+          "events": 47,
+          "ptime": 964.51
+        },
+        {
+          "study": "t06",
+          "treatment": "A",
+          "interval": "2",
+          "events": 28,
+          "ptime": 633.41
+        },
+        {
+          "study": "t06",
+          "treatment": "D",
+          "interval": "2",
+          "events": 28,
+          "ptime": 644.12
+        },
+        {
+          "study": "t06",
+          "treatment": "A",
+          "interval": "3",
+          "events": 17,
+          "ptime": 740.68
+        },
+        {
+          "study": "t06",
+          "treatment": "D",
+          "interval": "3",
+          "events": 26,
+          "ptime": 732.83
+        }
+      ],
+      "text": "t01, A, 1, 54, 925.10\nt01, B, 1, 45, 945.56\nt01, A, 2, 22, 575.79\nt01, B, 2, 17, 626.23\nt01, A, 3, 22, 593.69\nt01, B, 3, 21, 716.54\nt02, A, 1, 71, 872.93\nt02, B, 1, 56, 934.00\nt02, A, 2, 33, 463.65\nt02, B, 2, 31, 540.77\nt02, A, 3, 25, 371.20\nt02, B, 3, 24, 455.89\nt03, A, 1, 53, 918.33\nt03, C, 1, 33, 982.92\nt03, A, 2, 21, 547.37\nt03, C, 2, 24, 685.72\nt03, A, 3, 19, 549.66\nt03, C, 3, 18, 763.42\nt04, A, 1, 33, 960.47\nt04, C, 1, 17, 1034.55\nt04, A, 2, 23, 635.14\nt04, C, 2, 18, 756.77\nt04, A, 3, 18, 744.21\nt04, C, 3, 15, 943.78\nt05, A, 1, 65, 927.86\nt05, D, 1, 57, 927.85\nt05, A, 2, 25, 530.23\nt05, D, 2, 36, 535.84\nt05, A, 3, 23, 471.94\nt05, D, 3, 24, 540.08\nt06, A, 1, 49, 964.47\nt06, D, 1, 47, 964.51\nt06, A, 2, 28, 633.41\nt06, D, 2, 28, 644.12\nt06, A, 3, 17, 740.68\nt06, D, 3, 26, 732.83",
+      "truth": {
+        "1": {
+          "B": -0.3,
+          "C": -0.5,
+          "D": 0.2
+        },
+        "2": {
+          "B": -0.3,
+          "C": -0.5,
+          "D": 0.2
+        },
+        "3": {
+          "B": -0.3,
+          "C": -0.5,
+          "D": 0.2
+        }
+      },
+      "expect": []
+    },
+    {
+      "id": "C02",
+      "desc": "star non-PH",
+      "cc": [
+        0.5
+      ],
+      "models": [
+        "fe",
+        "re"
+      ],
+      "rows": [
+        {
+          "study": "t01",
+          "treatment": "A",
+          "interval": "1",
+          "events": 66,
+          "ptime": 903.8
+        },
+        {
+          "study": "t01",
+          "treatment": "B",
+          "interval": "1",
+          "events": 30,
+          "ptime": 1025.06
+        },
+        {
+          "study": "t01",
+          "treatment": "A",
+          "interval": "2",
+          "events": 29,
+          "ptime": 521.26
+        },
+        {
+          "study": "t01",
+          "treatment": "B",
+          "interval": "2",
+          "events": 35,
+          "ptime": 647.74
+        },
+        {
+          "study": "t01",
+          "treatment": "A",
+          "interval": "3",
+          "events": 28,
+          "ptime": 442.44
+        },
+        {
+          "study": "t01",
+          "treatment": "B",
+          "interval": "3",
+          "events": 39,
+          "ptime": 524.85
+        },
+        {
+          "study": "t02",
+          "treatment": "A",
+          "interval": "1",
+          "events": 53,
+          "ptime": 967.4
+        },
+        {
+          "study": "t02",
+          "treatment": "B",
+          "interval": "1",
+          "events": 28,
+          "ptime": 1027.5
+        },
+        {
+          "study": "t02",
+          "treatment": "A",
+          "interval": "2",
+          "events": 19,
+          "ptime": 620.63
+        },
+        {
+          "study": "t02",
+          "treatment": "B",
+          "interval": "2",
+          "events": 31,
+          "ptime": 729.69
+        },
+        {
+          "study": "t02",
+          "treatment": "A",
+          "interval": "3",
+          "events": 35,
+          "ptime": 654.43
+        },
+        {
+          "study": "t02",
+          "treatment": "B",
+          "interval": "3",
+          "events": 47,
+          "ptime": 605.61
+        },
+        {
+          "study": "t03",
+          "treatment": "A",
+          "interval": "1",
+          "events": 80,
+          "ptime": 815.23
+        },
+        {
+          "study": "t03",
+          "treatment": "C",
+          "interval": "1",
+          "events": 58,
+          "ptime": 901.23
+        },
+        {
+          "study": "t03",
+          "treatment": "A",
+          "interval": "2",
+          "events": 23,
+          "ptime": 400.86
+        },
+        {
+          "study": "t03",
+          "treatment": "C",
+          "interval": "2",
+          "events": 34,
+          "ptime": 487.72
+        },
+        {
+          "study": "t03",
+          "treatment": "A",
+          "interval": "3",
+          "events": 13,
+          "ptime": 391.73
+        },
+        {
+          "study": "t03",
+          "treatment": "C",
+          "interval": "3",
+          "events": 14,
+          "ptime": 515.28
+        },
+        {
+          "study": "t04",
+          "treatment": "A",
+          "interval": "1",
+          "events": 70,
+          "ptime": 862.96
+        },
+        {
+          "study": "t04",
+          "treatment": "C",
+          "interval": "1",
+          "events": 62,
+          "ptime": 880.6
+        },
+        {
+          "study": "t04",
+          "treatment": "A",
+          "interval": "2",
+          "events": 42,
+          "ptime": 459.07
+        },
+        {
+          "study": "t04",
+          "treatment": "C",
+          "interval": "2",
+          "events": 20,
+          "ptime": 540.35
+        },
+        {
+          "study": "t04",
+          "treatment": "A",
+          "interval": "3",
+          "events": 14,
+          "ptime": 353.92
+        },
+        {
+          "study": "t04",
+          "treatment": "C",
+          "interval": "3",
+          "events": 18,
+          "ptime": 594.27
+        },
+        {
+          "study": "t05",
+          "treatment": "A",
+          "interval": "1",
+          "events": 49,
+          "ptime": 971.95
+        },
+        {
+          "study": "t05",
+          "treatment": "D",
+          "interval": "1",
+          "events": 67,
+          "ptime": 892.69
+        },
+        {
+          "study": "t05",
+          "treatment": "A",
+          "interval": "2",
+          "events": 17,
+          "ptime": 640.24
+        },
+        {
+          "study": "t05",
+          "treatment": "D",
+          "interval": "2",
+          "events": 25,
+          "ptime": 484.1
+        },
+        {
+          "study": "t05",
+          "treatment": "A",
+          "interval": "3",
+          "events": 25,
+          "ptime": 656
+        },
+        {
+          "study": "t05",
+          "treatment": "D",
+          "interval": "3",
+          "events": 12,
+          "ptime": 544.03
+        },
+        {
+          "study": "t06",
+          "treatment": "A",
+          "interval": "1",
+          "events": 53,
+          "ptime": 969.3
+        },
+        {
+          "study": "t06",
+          "treatment": "D",
+          "interval": "1",
+          "events": 76,
+          "ptime": 843.14
+        },
+        {
+          "study": "t06",
+          "treatment": "A",
+          "interval": "2",
+          "events": 27,
+          "ptime": 584.13
+        },
+        {
+          "study": "t06",
+          "treatment": "D",
+          "interval": "2",
+          "events": 18,
+          "ptime": 502.15
+        },
+        {
+          "study": "t06",
+          "treatment": "A",
+          "interval": "3",
+          "events": 21,
+          "ptime": 605.26
+        },
+        {
+          "study": "t06",
+          "treatment": "D",
+          "interval": "3",
+          "events": 25,
+          "ptime": 522.8
+        }
+      ],
+      "text": "t01, A, 1, 66, 903.80\nt01, B, 1, 30, 1025.06\nt01, A, 2, 29, 521.26\nt01, B, 2, 35, 647.74\nt01, A, 3, 28, 442.44\nt01, B, 3, 39, 524.85\nt02, A, 1, 53, 967.40\nt02, B, 1, 28, 1027.50\nt02, A, 2, 19, 620.63\nt02, B, 2, 31, 729.69\nt02, A, 3, 35, 654.43\nt02, B, 3, 47, 605.61\nt03, A, 1, 80, 815.23\nt03, C, 1, 58, 901.23\nt03, A, 2, 23, 400.86\nt03, C, 2, 34, 487.72\nt03, A, 3, 13, 391.73\nt03, C, 3, 14, 515.28\nt04, A, 1, 70, 862.96\nt04, C, 1, 62, 880.60\nt04, A, 2, 42, 459.07\nt04, C, 2, 20, 540.35\nt04, A, 3, 14, 353.92\nt04, C, 3, 18, 594.27\nt05, A, 1, 49, 971.95\nt05, D, 1, 67, 892.69\nt05, A, 2, 17, 640.24\nt05, D, 2, 25, 484.10\nt05, A, 3, 25, 656.00\nt05, D, 3, 12, 544.03\nt06, A, 1, 53, 969.30\nt06, D, 1, 76, 843.14\nt06, A, 2, 27, 584.13\nt06, D, 2, 18, 502.15\nt06, A, 3, 21, 605.26\nt06, D, 3, 25, 522.80",
+      "truth": {
+        "1": {
+          "B": -0.6,
+          "C": -0.2,
+          "D": 0.3
+        },
+        "2": {
+          "B": -0.1,
+          "C": -0.4,
+          "D": 0
+        },
+        "3": {
+          "B": 0.4,
+          "C": -0.6,
+          "D": -0.3
+        }
+      },
+      "expect": []
+    },
+    {
+      "id": "C03",
+      "desc": "loop PH",
+      "cc": [
+        0.5
+      ],
+      "models": [
+        "fe",
+        "re"
+      ],
+      "rows": [
+        {
+          "study": "t01",
+          "treatment": "A",
+          "interval": "1",
+          "events": 51,
+          "ptime": 973.04
+        },
+        {
+          "study": "t01",
+          "treatment": "B",
+          "interval": "1",
+          "events": 31,
+          "ptime": 1025.97
+        },
+        {
+          "study": "t01",
+          "treatment": "A",
+          "interval": "2",
+          "events": 35,
+          "ptime": 607.48
+        },
+        {
+          "study": "t01",
+          "treatment": "B",
+          "interval": "2",
+          "events": 28,
+          "ptime": 691.58
+        },
+        {
+          "study": "t01",
+          "treatment": "A",
+          "interval": "3",
+          "events": 26,
+          "ptime": 538.91
+        },
+        {
+          "study": "t01",
+          "treatment": "B",
+          "interval": "3",
+          "events": 10,
+          "ptime": 745.9
+        },
+        {
+          "study": "t02",
+          "treatment": "A",
+          "interval": "1",
+          "events": 45,
+          "ptime": 993.23
+        },
+        {
+          "study": "t02",
+          "treatment": "B",
+          "interval": "1",
+          "events": 33,
+          "ptime": 979.55
+        },
+        {
+          "study": "t02",
+          "treatment": "A",
+          "interval": "2",
+          "events": 23,
+          "ptime": 601.07
+        },
+        {
+          "study": "t02",
+          "treatment": "B",
+          "interval": "2",
+          "events": 17,
+          "ptime": 712.16
+        },
+        {
+          "study": "t02",
+          "treatment": "A",
+          "interval": "3",
+          "events": 16,
+          "ptime": 728.12
+        },
+        {
+          "study": "t02",
+          "treatment": "B",
+          "interval": "3",
+          "events": 20,
+          "ptime": 824.61
+        },
+        {
+          "study": "t03",
+          "treatment": "A",
+          "interval": "1",
+          "events": 62,
+          "ptime": 903.62
+        },
+        {
+          "study": "t03",
+          "treatment": "B",
+          "interval": "1",
+          "events": 43,
+          "ptime": 994.34
+        },
+        {
+          "study": "t03",
+          "treatment": "A",
+          "interval": "2",
+          "events": 35,
+          "ptime": 482.32
+        },
+        {
+          "study": "t03",
+          "treatment": "B",
+          "interval": "2",
+          "events": 29,
+          "ptime": 605.28
+        },
+        {
+          "study": "t03",
+          "treatment": "A",
+          "interval": "3",
+          "events": 21,
+          "ptime": 335.75
+        },
+        {
+          "study": "t03",
+          "treatment": "B",
+          "interval": "3",
+          "events": 30,
+          "ptime": 667.21
+        },
+        {
+          "study": "t04",
+          "treatment": "A",
+          "interval": "1",
+          "events": 49,
+          "ptime": 981.89
+        },
+        {
+          "study": "t04",
+          "treatment": "C",
+          "interval": "1",
+          "events": 39,
+          "ptime": 976.36
+        },
+        {
+          "study": "t04",
+          "treatment": "A",
+          "interval": "2",
+          "events": 30,
+          "ptime": 597.37
+        },
+        {
+          "study": "t04",
+          "treatment": "C",
+          "interval": "2",
+          "events": 19,
+          "ptime": 668.13
+        },
+        {
+          "study": "t04",
+          "treatment": "A",
+          "interval": "3",
+          "events": 19,
+          "ptime": 625.99
+        },
+        {
+          "study": "t04",
+          "treatment": "C",
+          "interval": "3",
+          "events": 13,
+          "ptime": 728.66
+        },
+        {
+          "study": "t05",
+          "treatment": "A",
+          "interval": "1",
+          "events": 59,
+          "ptime": 939.92
+        },
+        {
+          "study": "t05",
+          "treatment": "C",
+          "interval": "1",
+          "events": 40,
+          "ptime": 1001.14
+        },
+        {
+          "study": "t05",
+          "treatment": "A",
+          "interval": "2",
+          "events": 38,
+          "ptime": 519.08
+        },
+        {
+          "study": "t05",
+          "treatment": "C",
+          "interval": "2",
+          "events": 21,
+          "ptime": 670.39
+        },
+        {
+          "study": "t05",
+          "treatment": "A",
+          "interval": "3",
+          "events": 17,
+          "ptime": 467.06
+        },
+        {
+          "study": "t05",
+          "treatment": "C",
+          "interval": "3",
+          "events": 26,
+          "ptime": 686.83
+        },
+        {
+          "study": "t06",
+          "treatment": "A",
+          "interval": "1",
+          "events": 73,
+          "ptime": 869.41
+        },
+        {
+          "study": "t06",
+          "treatment": "C",
+          "interval": "1",
+          "events": 52,
+          "ptime": 995.14
+        },
+        {
+          "study": "t06",
+          "treatment": "A",
+          "interval": "2",
+          "events": 30,
+          "ptime": 473.31
+        },
+        {
+          "study": "t06",
+          "treatment": "C",
+          "interval": "2",
+          "events": 25,
+          "ptime": 615.56
+        },
+        {
+          "study": "t06",
+          "treatment": "A",
+          "interval": "3",
+          "events": 28,
+          "ptime": 446.64
+        },
+        {
+          "study": "t06",
+          "treatment": "C",
+          "interval": "3",
+          "events": 27,
+          "ptime": 685.01
+        },
+        {
+          "study": "t07",
+          "treatment": "B",
+          "interval": "1",
+          "events": 47,
+          "ptime": 958.89
+        },
+        {
+          "study": "t07",
+          "treatment": "C",
+          "interval": "1",
+          "events": 34,
+          "ptime": 1006.86
+        },
+        {
+          "study": "t07",
+          "treatment": "B",
+          "interval": "2",
+          "events": 23,
+          "ptime": 586.05
+        },
+        {
+          "study": "t07",
+          "treatment": "C",
+          "interval": "2",
+          "events": 23,
+          "ptime": 665.7
+        },
+        {
+          "study": "t07",
+          "treatment": "B",
+          "interval": "3",
+          "events": 22,
+          "ptime": 605.51
+        },
+        {
+          "study": "t07",
+          "treatment": "C",
+          "interval": "3",
+          "events": 16,
+          "ptime": 788.95
+        },
+        {
+          "study": "t08",
+          "treatment": "B",
+          "interval": "1",
+          "events": 46,
+          "ptime": 976.28
+        },
+        {
+          "study": "t08",
+          "treatment": "C",
+          "interval": "1",
+          "events": 41,
+          "ptime": 962.49
+        },
+        {
+          "study": "t08",
+          "treatment": "B",
+          "interval": "2",
+          "events": 26,
+          "ptime": 610.94
+        },
+        {
+          "study": "t08",
+          "treatment": "C",
+          "interval": "2",
+          "events": 24,
+          "ptime": 675.53
+        },
+        {
+          "study": "t08",
+          "treatment": "B",
+          "interval": "3",
+          "events": 13,
+          "ptime": 679
+        },
+        {
+          "study": "t08",
+          "treatment": "C",
+          "interval": "3",
+          "events": 23,
+          "ptime": 667.97
+        },
+        {
+          "study": "t09",
+          "treatment": "C",
+          "interval": "1",
+          "events": 36,
+          "ptime": 994.88
+        },
+        {
+          "study": "t09",
+          "treatment": "D",
+          "interval": "1",
+          "events": 49,
+          "ptime": 962.31
+        },
+        {
+          "study": "t09",
+          "treatment": "C",
+          "interval": "2",
+          "events": 16,
+          "ptime": 746.21
+        },
+        {
+          "study": "t09",
+          "treatment": "D",
+          "interval": "2",
+          "events": 28,
+          "ptime": 589.12
+        },
+        {
+          "study": "t09",
+          "treatment": "C",
+          "interval": "3",
+          "events": 17,
+          "ptime": 953.85
+        },
+        {
+          "study": "t09",
+          "treatment": "D",
+          "interval": "3",
+          "events": 22,
+          "ptime": 581.3
+        },
+        {
+          "study": "t10",
+          "treatment": "C",
+          "interval": "1",
+          "events": 47,
+          "ptime": 939.51
+        },
+        {
+          "study": "t10",
+          "treatment": "D",
+          "interval": "1",
+          "events": 54,
+          "ptime": 924.53
+        },
+        {
+          "study": "t10",
+          "treatment": "C",
+          "interval": "2",
+          "events": 21,
+          "ptime": 626.36
+        },
+        {
+          "study": "t10",
+          "treatment": "D",
+          "interval": "2",
+          "events": 32,
+          "ptime": 535.87
+        },
+        {
+          "study": "t10",
+          "treatment": "C",
+          "interval": "3",
+          "events": 12,
+          "ptime": 707.44
+        },
+        {
+          "study": "t10",
+          "treatment": "D",
+          "interval": "3",
+          "events": 30,
+          "ptime": 484.92
+        },
+        {
+          "study": "t11",
+          "treatment": "A",
+          "interval": "1",
+          "events": 65,
+          "ptime": 952.06
+        },
+        {
+          "study": "t11",
+          "treatment": "D",
+          "interval": "1",
+          "events": 62,
+          "ptime": 908.13
+        },
+        {
+          "study": "t11",
+          "treatment": "A",
+          "interval": "2",
+          "events": 23,
+          "ptime": 583.81
+        },
+        {
+          "study": "t11",
+          "treatment": "D",
+          "interval": "2",
+          "events": 32,
+          "ptime": 535.37
+        },
+        {
+          "study": "t11",
+          "treatment": "A",
+          "interval": "3",
+          "events": 24,
+          "ptime": 672.01
+        },
+        {
+          "study": "t11",
+          "treatment": "D",
+          "interval": "3",
+          "events": 17,
+          "ptime": 503.73
+        }
+      ],
+      "text": "t01, A, 1, 51, 973.04\nt01, B, 1, 31, 1025.97\nt01, A, 2, 35, 607.48\nt01, B, 2, 28, 691.58\nt01, A, 3, 26, 538.91\nt01, B, 3, 10, 745.90\nt02, A, 1, 45, 993.23\nt02, B, 1, 33, 979.55\nt02, A, 2, 23, 601.07\nt02, B, 2, 17, 712.16\nt02, A, 3, 16, 728.12\nt02, B, 3, 20, 824.61\nt03, A, 1, 62, 903.62\nt03, B, 1, 43, 994.34\nt03, A, 2, 35, 482.32\nt03, B, 2, 29, 605.28\nt03, A, 3, 21, 335.75\nt03, B, 3, 30, 667.21\nt04, A, 1, 49, 981.89\nt04, C, 1, 39, 976.36\nt04, A, 2, 30, 597.37\nt04, C, 2, 19, 668.13\nt04, A, 3, 19, 625.99\nt04, C, 3, 13, 728.66\nt05, A, 1, 59, 939.92\nt05, C, 1, 40, 1001.14\nt05, A, 2, 38, 519.08\nt05, C, 2, 21, 670.39\nt05, A, 3, 17, 467.06\nt05, C, 3, 26, 686.83\nt06, A, 1, 73, 869.41\nt06, C, 1, 52, 995.14\nt06, A, 2, 30, 473.31\nt06, C, 2, 25, 615.56\nt06, A, 3, 28, 446.64\nt06, C, 3, 27, 685.01\nt07, B, 1, 47, 958.89\nt07, C, 1, 34, 1006.86\nt07, B, 2, 23, 586.05\nt07, C, 2, 23, 665.70\nt07, B, 3, 22, 605.51\nt07, C, 3, 16, 788.95\nt08, B, 1, 46, 976.28\nt08, C, 1, 41, 962.49\nt08, B, 2, 26, 610.94\nt08, C, 2, 24, 675.53\nt08, B, 3, 13, 679.00\nt08, C, 3, 23, 667.97\nt09, C, 1, 36, 994.88\nt09, D, 1, 49, 962.31\nt09, C, 2, 16, 746.21\nt09, D, 2, 28, 589.12\nt09, C, 3, 17, 953.85\nt09, D, 3, 22, 581.30\nt10, C, 1, 47, 939.51\nt10, D, 1, 54, 924.53\nt10, C, 2, 21, 626.36\nt10, D, 2, 32, 535.87\nt10, C, 3, 12, 707.44\nt10, D, 3, 30, 484.92\nt11, A, 1, 65, 952.06\nt11, D, 1, 62, 908.13\nt11, A, 2, 23, 583.81\nt11, D, 2, 32, 535.37\nt11, A, 3, 24, 672.01\nt11, D, 3, 17, 503.73",
+      "truth": {
+        "1": {
+          "B": -0.3,
+          "C": -0.5,
+          "D": 0.2
+        },
+        "2": {
+          "B": -0.3,
+          "C": -0.5,
+          "D": 0.2
+        },
+        "3": {
+          "B": -0.3,
+          "C": -0.5,
+          "D": 0.2
+        }
+      },
+      "expect": []
+    },
+    {
+      "id": "C04",
+      "desc": "loop non-PH",
+      "cc": [
+        0.5
+      ],
+      "models": [
+        "fe",
+        "re"
+      ],
+      "rows": [
+        {
+          "study": "t01",
+          "treatment": "A",
+          "interval": "1",
+          "events": 87,
+          "ptime": 859.02
+        },
+        {
+          "study": "t01",
+          "treatment": "B",
+          "interval": "1",
+          "events": 56,
+          "ptime": 907.04
+        },
+        {
+          "study": "t01",
+          "treatment": "A",
+          "interval": "2",
+          "events": 33,
+          "ptime": 432.23
+        },
+        {
+          "study": "t01",
+          "treatment": "B",
+          "interval": "2",
+          "events": 39,
+          "ptime": 513.37
+        },
+        {
+          "study": "t01",
+          "treatment": "A",
+          "interval": "3",
+          "events": 26,
+          "ptime": 361.98
+        },
+        {
+          "study": "t01",
+          "treatment": "B",
+          "interval": "3",
+          "events": 38,
+          "ptime": 341.79
+        },
+        {
+          "study": "t02",
+          "treatment": "A",
+          "interval": "1",
+          "events": 46,
+          "ptime": 933.16
+        },
+        {
+          "study": "t02",
+          "treatment": "B",
+          "interval": "1",
+          "events": 30,
+          "ptime": 993.9
+        },
+        {
+          "study": "t02",
+          "treatment": "A",
+          "interval": "2",
+          "events": 23,
+          "ptime": 587.47
+        },
+        {
+          "study": "t02",
+          "treatment": "B",
+          "interval": "2",
+          "events": 16,
+          "ptime": 705.42
+        },
+        {
+          "study": "t02",
+          "treatment": "A",
+          "interval": "3",
+          "events": 22,
+          "ptime": 554.46
+        },
+        {
+          "study": "t02",
+          "treatment": "B",
+          "interval": "3",
+          "events": 37,
+          "ptime": 701.73
+        },
+        {
+          "study": "t03",
+          "treatment": "A",
+          "interval": "1",
+          "events": 59,
+          "ptime": 915.43
+        },
+        {
+          "study": "t03",
+          "treatment": "B",
+          "interval": "1",
+          "events": 33,
+          "ptime": 1004.48
+        },
+        {
+          "study": "t03",
+          "treatment": "A",
+          "interval": "2",
+          "events": 37,
+          "ptime": 527.67
+        },
+        {
+          "study": "t03",
+          "treatment": "B",
+          "interval": "2",
+          "events": 34,
+          "ptime": 640.67
+        },
+        {
+          "study": "t03",
+          "treatment": "A",
+          "interval": "3",
+          "events": 29,
+          "ptime": 448.29
+        },
+        {
+          "study": "t03",
+          "treatment": "B",
+          "interval": "3",
+          "events": 37,
+          "ptime": 549.64
+        },
+        {
+          "study": "t04",
+          "treatment": "A",
+          "interval": "1",
+          "events": 60,
+          "ptime": 910.61
+        },
+        {
+          "study": "t04",
+          "treatment": "C",
+          "interval": "1",
+          "events": 45,
+          "ptime": 920.94
+        },
+        {
+          "study": "t04",
+          "treatment": "A",
+          "interval": "2",
+          "events": 21,
+          "ptime": 521.42
+        },
+        {
+          "study": "t04",
+          "treatment": "C",
+          "interval": "2",
+          "events": 20,
+          "ptime": 601.71
+        },
+        {
+          "study": "t04",
+          "treatment": "A",
+          "interval": "3",
+          "events": 22,
+          "ptime": 523.13
+        },
+        {
+          "study": "t04",
+          "treatment": "C",
+          "interval": "3",
+          "events": 18,
+          "ptime": 675.33
+        },
+        {
+          "study": "t05",
+          "treatment": "A",
+          "interval": "1",
+          "events": 50,
+          "ptime": 959.04
+        },
+        {
+          "study": "t05",
+          "treatment": "C",
+          "interval": "1",
+          "events": 41,
+          "ptime": 1015.79
+        },
+        {
+          "study": "t05",
+          "treatment": "A",
+          "interval": "2",
+          "events": 28,
+          "ptime": 607.56
+        },
+        {
+          "study": "t05",
+          "treatment": "C",
+          "interval": "2",
+          "events": 24,
+          "ptime": 700.25
+        },
+        {
+          "study": "t05",
+          "treatment": "A",
+          "interval": "3",
+          "events": 20,
+          "ptime": 581.4
+        },
+        {
+          "study": "t05",
+          "treatment": "C",
+          "interval": "3",
+          "events": 15,
+          "ptime": 864.05
+        },
+        {
+          "study": "t06",
+          "treatment": "A",
+          "interval": "1",
+          "events": 56,
+          "ptime": 926.97
+        },
+        {
+          "study": "t06",
+          "treatment": "C",
+          "interval": "1",
+          "events": 62,
+          "ptime": 948.22
+        },
+        {
+          "study": "t06",
+          "treatment": "A",
+          "interval": "2",
+          "events": 32,
+          "ptime": 565.84
+        },
+        {
+          "study": "t06",
+          "treatment": "C",
+          "interval": "2",
+          "events": 24,
+          "ptime": 552.22
+        },
+        {
+          "study": "t06",
+          "treatment": "A",
+          "interval": "3",
+          "events": 22,
+          "ptime": 578.32
+        },
+        {
+          "study": "t06",
+          "treatment": "C",
+          "interval": "3",
+          "events": 8,
+          "ptime": 662.32
+        },
+        {
+          "study": "t07",
+          "treatment": "B",
+          "interval": "1",
+          "events": 41,
+          "ptime": 996.22
+        },
+        {
+          "study": "t07",
+          "treatment": "C",
+          "interval": "1",
+          "events": 50,
+          "ptime": 949.94
+        },
+        {
+          "study": "t07",
+          "treatment": "B",
+          "interval": "2",
+          "events": 35,
+          "ptime": 621.53
+        },
+        {
+          "study": "t07",
+          "treatment": "C",
+          "interval": "2",
+          "events": 24,
+          "ptime": 562.65
+        },
+        {
+          "study": "t07",
+          "treatment": "B",
+          "interval": "3",
+          "events": 35,
+          "ptime": 554.44
+        },
+        {
+          "study": "t07",
+          "treatment": "C",
+          "interval": "3",
+          "events": 9,
+          "ptime": 625.15
+        },
+        {
+          "study": "t08",
+          "treatment": "B",
+          "interval": "1",
+          "events": 45,
+          "ptime": 973.55
+        },
+        {
+          "study": "t08",
+          "treatment": "C",
+          "interval": "1",
+          "events": 60,
+          "ptime": 928.12
+        },
+        {
+          "study": "t08",
+          "treatment": "B",
+          "interval": "2",
+          "events": 32,
+          "ptime": 594.54
+        },
+        {
+          "study": "t08",
+          "treatment": "C",
+          "interval": "2",
+          "events": 27,
+          "ptime": 567.99
+        },
+        {
+          "study": "t08",
+          "treatment": "B",
+          "interval": "3",
+          "events": 39,
+          "ptime": 561.61
+        },
+        {
+          "study": "t08",
+          "treatment": "C",
+          "interval": "3",
+          "events": 14,
+          "ptime": 561.28
+        },
+        {
+          "study": "t09",
+          "treatment": "C",
+          "interval": "1",
+          "events": 33,
+          "ptime": 1027.83
+        },
+        {
+          "study": "t09",
+          "treatment": "D",
+          "interval": "1",
+          "events": 91,
+          "ptime": 794.84
+        },
+        {
+          "study": "t09",
+          "treatment": "C",
+          "interval": "2",
+          "events": 32,
+          "ptime": 733.4
+        },
+        {
+          "study": "t09",
+          "treatment": "D",
+          "interval": "2",
+          "events": 17,
+          "ptime": 375.51
+        },
+        {
+          "study": "t09",
+          "treatment": "C",
+          "interval": "3",
+          "events": 21,
+          "ptime": 778.53
+        },
+        {
+          "study": "t09",
+          "treatment": "D",
+          "interval": "3",
+          "events": 9,
+          "ptime": 407.37
+        },
+        {
+          "study": "t10",
+          "treatment": "C",
+          "interval": "1",
+          "events": 43,
+          "ptime": 984.87
+        },
+        {
+          "study": "t10",
+          "treatment": "D",
+          "interval": "1",
+          "events": 65,
+          "ptime": 894.7
+        },
+        {
+          "study": "t10",
+          "treatment": "C",
+          "interval": "2",
+          "events": 19,
+          "ptime": 642.39
+        },
+        {
+          "study": "t10",
+          "treatment": "D",
+          "interval": "2",
+          "events": 28,
+          "ptime": 483.05
+        },
+        {
+          "study": "t10",
+          "treatment": "C",
+          "interval": "3",
+          "events": 16,
+          "ptime": 776.47
+        },
+        {
+          "study": "t10",
+          "treatment": "D",
+          "interval": "3",
+          "events": 15,
+          "ptime": 456.75
+        },
+        {
+          "study": "t11",
+          "treatment": "A",
+          "interval": "1",
+          "events": 35,
+          "ptime": 1000.76
+        },
+        {
+          "study": "t11",
+          "treatment": "D",
+          "interval": "1",
+          "events": 52,
+          "ptime": 970.75
+        },
+        {
+          "study": "t11",
+          "treatment": "A",
+          "interval": "2",
+          "events": 23,
+          "ptime": 656.36
+        },
+        {
+          "study": "t11",
+          "treatment": "D",
+          "interval": "2",
+          "events": 26,
+          "ptime": 613.82
+        },
+        {
+          "study": "t11",
+          "treatment": "A",
+          "interval": "3",
+          "events": 20,
+          "ptime": 653.32
+        },
+        {
+          "study": "t11",
+          "treatment": "D",
+          "interval": "3",
+          "events": 11,
+          "ptime": 655.04
+        }
+      ],
+      "text": "t01, A, 1, 87, 859.02\nt01, B, 1, 56, 907.04\nt01, A, 2, 33, 432.23\nt01, B, 2, 39, 513.37\nt01, A, 3, 26, 361.98\nt01, B, 3, 38, 341.79\nt02, A, 1, 46, 933.16\nt02, B, 1, 30, 993.90\nt02, A, 2, 23, 587.47\nt02, B, 2, 16, 705.42\nt02, A, 3, 22, 554.46\nt02, B, 3, 37, 701.73\nt03, A, 1, 59, 915.43\nt03, B, 1, 33, 1004.48\nt03, A, 2, 37, 527.67\nt03, B, 2, 34, 640.67\nt03, A, 3, 29, 448.29\nt03, B, 3, 37, 549.64\nt04, A, 1, 60, 910.61\nt04, C, 1, 45, 920.94\nt04, A, 2, 21, 521.42\nt04, C, 2, 20, 601.71\nt04, A, 3, 22, 523.13\nt04, C, 3, 18, 675.33\nt05, A, 1, 50, 959.04\nt05, C, 1, 41, 1015.79\nt05, A, 2, 28, 607.56\nt05, C, 2, 24, 700.25\nt05, A, 3, 20, 581.40\nt05, C, 3, 15, 864.05\nt06, A, 1, 56, 926.97\nt06, C, 1, 62, 948.22\nt06, A, 2, 32, 565.84\nt06, C, 2, 24, 552.22\nt06, A, 3, 22, 578.32\nt06, C, 3, 8, 662.32\nt07, B, 1, 41, 996.22\nt07, C, 1, 50, 949.94\nt07, B, 2, 35, 621.53\nt07, C, 2, 24, 562.65\nt07, B, 3, 35, 554.44\nt07, C, 3, 9, 625.15\nt08, B, 1, 45, 973.55\nt08, C, 1, 60, 928.12\nt08, B, 2, 32, 594.54\nt08, C, 2, 27, 567.99\nt08, B, 3, 39, 561.61\nt08, C, 3, 14, 561.28\nt09, C, 1, 33, 1027.83\nt09, D, 1, 91, 794.84\nt09, C, 2, 32, 733.40\nt09, D, 2, 17, 375.51\nt09, C, 3, 21, 778.53\nt09, D, 3, 9, 407.37\nt10, C, 1, 43, 984.87\nt10, D, 1, 65, 894.70\nt10, C, 2, 19, 642.39\nt10, D, 2, 28, 483.05\nt10, C, 3, 16, 776.47\nt10, D, 3, 15, 456.75\nt11, A, 1, 35, 1000.76\nt11, D, 1, 52, 970.75\nt11, A, 2, 23, 656.36\nt11, D, 2, 26, 613.82\nt11, A, 3, 20, 653.32\nt11, D, 3, 11, 655.04",
+      "truth": {
+        "1": {
+          "B": -0.6,
+          "C": -0.2,
+          "D": 0.3
+        },
+        "2": {
+          "B": -0.1,
+          "C": -0.4,
+          "D": 0
+        },
+        "3": {
+          "B": 0.4,
+          "C": -0.6,
+          "D": -0.3
+        }
+      },
+      "expect": []
+    },
+    {
+      "id": "C05",
+      "desc": "multi-arm (3-arm + 4-arm) PH",
+      "cc": [
+        0.5
+      ],
+      "models": [
+        "fe",
+        "re"
+      ],
+      "rows": [
+        {
+          "study": "t01",
+          "treatment": "A",
+          "interval": "1",
+          "events": 53,
+          "ptime": 936.82
+        },
+        {
+          "study": "t01",
+          "treatment": "B",
+          "interval": "1",
+          "events": 40,
+          "ptime": 992.7
+        },
+        {
+          "study": "t01",
+          "treatment": "C",
+          "interval": "1",
+          "events": 36,
+          "ptime": 1040.07
+        },
+        {
+          "study": "t01",
+          "treatment": "A",
+          "interval": "2",
+          "events": 29,
+          "ptime": 561.5
+        },
+        {
+          "study": "t01",
+          "treatment": "B",
+          "interval": "2",
+          "events": 22,
+          "ptime": 637.31
+        },
+        {
+          "study": "t01",
+          "treatment": "C",
+          "interval": "2",
+          "events": 20,
+          "ptime": 724.76
+        },
+        {
+          "study": "t01",
+          "treatment": "A",
+          "interval": "3",
+          "events": 15,
+          "ptime": 572.87
+        },
+        {
+          "study": "t01",
+          "treatment": "B",
+          "interval": "3",
+          "events": 18,
+          "ptime": 798.78
+        },
+        {
+          "study": "t01",
+          "treatment": "C",
+          "interval": "3",
+          "events": 12,
+          "ptime": 834.41
+        },
+        {
+          "study": "t02",
+          "treatment": "A",
+          "interval": "1",
+          "events": 53,
+          "ptime": 976.8
+        },
+        {
+          "study": "t02",
+          "treatment": "B",
+          "interval": "1",
+          "events": 40,
+          "ptime": 1018.05
+        },
+        {
+          "study": "t02",
+          "treatment": "C",
+          "interval": "1",
+          "events": 31,
+          "ptime": 997.07
+        },
+        {
+          "study": "t02",
+          "treatment": "D",
+          "interval": "1",
+          "events": 61,
+          "ptime": 932.55
+        },
+        {
+          "study": "t02",
+          "treatment": "A",
+          "interval": "2",
+          "events": 28,
+          "ptime": 598.94
+        },
+        {
+          "study": "t02",
+          "treatment": "B",
+          "interval": "2",
+          "events": 20,
+          "ptime": 677.15
+        },
+        {
+          "study": "t02",
+          "treatment": "C",
+          "interval": "2",
+          "events": 17,
+          "ptime": 714.43
+        },
+        {
+          "study": "t02",
+          "treatment": "D",
+          "interval": "2",
+          "events": 37,
+          "ptime": 509.22
+        },
+        {
+          "study": "t02",
+          "treatment": "A",
+          "interval": "3",
+          "events": 21,
+          "ptime": 608.42
+        },
+        {
+          "study": "t02",
+          "treatment": "B",
+          "interval": "3",
+          "events": 20,
+          "ptime": 705.85
+        },
+        {
+          "study": "t02",
+          "treatment": "C",
+          "interval": "3",
+          "events": 17,
+          "ptime": 792.87
+        },
+        {
+          "study": "t02",
+          "treatment": "D",
+          "interval": "3",
+          "events": 22,
+          "ptime": 445.85
+        },
+        {
+          "study": "t03",
+          "treatment": "A",
+          "interval": "1",
+          "events": 55,
+          "ptime": 940.31
+        },
+        {
+          "study": "t03",
+          "treatment": "B",
+          "interval": "1",
+          "events": 41,
+          "ptime": 987.05
+        },
+        {
+          "study": "t03",
+          "treatment": "A",
+          "interval": "2",
+          "events": 36,
+          "ptime": 576.02
+        },
+        {
+          "study": "t03",
+          "treatment": "B",
+          "interval": "2",
+          "events": 23,
+          "ptime": 644.72
+        },
+        {
+          "study": "t03",
+          "treatment": "A",
+          "interval": "3",
+          "events": 27,
+          "ptime": 515.01
+        },
+        {
+          "study": "t03",
+          "treatment": "B",
+          "interval": "3",
+          "events": 18,
+          "ptime": 673.68
+        },
+        {
+          "study": "t04",
+          "treatment": "A",
+          "interval": "1",
+          "events": 62,
+          "ptime": 908.97
+        },
+        {
+          "study": "t04",
+          "treatment": "B",
+          "interval": "1",
+          "events": 35,
+          "ptime": 995.49
+        },
+        {
+          "study": "t04",
+          "treatment": "A",
+          "interval": "2",
+          "events": 28,
+          "ptime": 493.4
+        },
+        {
+          "study": "t04",
+          "treatment": "B",
+          "interval": "2",
+          "events": 20,
+          "ptime": 700.49
+        },
+        {
+          "study": "t04",
+          "treatment": "A",
+          "interval": "3",
+          "events": 15,
+          "ptime": 445.98
+        },
+        {
+          "study": "t04",
+          "treatment": "B",
+          "interval": "3",
+          "events": 24,
+          "ptime": 786.74
+        },
+        {
+          "study": "t05",
+          "treatment": "A",
+          "interval": "1",
+          "events": 41,
+          "ptime": 956.04
+        },
+        {
+          "study": "t05",
+          "treatment": "C",
+          "interval": "1",
+          "events": 35,
+          "ptime": 1013.22
+        },
+        {
+          "study": "t05",
+          "treatment": "A",
+          "interval": "2",
+          "events": 26,
+          "ptime": 618.08
+        },
+        {
+          "study": "t05",
+          "treatment": "C",
+          "interval": "2",
+          "events": 11,
+          "ptime": 664.27
+        },
+        {
+          "study": "t05",
+          "treatment": "A",
+          "interval": "3",
+          "events": 26,
+          "ptime": 619.66
+        },
+        {
+          "study": "t05",
+          "treatment": "C",
+          "interval": "3",
+          "events": 16,
+          "ptime": 812.04
+        },
+        {
+          "study": "t06",
+          "treatment": "B",
+          "interval": "1",
+          "events": 42,
+          "ptime": 1020.13
+        },
+        {
+          "study": "t06",
+          "treatment": "D",
+          "interval": "1",
+          "events": 80,
+          "ptime": 886.5
+        },
+        {
+          "study": "t06",
+          "treatment": "B",
+          "interval": "2",
+          "events": 28,
+          "ptime": 642.33
+        },
+        {
+          "study": "t06",
+          "treatment": "D",
+          "interval": "2",
+          "events": 30,
+          "ptime": 459.54
+        },
+        {
+          "study": "t06",
+          "treatment": "B",
+          "interval": "3",
+          "events": 26,
+          "ptime": 658.62
+        },
+        {
+          "study": "t06",
+          "treatment": "D",
+          "interval": "3",
+          "events": 14,
+          "ptime": 437.34
+        },
+        {
+          "study": "t07",
+          "treatment": "C",
+          "interval": "1",
+          "events": 48,
+          "ptime": 962.9
+        },
+        {
+          "study": "t07",
+          "treatment": "D",
+          "interval": "1",
+          "events": 78,
+          "ptime": 896.65
+        },
+        {
+          "study": "t07",
+          "treatment": "C",
+          "interval": "2",
+          "events": 29,
+          "ptime": 604.49
+        },
+        {
+          "study": "t07",
+          "treatment": "D",
+          "interval": "2",
+          "events": 31,
+          "ptime": 496.87
+        },
+        {
+          "study": "t07",
+          "treatment": "C",
+          "interval": "3",
+          "events": 24,
+          "ptime": 686.33
+        },
+        {
+          "study": "t07",
+          "treatment": "D",
+          "interval": "3",
+          "events": 22,
+          "ptime": 412.57
+        }
+      ],
+      "text": "t01, A, 1, 53, 936.82\nt01, B, 1, 40, 992.70\nt01, C, 1, 36, 1040.07\nt01, A, 2, 29, 561.50\nt01, B, 2, 22, 637.31\nt01, C, 2, 20, 724.76\nt01, A, 3, 15, 572.87\nt01, B, 3, 18, 798.78\nt01, C, 3, 12, 834.41\nt02, A, 1, 53, 976.80\nt02, B, 1, 40, 1018.05\nt02, C, 1, 31, 997.07\nt02, D, 1, 61, 932.55\nt02, A, 2, 28, 598.94\nt02, B, 2, 20, 677.15\nt02, C, 2, 17, 714.43\nt02, D, 2, 37, 509.22\nt02, A, 3, 21, 608.42\nt02, B, 3, 20, 705.85\nt02, C, 3, 17, 792.87\nt02, D, 3, 22, 445.85\nt03, A, 1, 55, 940.31\nt03, B, 1, 41, 987.05\nt03, A, 2, 36, 576.02\nt03, B, 2, 23, 644.72\nt03, A, 3, 27, 515.01\nt03, B, 3, 18, 673.68\nt04, A, 1, 62, 908.97\nt04, B, 1, 35, 995.49\nt04, A, 2, 28, 493.40\nt04, B, 2, 20, 700.49\nt04, A, 3, 15, 445.98\nt04, B, 3, 24, 786.74\nt05, A, 1, 41, 956.04\nt05, C, 1, 35, 1013.22\nt05, A, 2, 26, 618.08\nt05, C, 2, 11, 664.27\nt05, A, 3, 26, 619.66\nt05, C, 3, 16, 812.04\nt06, B, 1, 42, 1020.13\nt06, D, 1, 80, 886.50\nt06, B, 2, 28, 642.33\nt06, D, 2, 30, 459.54\nt06, B, 3, 26, 658.62\nt06, D, 3, 14, 437.34\nt07, C, 1, 48, 962.90\nt07, D, 1, 78, 896.65\nt07, C, 2, 29, 604.49\nt07, D, 2, 31, 496.87\nt07, C, 3, 24, 686.33\nt07, D, 3, 22, 412.57",
+      "truth": {
+        "1": {
+          "B": -0.3,
+          "C": -0.5,
+          "D": 0.2
+        },
+        "2": {
+          "B": -0.3,
+          "C": -0.5,
+          "D": 0.2
+        },
+        "3": {
+          "B": -0.3,
+          "C": -0.5,
+          "D": 0.2
+        }
+      },
+      "expect": []
+    },
+    {
+      "id": "C06",
+      "desc": "multi-arm non-PH with heterogeneity",
+      "cc": [
+        0.5
+      ],
+      "models": [
+        "fe",
+        "re"
+      ],
+      "rows": [
+        {
+          "study": "t01",
+          "treatment": "A",
+          "interval": "1",
+          "events": 67,
+          "ptime": 918.66
+        },
+        {
+          "study": "t01",
+          "treatment": "B",
+          "interval": "1",
+          "events": 39,
+          "ptime": 985.94
+        },
+        {
+          "study": "t01",
+          "treatment": "C",
+          "interval": "1",
+          "events": 45,
+          "ptime": 982.46
+        },
+        {
+          "study": "t01",
+          "treatment": "A",
+          "interval": "2",
+          "events": 39,
+          "ptime": 535.45
+        },
+        {
+          "study": "t01",
+          "treatment": "B",
+          "interval": "2",
+          "events": 40,
+          "ptime": 651.97
+        },
+        {
+          "study": "t01",
+          "treatment": "C",
+          "interval": "2",
+          "events": 27,
+          "ptime": 661.21
+        },
+        {
+          "study": "t01",
+          "treatment": "A",
+          "interval": "3",
+          "events": 24,
+          "ptime": 471.43
+        },
+        {
+          "study": "t01",
+          "treatment": "B",
+          "interval": "3",
+          "events": 43,
+          "ptime": 522.64
+        },
+        {
+          "study": "t01",
+          "treatment": "C",
+          "interval": "3",
+          "events": 18,
+          "ptime": 775.96
+        },
+        {
+          "study": "t02",
+          "treatment": "A",
+          "interval": "1",
+          "events": 50,
+          "ptime": 982.18
+        },
+        {
+          "study": "t02",
+          "treatment": "B",
+          "interval": "1",
+          "events": 44,
+          "ptime": 990.45
+        },
+        {
+          "study": "t02",
+          "treatment": "C",
+          "interval": "1",
+          "events": 45,
+          "ptime": 976.81
+        },
+        {
+          "study": "t02",
+          "treatment": "D",
+          "interval": "1",
+          "events": 90,
+          "ptime": 772.18
+        },
+        {
+          "study": "t02",
+          "treatment": "A",
+          "interval": "2",
+          "events": 25,
+          "ptime": 644.98
+        },
+        {
+          "study": "t02",
+          "treatment": "B",
+          "interval": "2",
+          "events": 42,
+          "ptime": 587.4
+        },
+        {
+          "study": "t02",
+          "treatment": "C",
+          "interval": "2",
+          "events": 27,
+          "ptime": 629.74
+        },
+        {
+          "study": "t02",
+          "treatment": "D",
+          "interval": "2",
+          "events": 26,
+          "ptime": 405.21
+        },
+        {
+          "study": "t02",
+          "treatment": "A",
+          "interval": "3",
+          "events": 16,
+          "ptime": 719.19
+        },
+        {
+          "study": "t02",
+          "treatment": "B",
+          "interval": "3",
+          "events": 40,
+          "ptime": 438.09
+        },
+        {
+          "study": "t02",
+          "treatment": "C",
+          "interval": "3",
+          "events": 13,
+          "ptime": 579.83
+        },
+        {
+          "study": "t02",
+          "treatment": "D",
+          "interval": "3",
+          "events": 22,
+          "ptime": 316.89
+        },
+        {
+          "study": "t03",
+          "treatment": "A",
+          "interval": "1",
+          "events": 65,
+          "ptime": 881.36
+        },
+        {
+          "study": "t03",
+          "treatment": "B",
+          "interval": "1",
+          "events": 40,
+          "ptime": 979.27
+        },
+        {
+          "study": "t03",
+          "treatment": "A",
+          "interval": "2",
+          "events": 31,
+          "ptime": 480.83
+        },
+        {
+          "study": "t03",
+          "treatment": "B",
+          "interval": "2",
+          "events": 36,
+          "ptime": 618.5
+        },
+        {
+          "study": "t03",
+          "treatment": "A",
+          "interval": "3",
+          "events": 19,
+          "ptime": 462.73
+        },
+        {
+          "study": "t03",
+          "treatment": "B",
+          "interval": "3",
+          "events": 42,
+          "ptime": 456.91
+        },
+        {
+          "study": "t04",
+          "treatment": "A",
+          "interval": "1",
+          "events": 77,
+          "ptime": 836.71
+        },
+        {
+          "study": "t04",
+          "treatment": "B",
+          "interval": "1",
+          "events": 49,
+          "ptime": 977.41
+        },
+        {
+          "study": "t04",
+          "treatment": "A",
+          "interval": "2",
+          "events": 42,
+          "ptime": 430.26
+        },
+        {
+          "study": "t04",
+          "treatment": "B",
+          "interval": "2",
+          "events": 39,
+          "ptime": 515
+        },
+        {
+          "study": "t04",
+          "treatment": "A",
+          "interval": "3",
+          "events": 24,
+          "ptime": 364.28
+        },
+        {
+          "study": "t04",
+          "treatment": "B",
+          "interval": "3",
+          "events": 32,
+          "ptime": 390.91
+        },
+        {
+          "study": "t05",
+          "treatment": "A",
+          "interval": "1",
+          "events": 37,
+          "ptime": 986
+        },
+        {
+          "study": "t05",
+          "treatment": "C",
+          "interval": "1",
+          "events": 41,
+          "ptime": 981.24
+        },
+        {
+          "study": "t05",
+          "treatment": "A",
+          "interval": "2",
+          "events": 32,
+          "ptime": 651.36
+        },
+        {
+          "study": "t05",
+          "treatment": "C",
+          "interval": "2",
+          "events": 16,
+          "ptime": 684.25
+        },
+        {
+          "study": "t05",
+          "treatment": "A",
+          "interval": "3",
+          "events": 26,
+          "ptime": 603.16
+        },
+        {
+          "study": "t05",
+          "treatment": "C",
+          "interval": "3",
+          "events": 14,
+          "ptime": 771.21
+        },
+        {
+          "study": "t06",
+          "treatment": "B",
+          "interval": "1",
+          "events": 48,
+          "ptime": 944.31
+        },
+        {
+          "study": "t06",
+          "treatment": "D",
+          "interval": "1",
+          "events": 97,
+          "ptime": 752.55
+        },
+        {
+          "study": "t06",
+          "treatment": "B",
+          "interval": "2",
+          "events": 39,
+          "ptime": 577.91
+        },
+        {
+          "study": "t06",
+          "treatment": "D",
+          "interval": "2",
+          "events": 26,
+          "ptime": 340.22
+        },
+        {
+          "study": "t06",
+          "treatment": "B",
+          "interval": "3",
+          "events": 34,
+          "ptime": 420.46
+        },
+        {
+          "study": "t06",
+          "treatment": "D",
+          "interval": "3",
+          "events": 18,
+          "ptime": 299.96
+        },
+        {
+          "study": "t07",
+          "treatment": "C",
+          "interval": "1",
+          "events": 72,
+          "ptime": 886.52
+        },
+        {
+          "study": "t07",
+          "treatment": "D",
+          "interval": "1",
+          "events": 101,
+          "ptime": 779.99
+        },
+        {
+          "study": "t07",
+          "treatment": "C",
+          "interval": "2",
+          "events": 29,
+          "ptime": 512.41
+        },
+        {
+          "study": "t07",
+          "treatment": "D",
+          "interval": "2",
+          "events": 33,
+          "ptime": 340.08
+        },
+        {
+          "study": "t07",
+          "treatment": "C",
+          "interval": "3",
+          "events": 23,
+          "ptime": 470.96
+        },
+        {
+          "study": "t07",
+          "treatment": "D",
+          "interval": "3",
+          "events": 10,
+          "ptime": 273.25
+        }
+      ],
+      "text": "t01, A, 1, 67, 918.66\nt01, B, 1, 39, 985.94\nt01, C, 1, 45, 982.46\nt01, A, 2, 39, 535.45\nt01, B, 2, 40, 651.97\nt01, C, 2, 27, 661.21\nt01, A, 3, 24, 471.43\nt01, B, 3, 43, 522.64\nt01, C, 3, 18, 775.96\nt02, A, 1, 50, 982.18\nt02, B, 1, 44, 990.45\nt02, C, 1, 45, 976.81\nt02, D, 1, 90, 772.18\nt02, A, 2, 25, 644.98\nt02, B, 2, 42, 587.40\nt02, C, 2, 27, 629.74\nt02, D, 2, 26, 405.21\nt02, A, 3, 16, 719.19\nt02, B, 3, 40, 438.09\nt02, C, 3, 13, 579.83\nt02, D, 3, 22, 316.89\nt03, A, 1, 65, 881.36\nt03, B, 1, 40, 979.27\nt03, A, 2, 31, 480.83\nt03, B, 2, 36, 618.50\nt03, A, 3, 19, 462.73\nt03, B, 3, 42, 456.91\nt04, A, 1, 77, 836.71\nt04, B, 1, 49, 977.41\nt04, A, 2, 42, 430.26\nt04, B, 2, 39, 515.00\nt04, A, 3, 24, 364.28\nt04, B, 3, 32, 390.91\nt05, A, 1, 37, 986.00\nt05, C, 1, 41, 981.24\nt05, A, 2, 32, 651.36\nt05, C, 2, 16, 684.25\nt05, A, 3, 26, 603.16\nt05, C, 3, 14, 771.21\nt06, B, 1, 48, 944.31\nt06, D, 1, 97, 752.55\nt06, B, 2, 39, 577.91\nt06, D, 2, 26, 340.22\nt06, B, 3, 34, 420.46\nt06, D, 3, 18, 299.96\nt07, C, 1, 72, 886.52\nt07, D, 1, 101, 779.99\nt07, C, 2, 29, 512.41\nt07, D, 2, 33, 340.08\nt07, C, 3, 23, 470.96\nt07, D, 3, 10, 273.25",
+      "truth": {
+        "1": {
+          "B": -0.6,
+          "C": -0.2,
+          "D": 0.3
+        },
+        "2": {
+          "B": -0.1,
+          "C": -0.4,
+          "D": 0
+        },
+        "3": {
+          "B": 0.4,
+          "C": -0.6,
+          "D": -0.3
+        }
+      },
+      "expect": []
+    },
+    {
+      "id": "C07",
+      "desc": "loop with heterogeneity, 4 intervals",
+      "cc": [
+        0.5
+      ],
+      "models": [
+        "fe",
+        "re"
+      ],
+      "rows": [
+        {
+          "study": "t01",
+          "treatment": "A",
+          "interval": "1",
+          "events": 26,
+          "ptime": 539.06
+        },
+        {
+          "study": "t01",
+          "treatment": "B",
+          "interval": "1",
+          "events": 55,
+          "ptime": 497.49
+        },
+        {
+          "study": "t01",
+          "treatment": "A",
+          "interval": "2",
+          "events": 29,
+          "ptime": 431.52
+        },
+        {
+          "study": "t01",
+          "treatment": "B",
+          "interval": "2",
+          "events": 45,
+          "ptime": 325.59
+        },
+        {
+          "study": "t01",
+          "treatment": "A",
+          "interval": "3",
+          "events": 26,
+          "ptime": 617.84
+        },
+        {
+          "study": "t01",
+          "treatment": "B",
+          "interval": "3",
+          "events": 32,
+          "ptime": 351
+        },
+        {
+          "study": "t01",
+          "treatment": "A",
+          "interval": "4",
+          "events": 23,
+          "ptime": 626.95
+        },
+        {
+          "study": "t01",
+          "treatment": "B",
+          "interval": "4",
+          "events": 26,
+          "ptime": 195.06
+        },
+        {
+          "study": "t02",
+          "treatment": "A",
+          "interval": "1",
+          "events": 37,
+          "ptime": 518.23
+        },
+        {
+          "study": "t02",
+          "treatment": "B",
+          "interval": "1",
+          "events": 8,
+          "ptime": 564.03
+        },
+        {
+          "study": "t02",
+          "treatment": "A",
+          "interval": "2",
+          "events": 14,
+          "ptime": 390.13
+        },
+        {
+          "study": "t02",
+          "treatment": "B",
+          "interval": "2",
+          "events": 24,
+          "ptime": 481
+        },
+        {
+          "study": "t02",
+          "treatment": "A",
+          "interval": "3",
+          "events": 26,
+          "ptime": 575.42
+        },
+        {
+          "study": "t02",
+          "treatment": "B",
+          "interval": "3",
+          "events": 25,
+          "ptime": 723.06
+        },
+        {
+          "study": "t02",
+          "treatment": "A",
+          "interval": "4",
+          "events": 19,
+          "ptime": 482.81
+        },
+        {
+          "study": "t02",
+          "treatment": "B",
+          "interval": "4",
+          "events": 37,
+          "ptime": 763.73
+        },
+        {
+          "study": "t03",
+          "treatment": "A",
+          "interval": "1",
+          "events": 34,
+          "ptime": 534.89
+        },
+        {
+          "study": "t03",
+          "treatment": "B",
+          "interval": "1",
+          "events": 23,
+          "ptime": 539.01
+        },
+        {
+          "study": "t03",
+          "treatment": "A",
+          "interval": "2",
+          "events": 25,
+          "ptime": 385.08
+        },
+        {
+          "study": "t03",
+          "treatment": "B",
+          "interval": "2",
+          "events": 15,
+          "ptime": 444.31
+        },
+        {
+          "study": "t03",
+          "treatment": "A",
+          "interval": "3",
+          "events": 31,
+          "ptime": 527.23
+        },
+        {
+          "study": "t03",
+          "treatment": "B",
+          "interval": "3",
+          "events": 39,
+          "ptime": 634.89
+        },
+        {
+          "study": "t03",
+          "treatment": "A",
+          "interval": "4",
+          "events": 25,
+          "ptime": 473.64
+        },
+        {
+          "study": "t03",
+          "treatment": "B",
+          "interval": "4",
+          "events": 23,
+          "ptime": 621.22
+        },
+        {
+          "study": "t04",
+          "treatment": "A",
+          "interval": "1",
+          "events": 32,
+          "ptime": 534.6
+        },
+        {
+          "study": "t04",
+          "treatment": "C",
+          "interval": "1",
+          "events": 42,
+          "ptime": 520.67
+        },
+        {
+          "study": "t04",
+          "treatment": "A",
+          "interval": "2",
+          "events": 24,
+          "ptime": 400.7
+        },
+        {
+          "study": "t04",
+          "treatment": "C",
+          "interval": "2",
+          "events": 19,
+          "ptime": 410.94
+        },
+        {
+          "study": "t04",
+          "treatment": "A",
+          "interval": "3",
+          "events": 26,
+          "ptime": 531.94
+        },
+        {
+          "study": "t04",
+          "treatment": "C",
+          "interval": "3",
+          "events": 33,
+          "ptime": 562.54
+        },
+        {
+          "study": "t04",
+          "treatment": "A",
+          "interval": "4",
+          "events": 21,
+          "ptime": 528.93
+        },
+        {
+          "study": "t04",
+          "treatment": "C",
+          "interval": "4",
+          "events": 12,
+          "ptime": 615.09
+        },
+        {
+          "study": "t05",
+          "treatment": "A",
+          "interval": "1",
+          "events": 42,
+          "ptime": 522.22
+        },
+        {
+          "study": "t05",
+          "treatment": "C",
+          "interval": "1",
+          "events": 46,
+          "ptime": 487.44
+        },
+        {
+          "study": "t05",
+          "treatment": "A",
+          "interval": "2",
+          "events": 22,
+          "ptime": 373.66
+        },
+        {
+          "study": "t05",
+          "treatment": "C",
+          "interval": "2",
+          "events": 26,
+          "ptime": 344.84
+        },
+        {
+          "study": "t05",
+          "treatment": "A",
+          "interval": "3",
+          "events": 31,
+          "ptime": 514.26
+        },
+        {
+          "study": "t05",
+          "treatment": "C",
+          "interval": "3",
+          "events": 23,
+          "ptime": 468.87
+        },
+        {
+          "study": "t05",
+          "treatment": "A",
+          "interval": "4",
+          "events": 16,
+          "ptime": 446.58
+        },
+        {
+          "study": "t05",
+          "treatment": "C",
+          "interval": "4",
+          "events": 18,
+          "ptime": 485.93
+        },
+        {
+          "study": "t06",
+          "treatment": "A",
+          "interval": "1",
+          "events": 31,
+          "ptime": 528.7
+        },
+        {
+          "study": "t06",
+          "treatment": "C",
+          "interval": "1",
+          "events": 27,
+          "ptime": 543.96
+        },
+        {
+          "study": "t06",
+          "treatment": "A",
+          "interval": "2",
+          "events": 25,
+          "ptime": 423.8
+        },
+        {
+          "study": "t06",
+          "treatment": "C",
+          "interval": "2",
+          "events": 11,
+          "ptime": 443.93
+        },
+        {
+          "study": "t06",
+          "treatment": "A",
+          "interval": "3",
+          "events": 23,
+          "ptime": 607.35
+        },
+        {
+          "study": "t06",
+          "treatment": "C",
+          "interval": "3",
+          "events": 22,
+          "ptime": 684.81
+        },
+        {
+          "study": "t06",
+          "treatment": "A",
+          "interval": "4",
+          "events": 26,
+          "ptime": 661.22
+        },
+        {
+          "study": "t06",
+          "treatment": "C",
+          "interval": "4",
+          "events": 19,
+          "ptime": 821.41
+        },
+        {
+          "study": "t07",
+          "treatment": "B",
+          "interval": "1",
+          "events": 25,
+          "ptime": 509.7
+        },
+        {
+          "study": "t07",
+          "treatment": "C",
+          "interval": "1",
+          "events": 23,
+          "ptime": 541.88
+        },
+        {
+          "study": "t07",
+          "treatment": "B",
+          "interval": "2",
+          "events": 19,
+          "ptime": 402.52
+        },
+        {
+          "study": "t07",
+          "treatment": "C",
+          "interval": "2",
+          "events": 9,
+          "ptime": 440.32
+        },
+        {
+          "study": "t07",
+          "treatment": "B",
+          "interval": "3",
+          "events": 28,
+          "ptime": 561.84
+        },
+        {
+          "study": "t07",
+          "treatment": "C",
+          "interval": "3",
+          "events": 16,
+          "ptime": 698.82
+        },
+        {
+          "study": "t07",
+          "treatment": "B",
+          "interval": "4",
+          "events": 28,
+          "ptime": 548.71
+        },
+        {
+          "study": "t07",
+          "treatment": "C",
+          "interval": "4",
+          "events": 12,
+          "ptime": 834.6
+        },
+        {
+          "study": "t08",
+          "treatment": "B",
+          "interval": "1",
+          "events": 31,
+          "ptime": 537.57
+        },
+        {
+          "study": "t08",
+          "treatment": "C",
+          "interval": "1",
+          "events": 38,
+          "ptime": 506.07
+        },
+        {
+          "study": "t08",
+          "treatment": "B",
+          "interval": "2",
+          "events": 20,
+          "ptime": 425
+        },
+        {
+          "study": "t08",
+          "treatment": "C",
+          "interval": "2",
+          "events": 15,
+          "ptime": 380.94
+        },
+        {
+          "study": "t08",
+          "treatment": "B",
+          "interval": "3",
+          "events": 32,
+          "ptime": 557.55
+        },
+        {
+          "study": "t08",
+          "treatment": "C",
+          "interval": "3",
+          "events": 27,
+          "ptime": 554.2
+        },
+        {
+          "study": "t08",
+          "treatment": "B",
+          "interval": "4",
+          "events": 39,
+          "ptime": 472.86
+        },
+        {
+          "study": "t08",
+          "treatment": "C",
+          "interval": "4",
+          "events": 17,
+          "ptime": 660.34
+        },
+        {
+          "study": "t09",
+          "treatment": "C",
+          "interval": "1",
+          "events": 37,
+          "ptime": 519.82
+        },
+        {
+          "study": "t09",
+          "treatment": "D",
+          "interval": "1",
+          "events": 34,
+          "ptime": 525.56
+        },
+        {
+          "study": "t09",
+          "treatment": "C",
+          "interval": "2",
+          "events": 23,
+          "ptime": 389.87
+        },
+        {
+          "study": "t09",
+          "treatment": "D",
+          "interval": "2",
+          "events": 23,
+          "ptime": 396.79
+        },
+        {
+          "study": "t09",
+          "treatment": "C",
+          "interval": "3",
+          "events": 25,
+          "ptime": 561.33
+        },
+        {
+          "study": "t09",
+          "treatment": "D",
+          "interval": "3",
+          "events": 22,
+          "ptime": 553.9
+        },
+        {
+          "study": "t09",
+          "treatment": "C",
+          "interval": "4",
+          "events": 23,
+          "ptime": 587.23
+        },
+        {
+          "study": "t09",
+          "treatment": "D",
+          "interval": "4",
+          "events": 20,
+          "ptime": 574.72
+        },
+        {
+          "study": "t10",
+          "treatment": "C",
+          "interval": "1",
+          "events": 33,
+          "ptime": 523.9
+        },
+        {
+          "study": "t10",
+          "treatment": "D",
+          "interval": "1",
+          "events": 32,
+          "ptime": 544.17
+        },
+        {
+          "study": "t10",
+          "treatment": "C",
+          "interval": "2",
+          "events": 22,
+          "ptime": 415.04
+        },
+        {
+          "study": "t10",
+          "treatment": "D",
+          "interval": "2",
+          "events": 17,
+          "ptime": 415.26
+        },
+        {
+          "study": "t10",
+          "treatment": "C",
+          "interval": "3",
+          "events": 21,
+          "ptime": 626.65
+        },
+        {
+          "study": "t10",
+          "treatment": "D",
+          "interval": "3",
+          "events": 23,
+          "ptime": 613.62
+        },
+        {
+          "study": "t10",
+          "treatment": "C",
+          "interval": "4",
+          "events": 16,
+          "ptime": 742.71
+        },
+        {
+          "study": "t10",
+          "treatment": "D",
+          "interval": "4",
+          "events": 12,
+          "ptime": 785.58
+        },
+        {
+          "study": "t11",
+          "treatment": "A",
+          "interval": "1",
+          "events": 43,
+          "ptime": 509.57
+        },
+        {
+          "study": "t11",
+          "treatment": "D",
+          "interval": "1",
+          "events": 47,
+          "ptime": 504.29
+        },
+        {
+          "study": "t11",
+          "treatment": "A",
+          "interval": "2",
+          "events": 34,
+          "ptime": 374.07
+        },
+        {
+          "study": "t11",
+          "treatment": "D",
+          "interval": "2",
+          "events": 26,
+          "ptime": 367.07
+        },
+        {
+          "study": "t11",
+          "treatment": "A",
+          "interval": "3",
+          "events": 30,
+          "ptime": 462.81
+        },
+        {
+          "study": "t11",
+          "treatment": "D",
+          "interval": "3",
+          "events": 26,
+          "ptime": 497.76
+        },
+        {
+          "study": "t11",
+          "treatment": "A",
+          "interval": "4",
+          "events": 22,
+          "ptime": 419.72
+        },
+        {
+          "study": "t11",
+          "treatment": "D",
+          "interval": "4",
+          "events": 15,
+          "ptime": 562.76
+        }
+      ],
+      "text": "t01, A, 1, 26, 539.06\nt01, B, 1, 55, 497.49\nt01, A, 2, 29, 431.52\nt01, B, 2, 45, 325.59\nt01, A, 3, 26, 617.84\nt01, B, 3, 32, 351.00\nt01, A, 4, 23, 626.95\nt01, B, 4, 26, 195.06\nt02, A, 1, 37, 518.23\nt02, B, 1, 8, 564.03\nt02, A, 2, 14, 390.13\nt02, B, 2, 24, 481.00\nt02, A, 3, 26, 575.42\nt02, B, 3, 25, 723.06\nt02, A, 4, 19, 482.81\nt02, B, 4, 37, 763.73\nt03, A, 1, 34, 534.89\nt03, B, 1, 23, 539.01\nt03, A, 2, 25, 385.08\nt03, B, 2, 15, 444.31\nt03, A, 3, 31, 527.23\nt03, B, 3, 39, 634.89\nt03, A, 4, 25, 473.64\nt03, B, 4, 23, 621.22\nt04, A, 1, 32, 534.60\nt04, C, 1, 42, 520.67\nt04, A, 2, 24, 400.70\nt04, C, 2, 19, 410.94\nt04, A, 3, 26, 531.94\nt04, C, 3, 33, 562.54\nt04, A, 4, 21, 528.93\nt04, C, 4, 12, 615.09\nt05, A, 1, 42, 522.22\nt05, C, 1, 46, 487.44\nt05, A, 2, 22, 373.66\nt05, C, 2, 26, 344.84\nt05, A, 3, 31, 514.26\nt05, C, 3, 23, 468.87\nt05, A, 4, 16, 446.58\nt05, C, 4, 18, 485.93\nt06, A, 1, 31, 528.70\nt06, C, 1, 27, 543.96\nt06, A, 2, 25, 423.80\nt06, C, 2, 11, 443.93\nt06, A, 3, 23, 607.35\nt06, C, 3, 22, 684.81\nt06, A, 4, 26, 661.22\nt06, C, 4, 19, 821.41\nt07, B, 1, 25, 509.70\nt07, C, 1, 23, 541.88\nt07, B, 2, 19, 402.52\nt07, C, 2, 9, 440.32\nt07, B, 3, 28, 561.84\nt07, C, 3, 16, 698.82\nt07, B, 4, 28, 548.71\nt07, C, 4, 12, 834.60\nt08, B, 1, 31, 537.57\nt08, C, 1, 38, 506.07\nt08, B, 2, 20, 425.00\nt08, C, 2, 15, 380.94\nt08, B, 3, 32, 557.55\nt08, C, 3, 27, 554.20\nt08, B, 4, 39, 472.86\nt08, C, 4, 17, 660.34\nt09, C, 1, 37, 519.82\nt09, D, 1, 34, 525.56\nt09, C, 2, 23, 389.87\nt09, D, 2, 23, 396.79\nt09, C, 3, 25, 561.33\nt09, D, 3, 22, 553.90\nt09, C, 4, 23, 587.23\nt09, D, 4, 20, 574.72\nt10, C, 1, 33, 523.90\nt10, D, 1, 32, 544.17\nt10, C, 2, 22, 415.04\nt10, D, 2, 17, 415.26\nt10, C, 3, 21, 626.65\nt10, D, 3, 23, 613.62\nt10, C, 4, 16, 742.71\nt10, D, 4, 12, 785.58\nt11, A, 1, 43, 509.57\nt11, D, 1, 47, 504.29\nt11, A, 2, 34, 374.07\nt11, D, 2, 26, 367.07\nt11, A, 3, 30, 462.81\nt11, D, 3, 26, 497.76\nt11, A, 4, 22, 419.72\nt11, D, 4, 15, 562.76",
+      "truth": {
+        "1": {
+          "B": -0.5,
+          "C": 0,
+          "D": 0.2
+        },
+        "2": {
+          "B": -0.3,
+          "C": -0.2,
+          "D": 0.2
+        },
+        "3": {
+          "B": 0,
+          "C": -0.4,
+          "D": 0
+        },
+        "4": {
+          "B": 0.2,
+          "C": -0.4,
+          "D": 0
+        }
+      },
+      "expect": []
+    },
+    {
+      "id": "C08",
+      "desc": "tau^2 = 0 (identical trials per comparison)",
+      "cc": [
+        0.5
+      ],
+      "models": [
+        "fe",
+        "re"
+      ],
+      "rows": [
+        {
+          "study": "t01",
+          "treatment": "A",
+          "interval": "1",
+          "events": 31,
+          "ptime": 900
+        },
+        {
+          "study": "t01",
+          "treatment": "B",
+          "interval": "1",
+          "events": 21,
+          "ptime": 900
+        },
+        {
+          "study": "t02",
+          "treatment": "A",
+          "interval": "1",
+          "events": 31,
+          "ptime": 900
+        },
+        {
+          "study": "t02",
+          "treatment": "B",
+          "interval": "1",
+          "events": 21,
+          "ptime": 900
+        },
+        {
+          "study": "t03",
+          "treatment": "A",
+          "interval": "1",
+          "events": 24,
+          "ptime": 750
+        },
+        {
+          "study": "t03",
+          "treatment": "C",
+          "interval": "1",
+          "events": 30,
+          "ptime": 750
+        },
+        {
+          "study": "t04",
+          "treatment": "A",
+          "interval": "1",
+          "events": 24,
+          "ptime": 750
+        },
+        {
+          "study": "t04",
+          "treatment": "C",
+          "interval": "1",
+          "events": 30,
+          "ptime": 750
+        },
+        {
+          "study": "t01",
+          "treatment": "A",
+          "interval": "2",
+          "events": 32,
+          "ptime": 800
+        },
+        {
+          "study": "t01",
+          "treatment": "B",
+          "interval": "2",
+          "events": 22,
+          "ptime": 800
+        },
+        {
+          "study": "t02",
+          "treatment": "A",
+          "interval": "2",
+          "events": 32,
+          "ptime": 800
+        },
+        {
+          "study": "t02",
+          "treatment": "B",
+          "interval": "2",
+          "events": 22,
+          "ptime": 800
+        },
+        {
+          "study": "t03",
+          "treatment": "A",
+          "interval": "2",
+          "events": 23,
+          "ptime": 700
+        },
+        {
+          "study": "t03",
+          "treatment": "C",
+          "interval": "2",
+          "events": 29,
+          "ptime": 700
+        },
+        {
+          "study": "t04",
+          "treatment": "A",
+          "interval": "2",
+          "events": 23,
+          "ptime": 700
+        },
+        {
+          "study": "t04",
+          "treatment": "C",
+          "interval": "2",
+          "events": 29,
+          "ptime": 700
+        }
+      ],
+      "text": "t01, A, 1, 31, 900.00\nt01, B, 1, 21, 900.00\nt02, A, 1, 31, 900.00\nt02, B, 1, 21, 900.00\nt03, A, 1, 24, 750.00\nt03, C, 1, 30, 750.00\nt04, A, 1, 24, 750.00\nt04, C, 1, 30, 750.00\nt01, A, 2, 32, 800.00\nt01, B, 2, 22, 800.00\nt02, A, 2, 32, 800.00\nt02, B, 2, 22, 800.00\nt03, A, 2, 23, 700.00\nt03, C, 2, 29, 700.00\nt04, A, 2, 23, 700.00\nt04, C, 2, 29, 700.00",
+      "truth": {},
+      "expect": []
+    },
+    {
+      "id": "C09",
+      "desc": "two treatments, two trials",
+      "cc": [
+        0.5
+      ],
+      "models": [
+        "fe",
+        "re"
+      ],
+      "rows": [
+        {
+          "study": "t01",
+          "treatment": "A",
+          "interval": "1",
+          "events": 37,
+          "ptime": 1003.27
+        },
+        {
+          "study": "t01",
+          "treatment": "B",
+          "interval": "1",
+          "events": 22,
+          "ptime": 1072.93
+        },
+        {
+          "study": "t01",
+          "treatment": "A",
+          "interval": "2",
+          "events": 25,
+          "ptime": 690.18
+        },
+        {
+          "study": "t01",
+          "treatment": "B",
+          "interval": "2",
+          "events": 28,
+          "ptime": 749.69
+        },
+        {
+          "study": "t01",
+          "treatment": "A",
+          "interval": "3",
+          "events": 20,
+          "ptime": 810.25
+        },
+        {
+          "study": "t01",
+          "treatment": "B",
+          "interval": "3",
+          "events": 36,
+          "ptime": 768.52
+        },
+        {
+          "study": "t02",
+          "treatment": "A",
+          "interval": "1",
+          "events": 65,
+          "ptime": 885.68
+        },
+        {
+          "study": "t02",
+          "treatment": "B",
+          "interval": "1",
+          "events": 53,
+          "ptime": 975.61
+        },
+        {
+          "study": "t02",
+          "treatment": "A",
+          "interval": "2",
+          "events": 38,
+          "ptime": 480.16
+        },
+        {
+          "study": "t02",
+          "treatment": "B",
+          "interval": "2",
+          "events": 44,
+          "ptime": 539.31
+        },
+        {
+          "study": "t02",
+          "treatment": "A",
+          "interval": "3",
+          "events": 22,
+          "ptime": 345.86
+        },
+        {
+          "study": "t02",
+          "treatment": "B",
+          "interval": "3",
+          "events": 26,
+          "ptime": 359.84
+        }
+      ],
+      "text": "t01, A, 1, 37, 1003.27\nt01, B, 1, 22, 1072.93\nt01, A, 2, 25, 690.18\nt01, B, 2, 28, 749.69\nt01, A, 3, 20, 810.25\nt01, B, 3, 36, 768.52\nt02, A, 1, 65, 885.68\nt02, B, 1, 53, 975.61\nt02, A, 2, 38, 480.16\nt02, B, 2, 44, 539.31\nt02, A, 3, 22, 345.86\nt02, B, 3, 26, 359.84",
+      "truth": {
+        "1": {
+          "B": -0.6
+        },
+        "2": {
+          "B": -0.1
+        },
+        "3": {
+          "B": 0.4
+        }
+      },
+      "expect": []
+    },
+    {
+      "id": "C10",
+      "desc": "disconnected network (A-B and C-D only)",
+      "cc": [
+        0.5
+      ],
+      "models": [
+        "fe",
+        "re"
+      ],
+      "rows": [
+        {
+          "study": "t01",
+          "treatment": "A",
+          "interval": "1",
+          "events": 41,
+          "ptime": 991.34
+        },
+        {
+          "study": "t01",
+          "treatment": "B",
+          "interval": "1",
+          "events": 30,
+          "ptime": 1022.76
+        },
+        {
+          "study": "t01",
+          "treatment": "A",
+          "interval": "2",
+          "events": 23,
+          "ptime": 688.19
+        },
+        {
+          "study": "t01",
+          "treatment": "B",
+          "interval": "2",
+          "events": 19,
+          "ptime": 714.15
+        },
+        {
+          "study": "t01",
+          "treatment": "A",
+          "interval": "3",
+          "events": 16,
+          "ptime": 794.56
+        },
+        {
+          "study": "t01",
+          "treatment": "B",
+          "interval": "3",
+          "events": 24,
+          "ptime": 774.14
+        },
+        {
+          "study": "t02",
+          "treatment": "A",
+          "interval": "1",
+          "events": 71,
+          "ptime": 929.86
+        },
+        {
+          "study": "t02",
+          "treatment": "B",
+          "interval": "1",
+          "events": 61,
+          "ptime": 916.05
+        },
+        {
+          "study": "t02",
+          "treatment": "A",
+          "interval": "2",
+          "events": 32,
+          "ptime": 493.51
+        },
+        {
+          "study": "t02",
+          "treatment": "B",
+          "interval": "2",
+          "events": 34,
+          "ptime": 498.73
+        },
+        {
+          "study": "t02",
+          "treatment": "A",
+          "interval": "3",
+          "events": 17,
+          "ptime": 441.38
+        },
+        {
+          "study": "t02",
+          "treatment": "B",
+          "interval": "3",
+          "events": 19,
+          "ptime": 405.49
+        },
+        {
+          "study": "t03",
+          "treatment": "C",
+          "interval": "1",
+          "events": 52,
+          "ptime": 933.15
+        },
+        {
+          "study": "t03",
+          "treatment": "D",
+          "interval": "1",
+          "events": 89,
+          "ptime": 829.16
+        },
+        {
+          "study": "t03",
+          "treatment": "C",
+          "interval": "2",
+          "events": 30,
+          "ptime": 552.65
+        },
+        {
+          "study": "t03",
+          "treatment": "D",
+          "interval": "2",
+          "events": 30,
+          "ptime": 432.83
+        },
+        {
+          "study": "t03",
+          "treatment": "C",
+          "interval": "3",
+          "events": 23,
+          "ptime": 547.88
+        },
+        {
+          "study": "t03",
+          "treatment": "D",
+          "interval": "3",
+          "events": 26,
+          "ptime": 389
+        },
+        {
+          "study": "t04",
+          "treatment": "C",
+          "interval": "1",
+          "events": 34,
+          "ptime": 995.14
+        },
+        {
+          "study": "t04",
+          "treatment": "D",
+          "interval": "1",
+          "events": 47,
+          "ptime": 983.68
+        },
+        {
+          "study": "t04",
+          "treatment": "C",
+          "interval": "2",
+          "events": 13,
+          "ptime": 745.8
+        },
+        {
+          "study": "t04",
+          "treatment": "D",
+          "interval": "2",
+          "events": 36,
+          "ptime": 616.47
+        },
+        {
+          "study": "t04",
+          "treatment": "C",
+          "interval": "3",
+          "events": 18,
+          "ptime": 892.95
+        },
+        {
+          "study": "t04",
+          "treatment": "D",
+          "interval": "3",
+          "events": 22,
+          "ptime": 539.11
+        }
+      ],
+      "text": "t01, A, 1, 41, 991.34\nt01, B, 1, 30, 1022.76\nt01, A, 2, 23, 688.19\nt01, B, 2, 19, 714.15\nt01, A, 3, 16, 794.56\nt01, B, 3, 24, 774.14\nt02, A, 1, 71, 929.86\nt02, B, 1, 61, 916.05\nt02, A, 2, 32, 493.51\nt02, B, 2, 34, 498.73\nt02, A, 3, 17, 441.38\nt02, B, 3, 19, 405.49\nt03, C, 1, 52, 933.15\nt03, D, 1, 89, 829.16\nt03, C, 2, 30, 552.65\nt03, D, 2, 30, 432.83\nt03, C, 3, 23, 547.88\nt03, D, 3, 26, 389.00\nt04, C, 1, 34, 995.14\nt04, D, 1, 47, 983.68\nt04, C, 2, 13, 745.80\nt04, D, 2, 36, 616.47\nt04, C, 3, 18, 892.95\nt04, D, 3, 22, 539.11",
+      "truth": {},
+      "expect": {
+        "refused": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    },
+    {
+      "id": "C11",
+      "desc": "single arm of one trial in interval 3",
+      "cc": [
+        0.5
+      ],
+      "models": [
+        "fe",
+        "re"
+      ],
+      "rows": [
+        {
+          "study": "t01",
+          "treatment": "A",
+          "interval": "1",
+          "events": 55,
+          "ptime": 967.38
+        },
+        {
+          "study": "t01",
+          "treatment": "B",
+          "interval": "1",
+          "events": 43,
+          "ptime": 961.24
+        },
+        {
+          "study": "t01",
+          "treatment": "A",
+          "interval": "2",
+          "events": 25,
+          "ptime": 619.47
+        },
+        {
+          "study": "t01",
+          "treatment": "B",
+          "interval": "2",
+          "events": 20,
+          "ptime": 689.25
+        },
+        {
+          "study": "t01",
+          "treatment": "A",
+          "interval": "3",
+          "events": 22,
+          "ptime": 561.1
+        },
+        {
+          "study": "t01",
+          "treatment": "B",
+          "interval": "3",
+          "events": 26,
+          "ptime": 845.29
+        },
+        {
+          "study": "t02",
+          "treatment": "A",
+          "interval": "1",
+          "events": 38,
+          "ptime": 961.21
+        },
+        {
+          "study": "t02",
+          "treatment": "B",
+          "interval": "1",
+          "events": 32,
+          "ptime": 976.95
+        },
+        {
+          "study": "t02",
+          "treatment": "A",
+          "interval": "2",
+          "events": 16,
+          "ptime": 654.39
+        },
+        {
+          "study": "t02",
+          "treatment": "B",
+          "interval": "2",
+          "events": 18,
+          "ptime": 652.39
+        },
+        {
+          "study": "t02",
+          "treatment": "A",
+          "interval": "3",
+          "events": 21,
+          "ptime": 737
+        },
+        {
+          "study": "t02",
+          "treatment": "B",
+          "interval": "3",
+          "events": 21,
+          "ptime": 726.68
+        },
+        {
+          "study": "t03",
+          "treatment": "A",
+          "interval": "1",
+          "events": 60,
+          "ptime": 916.64
+        },
+        {
+          "study": "t03",
+          "treatment": "B",
+          "interval": "1",
+          "events": 52,
+          "ptime": 940.47
+        },
+        {
+          "study": "t03",
+          "treatment": "A",
+          "interval": "2",
+          "events": 27,
+          "ptime": 510.42
+        },
+        {
+          "study": "t03",
+          "treatment": "B",
+          "interval": "2",
+          "events": 29,
+          "ptime": 545.62
+        },
+        {
+          "study": "t03",
+          "treatment": "A",
+          "interval": "3",
+          "events": 20,
+          "ptime": 457.59
+        },
+        {
+          "study": "t03",
+          "treatment": "B",
+          "interval": "3",
+          "events": 24,
+          "ptime": 514.43
+        },
+        {
+          "study": "t04",
+          "treatment": "A",
+          "interval": "1",
+          "events": 61,
+          "ptime": 891.5
+        },
+        {
+          "study": "t04",
+          "treatment": "C",
+          "interval": "1",
+          "events": 29,
+          "ptime": 998.99
+        },
+        {
+          "study": "t04",
+          "treatment": "A",
+          "interval": "2",
+          "events": 23,
+          "ptime": 537.34
+        },
+        {
+          "study": "t04",
+          "treatment": "C",
+          "interval": "2",
+          "events": 22,
+          "ptime": 688.01
+        },
+        {
+          "study": "t04",
+          "treatment": "A",
+          "interval": "3",
+          "events": 23,
+          "ptime": 597.9
+        },
+        {
+          "study": "t04",
+          "treatment": "C",
+          "interval": "3",
+          "events": 17,
+          "ptime": 749.77
+        },
+        {
+          "study": "t05",
+          "treatment": "A",
+          "interval": "1",
+          "events": 53,
+          "ptime": 948.59
+        },
+        {
+          "study": "t05",
+          "treatment": "C",
+          "interval": "1",
+          "events": 45,
+          "ptime": 987.28
+        },
+        {
+          "study": "t05",
+          "treatment": "A",
+          "interval": "2",
+          "events": 33,
+          "ptime": 600.49
+        },
+        {
+          "study": "t05",
+          "treatment": "C",
+          "interval": "2",
+          "events": 22,
+          "ptime": 694.75
+        },
+        {
+          "study": "t05",
+          "treatment": "A",
+          "interval": "3",
+          "events": 22,
+          "ptime": 615
+        },
+        {
+          "study": "t05",
+          "treatment": "C",
+          "interval": "3",
+          "events": 26,
+          "ptime": 763.94
+        },
+        {
+          "study": "t06",
+          "treatment": "A",
+          "interval": "1",
+          "events": 60,
+          "ptime": 916.66
+        },
+        {
+          "study": "t06",
+          "treatment": "C",
+          "interval": "1",
+          "events": 46,
+          "ptime": 971.67
+        },
+        {
+          "study": "t06",
+          "treatment": "A",
+          "interval": "2",
+          "events": 26,
+          "ptime": 499.85
+        },
+        {
+          "study": "t06",
+          "treatment": "C",
+          "interval": "2",
+          "events": 26,
+          "ptime": 641.22
+        },
+        {
+          "study": "t06",
+          "treatment": "A",
+          "interval": "3",
+          "events": 22,
+          "ptime": 412.14
+        },
+        {
+          "study": "t06",
+          "treatment": "C",
+          "interval": "3",
+          "events": 25,
+          "ptime": 643.63
+        },
+        {
+          "study": "t07",
+          "treatment": "B",
+          "interval": "1",
+          "events": 44,
+          "ptime": 954.57
+        },
+        {
+          "study": "t07",
+          "treatment": "C",
+          "interval": "1",
+          "events": 41,
+          "ptime": 1015.31
+        },
+        {
+          "study": "t07",
+          "treatment": "B",
+          "interval": "2",
+          "events": 25,
+          "ptime": 645.56
+        },
+        {
+          "study": "t07",
+          "treatment": "C",
+          "interval": "2",
+          "events": 19,
+          "ptime": 648.81
+        },
+        {
+          "study": "t07",
+          "treatment": "B",
+          "interval": "3",
+          "events": 25,
+          "ptime": 697.9
+        },
+        {
+          "study": "t08",
+          "treatment": "B",
+          "interval": "1",
+          "events": 41,
+          "ptime": 999.41
+        },
+        {
+          "study": "t08",
+          "treatment": "C",
+          "interval": "1",
+          "events": 34,
+          "ptime": 971.48
+        },
+        {
+          "study": "t08",
+          "treatment": "B",
+          "interval": "2",
+          "events": 17,
+          "ptime": 662.82
+        },
+        {
+          "study": "t08",
+          "treatment": "C",
+          "interval": "2",
+          "events": 10,
+          "ptime": 707.09
+        },
+        {
+          "study": "t08",
+          "treatment": "B",
+          "interval": "3",
+          "events": 21,
+          "ptime": 717.96
+        },
+        {
+          "study": "t08",
+          "treatment": "C",
+          "interval": "3",
+          "events": 12,
+          "ptime": 920.53
+        },
+        {
+          "study": "t09",
+          "treatment": "C",
+          "interval": "1",
+          "events": 32,
+          "ptime": 1022.53
+        },
+        {
+          "study": "t09",
+          "treatment": "D",
+          "interval": "1",
+          "events": 62,
+          "ptime": 971.16
+        },
+        {
+          "study": "t09",
+          "treatment": "C",
+          "interval": "2",
+          "events": 15,
+          "ptime": 736.93
+        },
+        {
+          "study": "t09",
+          "treatment": "D",
+          "interval": "2",
+          "events": 34,
+          "ptime": 560.21
+        },
+        {
+          "study": "t09",
+          "treatment": "C",
+          "interval": "3",
+          "events": 20,
+          "ptime": 828.87
+        },
+        {
+          "study": "t09",
+          "treatment": "D",
+          "interval": "3",
+          "events": 18,
+          "ptime": 511.06
+        },
+        {
+          "study": "t10",
+          "treatment": "C",
+          "interval": "1",
+          "events": 47,
+          "ptime": 948.64
+        },
+        {
+          "study": "t10",
+          "treatment": "D",
+          "interval": "1",
+          "events": 79,
+          "ptime": 848.49
+        },
+        {
+          "study": "t10",
+          "treatment": "C",
+          "interval": "2",
+          "events": 22,
+          "ptime": 619.89
+        },
+        {
+          "study": "t10",
+          "treatment": "D",
+          "interval": "2",
+          "events": 30,
+          "ptime": 414.08
+        },
+        {
+          "study": "t10",
+          "treatment": "C",
+          "interval": "3",
+          "events": 17,
+          "ptime": 741.89
+        },
+        {
+          "study": "t10",
+          "treatment": "D",
+          "interval": "3",
+          "events": 24,
+          "ptime": 306.95
+        },
+        {
+          "study": "t11",
+          "treatment": "A",
+          "interval": "1",
+          "events": 59,
+          "ptime": 914.79
+        },
+        {
+          "study": "t11",
+          "treatment": "D",
+          "interval": "1",
+          "events": 68,
+          "ptime": 872.09
+        },
+        {
+          "study": "t11",
+          "treatment": "A",
+          "interval": "2",
+          "events": 30,
+          "ptime": 551.66
+        },
+        {
+          "study": "t11",
+          "treatment": "D",
+          "interval": "2",
+          "events": 40,
+          "ptime": 435.27
+        },
+        {
+          "study": "t11",
+          "treatment": "A",
+          "interval": "3",
+          "events": 28,
+          "ptime": 516.86
+        },
+        {
+          "study": "t11",
+          "treatment": "D",
+          "interval": "3",
+          "events": 26,
+          "ptime": 375.52
+        }
+      ],
+      "text": "t01, A, 1, 55, 967.38\nt01, B, 1, 43, 961.24\nt01, A, 2, 25, 619.47\nt01, B, 2, 20, 689.25\nt01, A, 3, 22, 561.10\nt01, B, 3, 26, 845.29\nt02, A, 1, 38, 961.21\nt02, B, 1, 32, 976.95\nt02, A, 2, 16, 654.39\nt02, B, 2, 18, 652.39\nt02, A, 3, 21, 737.00\nt02, B, 3, 21, 726.68\nt03, A, 1, 60, 916.64\nt03, B, 1, 52, 940.47\nt03, A, 2, 27, 510.42\nt03, B, 2, 29, 545.62\nt03, A, 3, 20, 457.59\nt03, B, 3, 24, 514.43\nt04, A, 1, 61, 891.50\nt04, C, 1, 29, 998.99\nt04, A, 2, 23, 537.34\nt04, C, 2, 22, 688.01\nt04, A, 3, 23, 597.90\nt04, C, 3, 17, 749.77\nt05, A, 1, 53, 948.59\nt05, C, 1, 45, 987.28\nt05, A, 2, 33, 600.49\nt05, C, 2, 22, 694.75\nt05, A, 3, 22, 615.00\nt05, C, 3, 26, 763.94\nt06, A, 1, 60, 916.66\nt06, C, 1, 46, 971.67\nt06, A, 2, 26, 499.85\nt06, C, 2, 26, 641.22\nt06, A, 3, 22, 412.14\nt06, C, 3, 25, 643.63\nt07, B, 1, 44, 954.57\nt07, C, 1, 41, 1015.31\nt07, B, 2, 25, 645.56\nt07, C, 2, 19, 648.81\nt07, B, 3, 25, 697.90\nt08, B, 1, 41, 999.41\nt08, C, 1, 34, 971.48\nt08, B, 2, 17, 662.82\nt08, C, 2, 10, 707.09\nt08, B, 3, 21, 717.96\nt08, C, 3, 12, 920.53\nt09, C, 1, 32, 1022.53\nt09, D, 1, 62, 971.16\nt09, C, 2, 15, 736.93\nt09, D, 2, 34, 560.21\nt09, C, 3, 20, 828.87\nt09, D, 3, 18, 511.06\nt10, C, 1, 47, 948.64\nt10, D, 1, 79, 848.49\nt10, C, 2, 22, 619.89\nt10, D, 2, 30, 414.08\nt10, C, 3, 17, 741.89\nt10, D, 3, 24, 306.95\nt11, A, 1, 59, 914.79\nt11, D, 1, 68, 872.09\nt11, A, 2, 30, 551.66\nt11, D, 2, 40, 435.27\nt11, A, 3, 28, 516.86\nt11, D, 3, 26, 375.52",
+      "truth": {
+        "1": {
+          "B": -0.3,
+          "C": -0.5,
+          "D": 0.2
+        },
+        "2": {
+          "B": -0.3,
+          "C": -0.5,
+          "D": 0.2
+        },
+        "3": {
+          "B": -0.3,
+          "C": -0.5,
+          "D": 0.2
+        }
+      },
+      "expect": []
+    },
+    {
+      "id": "C12",
+      "desc": "network-wide reference A absent from interval 3",
+      "cc": [
+        0.5
+      ],
+      "models": [
+        "fe",
+        "re"
+      ],
+      "rows": [
+        {
+          "study": "t01",
+          "treatment": "A",
+          "interval": "1",
+          "events": 55,
+          "ptime": 962.96
+        },
+        {
+          "study": "t01",
+          "treatment": "B",
+          "interval": "1",
+          "events": 21,
+          "ptime": 1028.2
+        },
+        {
+          "study": "t01",
+          "treatment": "A",
+          "interval": "2",
+          "events": 25,
+          "ptime": 602.69
+        },
+        {
+          "study": "t01",
+          "treatment": "B",
+          "interval": "2",
+          "events": 24,
+          "ptime": 734.19
+        },
+        {
+          "study": "t02",
+          "treatment": "A",
+          "interval": "1",
+          "events": 48,
+          "ptime": 938.57
+        },
+        {
+          "study": "t02",
+          "treatment": "B",
+          "interval": "1",
+          "events": 25,
+          "ptime": 1009.64
+        },
+        {
+          "study": "t02",
+          "treatment": "A",
+          "interval": "2",
+          "events": 27,
+          "ptime": 614.92
+        },
+        {
+          "study": "t02",
+          "treatment": "B",
+          "interval": "2",
+          "events": 32,
+          "ptime": 686.09
+        },
+        {
+          "study": "t03",
+          "treatment": "A",
+          "interval": "1",
+          "events": 66,
+          "ptime": 915.86
+        },
+        {
+          "study": "t03",
+          "treatment": "C",
+          "interval": "1",
+          "events": 55,
+          "ptime": 898.95
+        },
+        {
+          "study": "t03",
+          "treatment": "A",
+          "interval": "2",
+          "events": 38,
+          "ptime": 511.48
+        },
+        {
+          "study": "t03",
+          "treatment": "C",
+          "interval": "2",
+          "events": 26,
+          "ptime": 542.63
+        },
+        {
+          "study": "t04",
+          "treatment": "A",
+          "interval": "1",
+          "events": 57,
+          "ptime": 928.36
+        },
+        {
+          "study": "t04",
+          "treatment": "C",
+          "interval": "1",
+          "events": 53,
+          "ptime": 969.92
+        },
+        {
+          "study": "t04",
+          "treatment": "A",
+          "interval": "2",
+          "events": 30,
+          "ptime": 492.8
+        },
+        {
+          "study": "t04",
+          "treatment": "C",
+          "interval": "2",
+          "events": 23,
+          "ptime": 623.08
+        },
+        {
+          "study": "t05",
+          "treatment": "B",
+          "interval": "1",
+          "events": 38,
+          "ptime": 981.77
+        },
+        {
+          "study": "t05",
+          "treatment": "C",
+          "interval": "1",
+          "events": 56,
+          "ptime": 933.13
+        },
+        {
+          "study": "t05",
+          "treatment": "B",
+          "interval": "2",
+          "events": 24,
+          "ptime": 647.4
+        },
+        {
+          "study": "t05",
+          "treatment": "C",
+          "interval": "2",
+          "events": 15,
+          "ptime": 622.42
+        },
+        {
+          "study": "t05",
+          "treatment": "B",
+          "interval": "3",
+          "events": 46,
+          "ptime": 482.19
+        },
+        {
+          "study": "t05",
+          "treatment": "C",
+          "interval": "3",
+          "events": 18,
+          "ptime": 648.23
+        },
+        {
+          "study": "t06",
+          "treatment": "B",
+          "interval": "1",
+          "events": 18,
+          "ptime": 1049.55
+        },
+        {
+          "study": "t06",
+          "treatment": "C",
+          "interval": "1",
+          "events": 47,
+          "ptime": 982.17
+        },
+        {
+          "study": "t06",
+          "treatment": "B",
+          "interval": "2",
+          "events": 31,
+          "ptime": 734.64
+        },
+        {
+          "study": "t06",
+          "treatment": "C",
+          "interval": "2",
+          "events": 17,
+          "ptime": 638.17
+        },
+        {
+          "study": "t06",
+          "treatment": "B",
+          "interval": "3",
+          "events": 26,
+          "ptime": 781.97
+        },
+        {
+          "study": "t06",
+          "treatment": "C",
+          "interval": "3",
+          "events": 9,
+          "ptime": 718.51
+        },
+        {
+          "study": "t07",
+          "treatment": "B",
+          "interval": "1",
+          "events": 28,
+          "ptime": 1016.28
+        },
+        {
+          "study": "t07",
+          "treatment": "D",
+          "interval": "1",
+          "events": 67,
+          "ptime": 919.59
+        },
+        {
+          "study": "t07",
+          "treatment": "B",
+          "interval": "2",
+          "events": 35,
+          "ptime": 653.23
+        },
+        {
+          "study": "t07",
+          "treatment": "D",
+          "interval": "2",
+          "events": 25,
+          "ptime": 524.53
+        },
+        {
+          "study": "t07",
+          "treatment": "B",
+          "interval": "3",
+          "events": 30,
+          "ptime": 634.46
+        },
+        {
+          "study": "t07",
+          "treatment": "D",
+          "interval": "3",
+          "events": 17,
+          "ptime": 593.11
+        },
+        {
+          "study": "t08",
+          "treatment": "B",
+          "interval": "1",
+          "events": 34,
+          "ptime": 1010.06
+        },
+        {
+          "study": "t08",
+          "treatment": "D",
+          "interval": "1",
+          "events": 71,
+          "ptime": 870.71
+        },
+        {
+          "study": "t08",
+          "treatment": "B",
+          "interval": "2",
+          "events": 26,
+          "ptime": 675.69
+        },
+        {
+          "study": "t08",
+          "treatment": "D",
+          "interval": "2",
+          "events": 29,
+          "ptime": 489.49
+        },
+        {
+          "study": "t08",
+          "treatment": "B",
+          "interval": "3",
+          "events": 32,
+          "ptime": 523.04
+        },
+        {
+          "study": "t08",
+          "treatment": "D",
+          "interval": "3",
+          "events": 14,
+          "ptime": 513.39
+        },
+        {
+          "study": "t09",
+          "treatment": "C",
+          "interval": "1",
+          "events": 49,
+          "ptime": 993.14
+        },
+        {
+          "study": "t09",
+          "treatment": "D",
+          "interval": "1",
+          "events": 56,
+          "ptime": 938.03
+        },
+        {
+          "study": "t09",
+          "treatment": "C",
+          "interval": "2",
+          "events": 21,
+          "ptime": 638.69
+        },
+        {
+          "study": "t09",
+          "treatment": "D",
+          "interval": "2",
+          "events": 23,
+          "ptime": 574.92
+        },
+        {
+          "study": "t09",
+          "treatment": "C",
+          "interval": "3",
+          "events": 12,
+          "ptime": 781.87
+        },
+        {
+          "study": "t09",
+          "treatment": "D",
+          "interval": "3",
+          "events": 18,
+          "ptime": 544.9
+        }
+      ],
+      "text": "t01, A, 1, 55, 962.96\nt01, B, 1, 21, 1028.20\nt01, A, 2, 25, 602.69\nt01, B, 2, 24, 734.19\nt02, A, 1, 48, 938.57\nt02, B, 1, 25, 1009.64\nt02, A, 2, 27, 614.92\nt02, B, 2, 32, 686.09\nt03, A, 1, 66, 915.86\nt03, C, 1, 55, 898.95\nt03, A, 2, 38, 511.48\nt03, C, 2, 26, 542.63\nt04, A, 1, 57, 928.36\nt04, C, 1, 53, 969.92\nt04, A, 2, 30, 492.80\nt04, C, 2, 23, 623.08\nt05, B, 1, 38, 981.77\nt05, C, 1, 56, 933.13\nt05, B, 2, 24, 647.40\nt05, C, 2, 15, 622.42\nt05, B, 3, 46, 482.19\nt05, C, 3, 18, 648.23\nt06, B, 1, 18, 1049.55\nt06, C, 1, 47, 982.17\nt06, B, 2, 31, 734.64\nt06, C, 2, 17, 638.17\nt06, B, 3, 26, 781.97\nt06, C, 3, 9, 718.51\nt07, B, 1, 28, 1016.28\nt07, D, 1, 67, 919.59\nt07, B, 2, 35, 653.23\nt07, D, 2, 25, 524.53\nt07, B, 3, 30, 634.46\nt07, D, 3, 17, 593.11\nt08, B, 1, 34, 1010.06\nt08, D, 1, 71, 870.71\nt08, B, 2, 26, 675.69\nt08, D, 2, 29, 489.49\nt08, B, 3, 32, 523.04\nt08, D, 3, 14, 513.39\nt09, C, 1, 49, 993.14\nt09, D, 1, 56, 938.03\nt09, C, 2, 21, 638.69\nt09, D, 2, 23, 574.92\nt09, C, 3, 12, 781.87\nt09, D, 3, 18, 544.90",
+      "truth": {
+        "1": {
+          "B": -0.6,
+          "C": -0.2,
+          "D": 0.3
+        },
+        "2": {
+          "B": -0.1,
+          "C": -0.4,
+          "D": 0
+        },
+        "3": {
+          "B": 0.4,
+          "C": -0.6,
+          "D": -0.3
+        }
+      },
+      "expect": []
+    },
+    {
+      "id": "C13",
+      "desc": "zero-event arm in interval 1",
+      "cc": [
+        0.5,
+        0
+      ],
+      "models": [
+        "fe",
+        "re"
+      ],
+      "rows": [
+        {
+          "study": "t01",
+          "treatment": "A",
+          "interval": "1",
+          "events": 52,
+          "ptime": 945.05
+        },
+        {
+          "study": "t01",
+          "treatment": "B",
+          "interval": "1",
+          "events": 49,
+          "ptime": 966.26
+        },
+        {
+          "study": "t01",
+          "treatment": "A",
+          "interval": "2",
+          "events": 27,
+          "ptime": 636.1
+        },
+        {
+          "study": "t01",
+          "treatment": "B",
+          "interval": "2",
+          "events": 24,
+          "ptime": 620.51
+        },
+        {
+          "study": "t01",
+          "treatment": "A",
+          "interval": "3",
+          "events": 24,
+          "ptime": 738.3
+        },
+        {
+          "study": "t01",
+          "treatment": "B",
+          "interval": "3",
+          "events": 21,
+          "ptime": 701.79
+        },
+        {
+          "study": "t02",
+          "treatment": "A",
+          "interval": "1",
+          "events": 78,
+          "ptime": 868.4
+        },
+        {
+          "study": "t02",
+          "treatment": "B",
+          "interval": "1",
+          "events": 0,
+          "ptime": 996.45
+        },
+        {
+          "study": "t02",
+          "treatment": "A",
+          "interval": "2",
+          "events": 39,
+          "ptime": 411.47
+        },
+        {
+          "study": "t02",
+          "treatment": "B",
+          "interval": "2",
+          "events": 31,
+          "ptime": 637.47
+        },
+        {
+          "study": "t02",
+          "treatment": "A",
+          "interval": "3",
+          "events": 19,
+          "ptime": 300.45
+        },
+        {
+          "study": "t02",
+          "treatment": "B",
+          "interval": "3",
+          "events": 28,
+          "ptime": 595.3
+        },
+        {
+          "study": "t03",
+          "treatment": "A",
+          "interval": "1",
+          "events": 64,
+          "ptime": 913.24
+        },
+        {
+          "study": "t03",
+          "treatment": "C",
+          "interval": "1",
+          "events": 47,
+          "ptime": 966.69
+        },
+        {
+          "study": "t03",
+          "treatment": "A",
+          "interval": "2",
+          "events": 27,
+          "ptime": 533.78
+        },
+        {
+          "study": "t03",
+          "treatment": "C",
+          "interval": "2",
+          "events": 23,
+          "ptime": 605.45
+        },
+        {
+          "study": "t03",
+          "treatment": "A",
+          "interval": "3",
+          "events": 19,
+          "ptime": 520.54
+        },
+        {
+          "study": "t03",
+          "treatment": "C",
+          "interval": "3",
+          "events": 18,
+          "ptime": 634.95
+        },
+        {
+          "study": "t04",
+          "treatment": "A",
+          "interval": "1",
+          "events": 46,
+          "ptime": 906.63
+        },
+        {
+          "study": "t04",
+          "treatment": "C",
+          "interval": "1",
+          "events": 40,
+          "ptime": 1016.78
+        },
+        {
+          "study": "t04",
+          "treatment": "A",
+          "interval": "2",
+          "events": 26,
+          "ptime": 544.6
+        },
+        {
+          "study": "t04",
+          "treatment": "C",
+          "interval": "2",
+          "events": 20,
+          "ptime": 685.73
+        },
+        {
+          "study": "t04",
+          "treatment": "A",
+          "interval": "3",
+          "events": 21,
+          "ptime": 555.5
+        },
+        {
+          "study": "t04",
+          "treatment": "C",
+          "interval": "3",
+          "events": 16,
+          "ptime": 783.99
+        },
+        {
+          "study": "t05",
+          "treatment": "B",
+          "interval": "1",
+          "events": 50,
+          "ptime": 966.44
+        },
+        {
+          "study": "t05",
+          "treatment": "C",
+          "interval": "1",
+          "events": 54,
+          "ptime": 929.83
+        },
+        {
+          "study": "t05",
+          "treatment": "B",
+          "interval": "2",
+          "events": 38,
+          "ptime": 569.38
+        },
+        {
+          "study": "t05",
+          "treatment": "C",
+          "interval": "2",
+          "events": 21,
+          "ptime": 592.67
+        },
+        {
+          "study": "t05",
+          "treatment": "B",
+          "interval": "3",
+          "events": 19,
+          "ptime": 542.74
+        },
+        {
+          "study": "t05",
+          "treatment": "C",
+          "interval": "3",
+          "events": 25,
+          "ptime": 642.51
+        }
+      ],
+      "text": "t01, A, 1, 52, 945.05\nt01, B, 1, 49, 966.26\nt01, A, 2, 27, 636.10\nt01, B, 2, 24, 620.51\nt01, A, 3, 24, 738.30\nt01, B, 3, 21, 701.79\nt02, A, 1, 78, 868.40\nt02, B, 1, 0, 996.45\nt02, A, 2, 39, 411.47\nt02, B, 2, 31, 637.47\nt02, A, 3, 19, 300.45\nt02, B, 3, 28, 595.30\nt03, A, 1, 64, 913.24\nt03, C, 1, 47, 966.69\nt03, A, 2, 27, 533.78\nt03, C, 2, 23, 605.45\nt03, A, 3, 19, 520.54\nt03, C, 3, 18, 634.95\nt04, A, 1, 46, 906.63\nt04, C, 1, 40, 1016.78\nt04, A, 2, 26, 544.60\nt04, C, 2, 20, 685.73\nt04, A, 3, 21, 555.50\nt04, C, 3, 16, 783.99\nt05, B, 1, 50, 966.44\nt05, C, 1, 54, 929.83\nt05, B, 2, 38, 569.38\nt05, C, 2, 21, 592.67\nt05, B, 3, 19, 542.74\nt05, C, 3, 25, 642.51",
+      "truth": {},
+      "expect": {
+        "refused_cc0": [
+          "1"
+        ]
+      }
+    },
+    {
+      "id": "C14",
+      "desc": "C03 data with cc = 0.1 and cc = 0",
+      "cc": [
+        0.1,
+        0
+      ],
+      "models": [
+        "fe",
+        "re"
+      ],
+      "rows": [
+        {
+          "study": "t01",
+          "treatment": "A",
+          "interval": "1",
+          "events": 51,
+          "ptime": 973.04
+        },
+        {
+          "study": "t01",
+          "treatment": "B",
+          "interval": "1",
+          "events": 31,
+          "ptime": 1025.97
+        },
+        {
+          "study": "t01",
+          "treatment": "A",
+          "interval": "2",
+          "events": 35,
+          "ptime": 607.48
+        },
+        {
+          "study": "t01",
+          "treatment": "B",
+          "interval": "2",
+          "events": 28,
+          "ptime": 691.58
+        },
+        {
+          "study": "t01",
+          "treatment": "A",
+          "interval": "3",
+          "events": 26,
+          "ptime": 538.91
+        },
+        {
+          "study": "t01",
+          "treatment": "B",
+          "interval": "3",
+          "events": 10,
+          "ptime": 745.9
+        },
+        {
+          "study": "t02",
+          "treatment": "A",
+          "interval": "1",
+          "events": 45,
+          "ptime": 993.23
+        },
+        {
+          "study": "t02",
+          "treatment": "B",
+          "interval": "1",
+          "events": 33,
+          "ptime": 979.55
+        },
+        {
+          "study": "t02",
+          "treatment": "A",
+          "interval": "2",
+          "events": 23,
+          "ptime": 601.07
+        },
+        {
+          "study": "t02",
+          "treatment": "B",
+          "interval": "2",
+          "events": 17,
+          "ptime": 712.16
+        },
+        {
+          "study": "t02",
+          "treatment": "A",
+          "interval": "3",
+          "events": 16,
+          "ptime": 728.12
+        },
+        {
+          "study": "t02",
+          "treatment": "B",
+          "interval": "3",
+          "events": 20,
+          "ptime": 824.61
+        },
+        {
+          "study": "t03",
+          "treatment": "A",
+          "interval": "1",
+          "events": 62,
+          "ptime": 903.62
+        },
+        {
+          "study": "t03",
+          "treatment": "B",
+          "interval": "1",
+          "events": 43,
+          "ptime": 994.34
+        },
+        {
+          "study": "t03",
+          "treatment": "A",
+          "interval": "2",
+          "events": 35,
+          "ptime": 482.32
+        },
+        {
+          "study": "t03",
+          "treatment": "B",
+          "interval": "2",
+          "events": 29,
+          "ptime": 605.28
+        },
+        {
+          "study": "t03",
+          "treatment": "A",
+          "interval": "3",
+          "events": 21,
+          "ptime": 335.75
+        },
+        {
+          "study": "t03",
+          "treatment": "B",
+          "interval": "3",
+          "events": 30,
+          "ptime": 667.21
+        },
+        {
+          "study": "t04",
+          "treatment": "A",
+          "interval": "1",
+          "events": 49,
+          "ptime": 981.89
+        },
+        {
+          "study": "t04",
+          "treatment": "C",
+          "interval": "1",
+          "events": 39,
+          "ptime": 976.36
+        },
+        {
+          "study": "t04",
+          "treatment": "A",
+          "interval": "2",
+          "events": 30,
+          "ptime": 597.37
+        },
+        {
+          "study": "t04",
+          "treatment": "C",
+          "interval": "2",
+          "events": 19,
+          "ptime": 668.13
+        },
+        {
+          "study": "t04",
+          "treatment": "A",
+          "interval": "3",
+          "events": 19,
+          "ptime": 625.99
+        },
+        {
+          "study": "t04",
+          "treatment": "C",
+          "interval": "3",
+          "events": 13,
+          "ptime": 728.66
+        },
+        {
+          "study": "t05",
+          "treatment": "A",
+          "interval": "1",
+          "events": 59,
+          "ptime": 939.92
+        },
+        {
+          "study": "t05",
+          "treatment": "C",
+          "interval": "1",
+          "events": 40,
+          "ptime": 1001.14
+        },
+        {
+          "study": "t05",
+          "treatment": "A",
+          "interval": "2",
+          "events": 38,
+          "ptime": 519.08
+        },
+        {
+          "study": "t05",
+          "treatment": "C",
+          "interval": "2",
+          "events": 21,
+          "ptime": 670.39
+        },
+        {
+          "study": "t05",
+          "treatment": "A",
+          "interval": "3",
+          "events": 17,
+          "ptime": 467.06
+        },
+        {
+          "study": "t05",
+          "treatment": "C",
+          "interval": "3",
+          "events": 26,
+          "ptime": 686.83
+        },
+        {
+          "study": "t06",
+          "treatment": "A",
+          "interval": "1",
+          "events": 73,
+          "ptime": 869.41
+        },
+        {
+          "study": "t06",
+          "treatment": "C",
+          "interval": "1",
+          "events": 52,
+          "ptime": 995.14
+        },
+        {
+          "study": "t06",
+          "treatment": "A",
+          "interval": "2",
+          "events": 30,
+          "ptime": 473.31
+        },
+        {
+          "study": "t06",
+          "treatment": "C",
+          "interval": "2",
+          "events": 25,
+          "ptime": 615.56
+        },
+        {
+          "study": "t06",
+          "treatment": "A",
+          "interval": "3",
+          "events": 28,
+          "ptime": 446.64
+        },
+        {
+          "study": "t06",
+          "treatment": "C",
+          "interval": "3",
+          "events": 27,
+          "ptime": 685.01
+        },
+        {
+          "study": "t07",
+          "treatment": "B",
+          "interval": "1",
+          "events": 47,
+          "ptime": 958.89
+        },
+        {
+          "study": "t07",
+          "treatment": "C",
+          "interval": "1",
+          "events": 34,
+          "ptime": 1006.86
+        },
+        {
+          "study": "t07",
+          "treatment": "B",
+          "interval": "2",
+          "events": 23,
+          "ptime": 586.05
+        },
+        {
+          "study": "t07",
+          "treatment": "C",
+          "interval": "2",
+          "events": 23,
+          "ptime": 665.7
+        },
+        {
+          "study": "t07",
+          "treatment": "B",
+          "interval": "3",
+          "events": 22,
+          "ptime": 605.51
+        },
+        {
+          "study": "t07",
+          "treatment": "C",
+          "interval": "3",
+          "events": 16,
+          "ptime": 788.95
+        },
+        {
+          "study": "t08",
+          "treatment": "B",
+          "interval": "1",
+          "events": 46,
+          "ptime": 976.28
+        },
+        {
+          "study": "t08",
+          "treatment": "C",
+          "interval": "1",
+          "events": 41,
+          "ptime": 962.49
+        },
+        {
+          "study": "t08",
+          "treatment": "B",
+          "interval": "2",
+          "events": 26,
+          "ptime": 610.94
+        },
+        {
+          "study": "t08",
+          "treatment": "C",
+          "interval": "2",
+          "events": 24,
+          "ptime": 675.53
+        },
+        {
+          "study": "t08",
+          "treatment": "B",
+          "interval": "3",
+          "events": 13,
+          "ptime": 679
+        },
+        {
+          "study": "t08",
+          "treatment": "C",
+          "interval": "3",
+          "events": 23,
+          "ptime": 667.97
+        },
+        {
+          "study": "t09",
+          "treatment": "C",
+          "interval": "1",
+          "events": 36,
+          "ptime": 994.88
+        },
+        {
+          "study": "t09",
+          "treatment": "D",
+          "interval": "1",
+          "events": 49,
+          "ptime": 962.31
+        },
+        {
+          "study": "t09",
+          "treatment": "C",
+          "interval": "2",
+          "events": 16,
+          "ptime": 746.21
+        },
+        {
+          "study": "t09",
+          "treatment": "D",
+          "interval": "2",
+          "events": 28,
+          "ptime": 589.12
+        },
+        {
+          "study": "t09",
+          "treatment": "C",
+          "interval": "3",
+          "events": 17,
+          "ptime": 953.85
+        },
+        {
+          "study": "t09",
+          "treatment": "D",
+          "interval": "3",
+          "events": 22,
+          "ptime": 581.3
+        },
+        {
+          "study": "t10",
+          "treatment": "C",
+          "interval": "1",
+          "events": 47,
+          "ptime": 939.51
+        },
+        {
+          "study": "t10",
+          "treatment": "D",
+          "interval": "1",
+          "events": 54,
+          "ptime": 924.53
+        },
+        {
+          "study": "t10",
+          "treatment": "C",
+          "interval": "2",
+          "events": 21,
+          "ptime": 626.36
+        },
+        {
+          "study": "t10",
+          "treatment": "D",
+          "interval": "2",
+          "events": 32,
+          "ptime": 535.87
+        },
+        {
+          "study": "t10",
+          "treatment": "C",
+          "interval": "3",
+          "events": 12,
+          "ptime": 707.44
+        },
+        {
+          "study": "t10",
+          "treatment": "D",
+          "interval": "3",
+          "events": 30,
+          "ptime": 484.92
+        },
+        {
+          "study": "t11",
+          "treatment": "A",
+          "interval": "1",
+          "events": 65,
+          "ptime": 952.06
+        },
+        {
+          "study": "t11",
+          "treatment": "D",
+          "interval": "1",
+          "events": 62,
+          "ptime": 908.13
+        },
+        {
+          "study": "t11",
+          "treatment": "A",
+          "interval": "2",
+          "events": 23,
+          "ptime": 583.81
+        },
+        {
+          "study": "t11",
+          "treatment": "D",
+          "interval": "2",
+          "events": 32,
+          "ptime": 535.37
+        },
+        {
+          "study": "t11",
+          "treatment": "A",
+          "interval": "3",
+          "events": 24,
+          "ptime": 672.01
+        },
+        {
+          "study": "t11",
+          "treatment": "D",
+          "interval": "3",
+          "events": 17,
+          "ptime": 503.73
+        }
+      ],
+      "text": "t01, A, 1, 51, 973.04\nt01, B, 1, 31, 1025.97\nt01, A, 2, 35, 607.48\nt01, B, 2, 28, 691.58\nt01, A, 3, 26, 538.91\nt01, B, 3, 10, 745.90\nt02, A, 1, 45, 993.23\nt02, B, 1, 33, 979.55\nt02, A, 2, 23, 601.07\nt02, B, 2, 17, 712.16\nt02, A, 3, 16, 728.12\nt02, B, 3, 20, 824.61\nt03, A, 1, 62, 903.62\nt03, B, 1, 43, 994.34\nt03, A, 2, 35, 482.32\nt03, B, 2, 29, 605.28\nt03, A, 3, 21, 335.75\nt03, B, 3, 30, 667.21\nt04, A, 1, 49, 981.89\nt04, C, 1, 39, 976.36\nt04, A, 2, 30, 597.37\nt04, C, 2, 19, 668.13\nt04, A, 3, 19, 625.99\nt04, C, 3, 13, 728.66\nt05, A, 1, 59, 939.92\nt05, C, 1, 40, 1001.14\nt05, A, 2, 38, 519.08\nt05, C, 2, 21, 670.39\nt05, A, 3, 17, 467.06\nt05, C, 3, 26, 686.83\nt06, A, 1, 73, 869.41\nt06, C, 1, 52, 995.14\nt06, A, 2, 30, 473.31\nt06, C, 2, 25, 615.56\nt06, A, 3, 28, 446.64\nt06, C, 3, 27, 685.01\nt07, B, 1, 47, 958.89\nt07, C, 1, 34, 1006.86\nt07, B, 2, 23, 586.05\nt07, C, 2, 23, 665.70\nt07, B, 3, 22, 605.51\nt07, C, 3, 16, 788.95\nt08, B, 1, 46, 976.28\nt08, C, 1, 41, 962.49\nt08, B, 2, 26, 610.94\nt08, C, 2, 24, 675.53\nt08, B, 3, 13, 679.00\nt08, C, 3, 23, 667.97\nt09, C, 1, 36, 994.88\nt09, D, 1, 49, 962.31\nt09, C, 2, 16, 746.21\nt09, D, 2, 28, 589.12\nt09, C, 3, 17, 953.85\nt09, D, 3, 22, 581.30\nt10, C, 1, 47, 939.51\nt10, D, 1, 54, 924.53\nt10, C, 2, 21, 626.36\nt10, D, 2, 32, 535.87\nt10, C, 3, 12, 707.44\nt10, D, 3, 30, 484.92\nt11, A, 1, 65, 952.06\nt11, D, 1, 62, 908.13\nt11, A, 2, 23, 583.81\nt11, D, 2, 32, 535.37\nt11, A, 3, 24, 672.01\nt11, D, 3, 17, 503.73",
+      "truth": {
+        "1": {
+          "B": -0.3,
+          "C": -0.5,
+          "D": 0.2
+        },
+        "2": {
+          "B": -0.3,
+          "C": -0.5,
+          "D": 0.2
+        },
+        "3": {
+          "B": -0.3,
+          "C": -0.5,
+          "D": 0.2
+        }
+      },
+      "expect": []
+    },
+    {
+      "id": "C15",
+      "desc": "the page's built-in example",
+      "cc": [
+        0.5
+      ],
+      "models": [
+        "fe",
+        "re"
+      ],
+      "rows": [
+        {
+          "study": "s1",
+          "treatment": "A",
+          "interval": "1",
+          "events": 40,
+          "ptime": 1000
+        },
+        {
+          "study": "s1",
+          "treatment": "B",
+          "interval": "1",
+          "events": 30,
+          "ptime": 1000
+        },
+        {
+          "study": "s2",
+          "treatment": "A",
+          "interval": "1",
+          "events": 45,
+          "ptime": 900
+        },
+        {
+          "study": "s2",
+          "treatment": "C",
+          "interval": "1",
+          "events": 20,
+          "ptime": 900
+        },
+        {
+          "study": "s3",
+          "treatment": "B",
+          "interval": "1",
+          "events": 28,
+          "ptime": 850
+        },
+        {
+          "study": "s3",
+          "treatment": "C",
+          "interval": "1",
+          "events": 22,
+          "ptime": 800
+        },
+        {
+          "study": "s1",
+          "treatment": "A",
+          "interval": "2",
+          "events": 20,
+          "ptime": 800
+        },
+        {
+          "study": "s1",
+          "treatment": "B",
+          "interval": "2",
+          "events": 35,
+          "ptime": 800
+        },
+        {
+          "study": "s2",
+          "treatment": "A",
+          "interval": "2",
+          "events": 25,
+          "ptime": 700
+        },
+        {
+          "study": "s2",
+          "treatment": "C",
+          "interval": "2",
+          "events": 30,
+          "ptime": 700
+        },
+        {
+          "study": "s3",
+          "treatment": "B",
+          "interval": "2",
+          "events": 33,
+          "ptime": 650
+        },
+        {
+          "study": "s3",
+          "treatment": "C",
+          "interval": "2",
+          "events": 24,
+          "ptime": 600
+        }
+      ],
+      "text": "s1, A, 1, 40, 1000.00\ns1, B, 1, 30, 1000.00\ns2, A, 1, 45, 900.00\ns2, C, 1, 20, 900.00\ns3, B, 1, 28, 850.00\ns3, C, 1, 22, 800.00\ns1, A, 2, 20, 800.00\ns1, B, 2, 35, 800.00\ns2, A, 2, 25, 700.00\ns2, C, 2, 30, 700.00\ns3, B, 2, 33, 650.00\ns3, C, 2, 24, 600.00",
+      "truth": {},
+      "expect": []
+    }
+  ]
+}

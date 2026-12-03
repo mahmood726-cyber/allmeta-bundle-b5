@@ -1,0 +1,60 @@
+{
+  "n_datasets": 15,
+  "n_errored": 0,
+  "engine_exponential": {
+    "median_RMST_exp_arm_pcterr": 4.4,
+    "within20pct": "13/15",
+    "median_median_exp_pcterr": 91.9
+  },
+  "shape_model_RMSTdiff_abs_err": {
+    "exponential": 19.6,
+    "weibull": 9.6
+  },
+  "shape_model_arm_RMST_pcterr": {
+    "exponential": 7.6,
+    "weibull": 6.6,
+    "exp_within20": "10/15",
+    "weibull_within20": "13/15"
+  },
+  "non_exponential_examples": [
+    {
+      "ds": "bmt",
+      "shape": 0.26,
+      "exp_RMST_err": 58.2,
+      "weibull_RMST_err": 14.4
+    },
+    {
+      "ds": "veteran",
+      "shape": 0.48,
+      "exp_RMST_err": 38.7,
+      "weibull_RMST_err": 15.7
+    },
+    {
+      "ds": "pharmacoSmoking",
+      "shape": 0.43,
+      "exp_RMST_err": 37.9,
+      "weibull_RMST_err": 3.4
+    },
+    {
+      "ds": "tongue",
+      "shape": 0.44,
+      "exp_RMST_err": 24.9,
+      "weibull_RMST_err": 12.1
+    },
+    {
+      "ds": "bfeed",
+      "shape": 0.64,
+      "exp_RMST_err": 20.6,
+      "weibull_RMST_err": 24.4
+    },
+    {
+      "ds": "myeloid",
+      "shape": 1,
+      "exp_RMST_err": 16.5,
+      "weibull_RMST_err": 16.5
+    }
+  ],
+  "note": "Tier B = median+HR parametric, NO KM curve. HR/median are inputs (circular); RMST tests the survival-shape assumption. Compared the engine exponential vs a closed-form 2-param Weibull fit from median + events/N (shape≈1 ⇒ exponential; <1 early-heavy, >1 early-light)."
+}
+
+--- stderr ---

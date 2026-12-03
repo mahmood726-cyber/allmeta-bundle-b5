@@ -1,0 +1,9 @@
+{
+  "title": "Reconstructing individual patient data from Kaplan-Meier curves in the browser: validation archive (km-reconstruction-reproducible)",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "Pre-registered validation of the allmeta km-reconstructor web page against R IPDfromKM 0.1.10 (Guyot et al. 2012) and survival 3.8.6, of three automated Kaplan-Meier curve extractors (kmcurve, wasserstein) against synthetic figures drawn from known IPD, and a worked example on a CC BY cardiology trial figure. Reconstructed data are pseudo-IPD. Validated source: <ALLMETA_RELEASE> (<ALLMETA_RELEASE_DOI>).",
+  "creators": [{"name": "Ahmad, Mahmood"}, {"name": "<CO-AUTHORS>"}],
+  "related_identifiers": [{"identifier": "<ALLMETA_RELEASE_DOI>", "relation": "isSupplementTo", "scheme": "doi"}]
+}

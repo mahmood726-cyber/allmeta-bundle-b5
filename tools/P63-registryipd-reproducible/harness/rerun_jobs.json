@@ -1,0 +1,11 @@
+[
+  ["goldstandard", "goldstandard_results.json", "", "ds"],
+  ["titman_qp", "titman_qp_results.json", "per_dataset", "ds"],
+  ["goldstandard_uncertainty", "goldstandard_uncertainty.json", "per_dataset", "ds"],
+  ["uncertainty_calibration", "uncertainty_calibration_results.json", "per_dataset", "ds"],
+  ["goldstandard_cr", "goldstandard_cr_results.json", "", "arm"],
+  ["sensitivity_anchors", "sensitivity_anchors.json", "by_K", "K"],
+  ["headtohead", "headtohead_results.json", "per_dataset", "ds"],
+  ["tierb_validation", "tierb_validation_results.json", "per_dataset", "ds"],
+  ["advanced_estimators", "advanced_estimators_results.json", "per_dataset", "ds"]
+]

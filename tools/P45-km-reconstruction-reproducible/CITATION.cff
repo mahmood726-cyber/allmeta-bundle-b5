@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this validation archive, please cite it as below."
+title: "Reconstructing individual patient data from Kaplan-Meier curves in the browser: validation archive (km-reconstruction-reproducible)"
+version: 1.0.0
+date-released: "<RELEASE_DATE>"
+doi: "<ARCHIVE_DOI>"
+license: MIT
+authors:
+  - family-names: Ahmad
+    given-names: Mahmood
+  - name: "<CO-AUTHORS: MMY, FA, HK, cardiologist co-author (open), AW - full names per authors_23-66.json paper 45>"
+references:
+  - type: software
+    title: "allmeta"
+    notes: "Validated source: <ALLMETA_RELEASE> (<ALLMETA_RELEASE_DOI>); original commit 72fe82d31b63b7ff3b2a1c8f32d864ae59d9e3d1, corrected commit <FIX_COMMIT> (local branch f1000/p45-km-reconstruction, not pushed)"
+  - type: software
+    title: "kmcurve"
+    notes: "<KMCURVE_RELEASE>; commit b33b683b905fd27e7d4a81c96550b3c9e3abfc91"
+  - type: software
+    title: "wasserstein"
+    notes: "<WASSERSTEIN_RELEASE>; commit ec7b9c8aa04f85e4f2d15cd0b55192bdb6cb28df"

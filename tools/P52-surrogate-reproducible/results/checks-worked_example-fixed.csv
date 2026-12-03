@@ -1,0 +1,62 @@
+"config","group","quantity","app","ref","pass","tie"
+"W1_ovarian_centres","worked_example","k","39","39",TRUE,FALSE
+"W1_ovarian_centres","worked_example","slope","0.94012214447596398","0.94012214447596398",TRUE,FALSE
+"W1_ovarian_centres","worked_example","intercept","0.035413198269196561","0.035413198269196602",TRUE,FALSE
+"W1_ovarian_centres","worked_example","r2_naive","0.90857965484227166","0.90857965484227199",TRUE,FALSE
+"W1_ovarian_centres","worked_example","pearson","0.94804908830679724","0.94804908830679802",TRUE,FALSE
+"W1_ovarian_centres","worked_example","Q","30.834865454270734","30.834865454270702",TRUE,FALSE
+"W1_ovarian_centres","worked_example","df","38","38",TRUE,FALSE
+"W1_ovarian_centres","worked_example","i2","0","0",TRUE,FALSE
+"W1_ovarian_centres","worked_example","r2_adj","null","NA",TRUE,FALSE
+"W1_ovarian_centres","worked_example","ste","-0.037668720471355693","-0.0376687204713557",TRUE,FALSE
+"W1_ovarian_centres","worked_example","loo_min","0.8951117313208159","0.89511173132081601",TRUE,FALSE
+"W1_ovarian_centres","worked_example","loo_max","0.92575603341274693","0.92575603341274704",TRUE,FALSE
+"W1_ovarian_centres","worked_example","adj_degenerate","TRUE","TRUE",TRUE,FALSE
+"W1_ovarian_centres","worked_example","adj_reason present iff degenerate","TRUE","TRUE",TRUE,FALSE
+"W1_ovarian_centres","worked_example","loo[1]","Centre -4 0.90870261202697566","Centre -4 0.908702612026976",TRUE,FALSE
+"W1_ovarian_centres","worked_example","loo[2]","Centre -3 0.90857645333140125","Centre -3 0.90857645333140102",TRUE,FALSE
+"W1_ovarian_centres","worked_example","loo[3]","Centre 2 0.90911680772981363","Centre 2 0.90911680772981396",TRUE,FALSE
+"W1_ovarian_centres","worked_example","loo[4]","Centre 3 0.90838738432541","Centre 3 0.90838738432541",TRUE,FALSE
+"W1_ovarian_centres","worked_example","loo[5]","Centre 4 0.90514466985529818","Centre 4 0.90514466985529796",TRUE,FALSE
+"W1_ovarian_centres","worked_example","loo[6]","Centre 6 0.90100556285021571","Centre 6 0.90100556285021605",TRUE,FALSE
+"W1_ovarian_centres","worked_example","loo[7]","Centre 8 0.90956103921390075","Centre 8 0.90956103921390097",TRUE,FALSE
+"W1_ovarian_centres","worked_example","loo[8]","Centre 11 0.91425649797951336","Centre 11 0.91425649797951303",TRUE,FALSE
+"W1_ovarian_centres","worked_example","loo[9]","Centre 13 0.90870441441946359","Centre 13 0.90870441441946403",TRUE,FALSE
+"W1_ovarian_centres","worked_example","loo[10]","Centre 19 0.90894092959173856","Centre 19 0.908940929591738",TRUE,FALSE
+"W1_ovarian_centres","worked_example","loo[11]","Centre 20 0.90767576866879218","Centre 20 0.90767576866879196",TRUE,FALSE
+"W1_ovarian_centres","worked_example","loo[12]","Centre 21 0.91771291210678496","Centre 21 0.91771291210678496",TRUE,FALSE
+"W1_ovarian_centres","worked_example","loo[13]","Centre 22 0.90792875717618715","Centre 22 0.90792875717618704",TRUE,FALSE
+"W1_ovarian_centres","worked_example","loo[14]","Centre 26 0.90787660047394403","Centre 26 0.90787660047394403",TRUE,FALSE
+"W1_ovarian_centres","worked_example","loo[15]","Centre 29 0.90747036968460493","Centre 29 0.90747036968460504",TRUE,FALSE
+"W1_ovarian_centres","worked_example","loo[16]","Centre 31 0.9157017571460101","Centre 31 0.91570175714600999",TRUE,FALSE
+"W1_ovarian_centres","worked_example","loo[17]","Centre 34 0.9149840081374343","Centre 34 0.91498400813743397",TRUE,FALSE
+"W1_ovarian_centres","worked_example","loo[18]","Centre 37 0.90719077978995688","Centre 37 0.90719077978995699",TRUE,FALSE
+"W1_ovarian_centres","worked_example","loo[19]","Centre 38 0.90825691471476944","Centre 38 0.90825691471476899",TRUE,FALSE
+"W1_ovarian_centres","worked_example","loo[20]","Centre 41 0.90871574724784621","Centre 41 0.90871574724784598",TRUE,FALSE
+"W1_ovarian_centres","worked_example","loo[21]","Centre 46 0.90896489981128581","Centre 46 0.90896489981128603",TRUE,FALSE
+"W1_ovarian_centres","worked_example","loo[22]","Centre 47 0.90991535716255156","Centre 47 0.90991535716255201",TRUE,FALSE
+"W1_ovarian_centres","worked_example","loo[23]","Centre 49 0.89792725107020721","Centre 49 0.89792725107020699",TRUE,FALSE
+"W1_ovarian_centres","worked_example","loo[24]","Centre 55 0.8973680940306088","Centre 55 0.89736809403060902",TRUE,FALSE
+"W1_ovarian_centres","worked_example","loo[25]","Centre 57 0.90362065586015927","Centre 57 0.90362065586015905",TRUE,FALSE
+"W1_ovarian_centres","worked_example","loo[26]","Centre 61 0.90879255187592012","Centre 61 0.90879255187592001",TRUE,FALSE
+"W1_ovarian_centres","worked_example","loo[27]","Centre 63 0.90845197734366767","Centre 63 0.908451977343668",TRUE,FALSE
+"W1_ovarian_centres","worked_example","loo[28]","Centre 65 0.8951117313208159","Centre 65 0.89511173132081601",TRUE,FALSE
+"W1_ovarian_centres","worked_example","loo[29]","Centre 100 0.911955816502663","Centre 100 0.911955816502663",TRUE,FALSE
+"W1_ovarian_centres","worked_example","loo[30]","Centre 101 0.90765248343909888","Centre 101 0.90765248343909899",TRUE,FALSE
+"W1_ovarian_centres","worked_example","loo[31]","Centre 102 0.90500765968912078","Centre 102 0.905007659689121",TRUE,FALSE
+"W1_ovarian_centres","worked_example","loo[32]","Centre 103 0.92575603341274693","Centre 103 0.92575603341274704",TRUE,FALSE
+"W1_ovarian_centres","worked_example","loo[33]","Centre 104 0.90850051152336864","Centre 104 0.90850051152336897",TRUE,FALSE
+"W1_ovarian_centres","worked_example","loo[34]","Centre 105 0.90554598325729241","Centre 105 0.90554598325729196",TRUE,FALSE
+"W1_ovarian_centres","worked_example","loo[35]","Centre 106 0.91403207721069568","Centre 106 0.91403207721069601",TRUE,FALSE
+"W1_ovarian_centres","worked_example","loo[36]","Centre 107 0.90956384953057534","Centre 107 0.90956384953057501",TRUE,FALSE
+"W1_ovarian_centres","worked_example","loo[37]","Centre 108 0.91164151181958819","Centre 108 0.91164151181958797",TRUE,FALSE
+"W1_ovarian_centres","worked_example","loo[38]","Centre 109 0.90806140085385201","Centre 109 0.90806140085385201",TRUE,FALSE
+"W1_ovarian_centres","worked_example","loo[39]","Centre 111 0.9076467694920104","Centre 111 0.90764676949201095",TRUE,FALSE
+"W1_ovarian_centres","worked_example","display Adjusted R²","refused","refused",TRUE,FALSE
+"W1_ovarian_centres","worked_example","display Naive R²","0.91","0.91",TRUE,FALSE
+"W1_ovarian_centres","worked_example","display Pearson r","0.95","0.95",TRUE,FALSE
+"W1_ovarian_centres","worked_example","display I² (final)","0%","0%",TRUE,FALSE
+"W1_ovarian_centres","worked_example","display Slope","0.940","0.940",TRUE,FALSE
+"W1_ovarian_centres","worked_example","display STE","-0.04","-0.04",TRUE,FALSE
+"W1_ovarian_centres","worked_example","display leave-one-out range","0.90–0.93","0.90–0.93",TRUE,FALSE
+"W1_ovarian_centres","worked_example","display verdict class","bad","bad",TRUE,FALSE

@@ -1,0 +1,14 @@
+{
+  "title": "Network meta-analysis of time-to-event outcomes under non-proportional hazards in the browser: validation archive (nma-survival-reproducible)",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "Pre-registered validation of the allmeta nma-survival-nph web page (piecewise-exponential, interval-specific log-hazard-ratio network meta-analysis) against netmeta 3.7.0 run per time interval, on synthetic proportional and non-proportional hazards networks with known truth. Validated source: <ALLMETA_RELEASE> (<ALLMETA_RELEASE_DOI>).",
+  "creators": [
+    {"name": "Ahmad, Mahmood"}, {"name": "Agbeshie, Gabriel Kwaku"}, {"name": "Oyewole, Arun"},
+    {"name": "Muhumuza, Christine"}, {"name": "<ONCOLOGIST_COAUTHOR>"}, {"name": "Woo, Andrew"}
+  ],
+  "related_identifiers": [
+    {"identifier": "<ALLMETA_RELEASE_DOI>", "relation": "isSupplementTo", "scheme": "doi"}
+  ]
+}

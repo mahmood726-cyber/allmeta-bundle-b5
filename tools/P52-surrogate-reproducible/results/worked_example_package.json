@@ -1,0 +1,20 @@
+{
+  "centres_total": 50,
+  "centres_included": 39,
+  "excluded": {
+    "fewer than 3 patients in an arm": 11
+  },
+  "TwoStageSurvSurv_weighted_R2ht": {
+    "R2.ht": 0.918440250881021,
+    "Standard Error": 0.0260543402708143,
+    "CI lower limit": 0.867374682309273,
+    "CI upper limit": 0.969505819452768
+  },
+  "TwoStageSurvSurv_unweighted_R2ht": {
+    "R2.ht": 0.89879707383935,
+    "Standard Error": 0.0319817806268616,
+    "CI lower limit": 0.83611393564924,
+    "CI upper limit": 0.961480212029459
+  },
+  "TwoStageSurvSurv_centres_used": 39
+}

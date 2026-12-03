@@ -1,0 +1,1080 @@
+{
+  "summary": {
+    "n_datasets": 31,
+    "equal_density": {
+      "registry_exact_mean_logHR_err": 0.0625,
+      "registry_exact_median_logHR_err": 0.0421,
+      "digitized_noisy_mean_logHR_err": 0.0734,
+      "digitized_noisy_median_logHR_err": 0.0593,
+      "registry_le_digitized": "18/31",
+      "interpretation": "Same K points, one exact one pixel-noised: isolates the pure digitization-error cost."
+    },
+    "realistic": {
+      "registry_K8_exact_median_logHR_err": 0.0421,
+      "digitized_K25_noisy_median_logHR_err": 0.0372,
+      "registry_le_digitized": "15/31",
+      "interpretation": "Registry posts few exact anchors; a digitizer reads many noisy points. Real-world trade-off."
+    },
+    "noise_model": {
+      "survival_sigma_pp": 1,
+      "time_sigma_frac": 0.005,
+      "note": "Conservative: ~1 percentage-point survival error and 0.5% time error per digitized point, within the range reported for KM-figure digitization. Deterministic (seeded per dataset)."
+    }
+  },
+  "per_dataset": [
+    {
+      "ds": "gbsg",
+      "label": "GBSG breast cancer (recurrence-free survival, hormonal Rx)",
+      "true_HR": 0.695,
+      "equal_density_K": 8,
+      "registry_exact": {
+        "HR": 0.712,
+        "logHR_err": 0.024,
+        "median_pcterr": 3.9,
+        "RMSTdiff_err": 6.71
+      },
+      "digitized_noisy": {
+        "HR": 0.729,
+        "logHR_err": 0.0478,
+        "median_pcterr": 5.4,
+        "RMSTdiff_err": 1.17
+      },
+      "realistic": {
+        "registry_K": 8,
+        "digitized_K": 25,
+        "registry_exact": {
+          "HR": 0.712,
+          "logHR_err": 0.024,
+          "median_pcterr": 3.9,
+          "RMSTdiff_err": 6.71
+        },
+        "digitized_noisy": {
+          "HR": 0.705,
+          "logHR_err": 0.015,
+          "median_pcterr": 0.7,
+          "RMSTdiff_err": 0.18
+        }
+      }
+    },
+    {
+      "ds": "veteran",
+      "label": "Veterans lung cancer (overall survival, treatment)",
+      "true_HR": 1.016,
+      "equal_density_K": 8,
+      "registry_exact": {
+        "HR": 0.919,
+        "logHR_err": 0.1005,
+        "median_pcterr": 56,
+        "RMSTdiff_err": 11.16
+      },
+      "digitized_noisy": {
+        "HR": 0.875,
+        "logHR_err": 0.1499,
+        "median_pcterr": 68.8,
+        "RMSTdiff_err": 19.06
+      },
+      "realistic": {
+        "registry_K": 8,
+        "digitized_K": 25,
+        "registry_exact": {
+          "HR": 0.919,
+          "logHR_err": 0.1005,
+          "median_pcterr": 56,
+          "RMSTdiff_err": 11.16
+        },
+        "digitized_noisy": {
+          "HR": 1.031,
+          "logHR_err": 0.014,
+          "median_pcterr": 17.2,
+          "RMSTdiff_err": 5.02
+        }
+      }
+    },
+    {
+      "ds": "rotterdam",
+      "label": "Rotterdam breast cancer (overall survival, hormonal Rx)",
+      "true_HR": 1.495,
+      "equal_density_K": 8,
+      "registry_exact": {
+        "HR": 1.315,
+        "logHR_err": 0.129,
+        "median_pcterr": 3.1,
+        "RMSTdiff_err": 22.31
+      },
+      "digitized_noisy": {
+        "HR": 1.323,
+        "logHR_err": 0.1224,
+        "median_pcterr": 0.1,
+        "RMSTdiff_err": 47.78
+      },
+      "realistic": {
+        "registry_K": 8,
+        "digitized_K": 25,
+        "registry_exact": {
+          "HR": 1.315,
+          "logHR_err": 0.129,
+          "median_pcterr": 3.1,
+          "RMSTdiff_err": 22.31
+        },
+        "digitized_noisy": {
+          "HR": 1.305,
+          "logHR_err": 0.1363,
+          "median_pcterr": 4.2,
+          "RMSTdiff_err": 12.22
+        }
+      }
+    },
+    {
+      "ds": "pbc",
+      "label": "PBC primary biliary cirrhosis (OS, D-penicillamine vs placebo)",
+      "true_HR": 0.944,
+      "equal_density_K": 8,
+      "registry_exact": {
+        "HR": 0.906,
+        "logHR_err": 0.0421,
+        "median_pcterr": 2.7,
+        "RMSTdiff_err": 49.83
+      },
+      "digitized_noisy": {
+        "HR": 0.905,
+        "logHR_err": 0.0423,
+        "median_pcterr": 1.8,
+        "RMSTdiff_err": 48.53
+      },
+      "realistic": {
+        "registry_K": 8,
+        "digitized_K": 25,
+        "registry_exact": {
+          "HR": 0.906,
+          "logHR_err": 0.0421,
+          "median_pcterr": 2.7,
+          "RMSTdiff_err": 49.83
+        },
+        "digitized_noisy": {
+          "HR": 0.94,
+          "logHR_err": 0.0047,
+          "median_pcterr": 1.6,
+          "RMSTdiff_err": 15.79
+        }
+      }
+    },
+    {
+      "ds": "diabetic",
+      "label": "Diabetic retinopathy (time to vision loss, laser vs control)",
+      "true_HR": 0.46,
+      "equal_density_K": 8,
+      "registry_exact": {
+        "HR": 0.45,
+        "logHR_err": 0.0232,
+        "median_pcterr": null,
+        "RMSTdiff_err": 0.04
+      },
+      "digitized_noisy": {
+        "HR": 0.469,
+        "logHR_err": 0.02,
+        "median_pcterr": null,
+        "RMSTdiff_err": 0.61
+      },
+      "realistic": {
+        "registry_K": 8,
+        "digitized_K": 25,
+        "registry_exact": {
+          "HR": 0.45,
+          "logHR_err": 0.0232,
+          "median_pcterr": null,
+          "RMSTdiff_err": 0.04
+        },
+        "digitized_noisy": {
+          "HR": 0.439,
+          "logHR_err": 0.0482,
+          "median_pcterr": null,
+          "RMSTdiff_err": 0.27
+        }
+      }
+    },
+    {
+      "ds": "nwtco",
+      "label": "NWTSG Wilms tumour (relapse, histology group)",
+      "true_HR": 5.115,
+      "equal_density_K": 8,
+      "registry_exact": {
+        "HR": 4.922,
+        "logHR_err": 0.0385,
+        "median_pcterr": null,
+        "RMSTdiff_err": 47.15
+      },
+      "digitized_noisy": {
+        "HR": 4.873,
+        "logHR_err": 0.0484,
+        "median_pcterr": null,
+        "RMSTdiff_err": 21.65
+      },
+      "realistic": {
+        "registry_K": 8,
+        "digitized_K": 25,
+        "registry_exact": {
+          "HR": 4.922,
+          "logHR_err": 0.0385,
+          "median_pcterr": null,
+          "RMSTdiff_err": 47.15
+        },
+        "digitized_noisy": {
+          "HR": 4.928,
+          "logHR_err": 0.0372,
+          "median_pcterr": null,
+          "RMSTdiff_err": 16.36
+        }
+      }
+    },
+    {
+      "ds": "myeloid",
+      "label": "Myeloid AML RCT (overall survival, trt A vs B)",
+      "true_HR": 0.708,
+      "equal_density_K": 8,
+      "registry_exact": {
+        "HR": 0.727,
+        "logHR_err": 0.0267,
+        "median_pcterr": 5.4,
+        "RMSTdiff_err": 5.25
+      },
+      "digitized_noisy": {
+        "HR": 0.703,
+        "logHR_err": 0.0074,
+        "median_pcterr": 2.8,
+        "RMSTdiff_err": 18.08
+      },
+      "realistic": {
+        "registry_K": 8,
+        "digitized_K": 25,
+        "registry_exact": {
+          "HR": 0.727,
+          "logHR_err": 0.0267,
+          "median_pcterr": 5.4,
+          "RMSTdiff_err": 5.25
+        },
+        "digitized_noisy": {
+          "HR": 0.722,
+          "logHR_err": 0.0197,
+          "median_pcterr": 1.3,
+          "RMSTdiff_err": 8.85
+        }
+      }
+    },
+    {
+      "ds": "kidtran",
+      "label": "Kidney transplant (graft survival, by sex)",
+      "true_HR": 0.907,
+      "equal_density_K": 8,
+      "registry_exact": {
+        "HR": 0.861,
+        "logHR_err": 0.0524,
+        "median_pcterr": null,
+        "RMSTdiff_err": 9.02
+      },
+      "digitized_noisy": {
+        "HR": 0.917,
+        "logHR_err": 0.0107,
+        "median_pcterr": null,
+        "RMSTdiff_err": 11.1
+      },
+      "realistic": {
+        "registry_K": 8,
+        "digitized_K": 25,
+        "registry_exact": {
+          "HR": 0.861,
+          "logHR_err": 0.0524,
+          "median_pcterr": null,
+          "RMSTdiff_err": 9.02
+        },
+        "digitized_noisy": {
+          "HR": 0.897,
+          "logHR_err": 0.0113,
+          "median_pcterr": null,
+          "RMSTdiff_err": 0.32
+        }
+      }
+    },
+    {
+      "ds": "udca2",
+      "label": "UDCA in PBC RCT (progression, UDCA vs placebo)",
+      "true_HR": 0.445,
+      "equal_density_K": 8,
+      "registry_exact": {
+        "HR": 0.417,
+        "logHR_err": 0.0657,
+        "median_pcterr": null,
+        "RMSTdiff_err": 0.93
+      },
+      "digitized_noisy": {
+        "HR": 0.439,
+        "logHR_err": 0.0133,
+        "median_pcterr": null,
+        "RMSTdiff_err": 3.31
+      },
+      "realistic": {
+        "registry_K": 8,
+        "digitized_K": 25,
+        "registry_exact": {
+          "HR": 0.417,
+          "logHR_err": 0.0657,
+          "median_pcterr": null,
+          "RMSTdiff_err": 0.93
+        },
+        "digitized_noisy": {
+          "HR": 0.407,
+          "logHR_err": 0.0882,
+          "median_pcterr": null,
+          "RMSTdiff_err": 5
+        }
+      }
+    },
+    {
+      "ds": "retinopathy",
+      "label": "Diabetic retinopathy (laser, time to vision loss)",
+      "true_HR": 0.46,
+      "equal_density_K": 8,
+      "registry_exact": {
+        "HR": 0.45,
+        "logHR_err": 0.0232,
+        "median_pcterr": null,
+        "RMSTdiff_err": 0.04
+      },
+      "digitized_noisy": {
+        "HR": 0.471,
+        "logHR_err": 0.0233,
+        "median_pcterr": null,
+        "RMSTdiff_err": 0.49
+      },
+      "realistic": {
+        "registry_K": 8,
+        "digitized_K": 25,
+        "registry_exact": {
+          "HR": 0.45,
+          "logHR_err": 0.0232,
+          "median_pcterr": null,
+          "RMSTdiff_err": 0.04
+        },
+        "digitized_noisy": {
+          "HR": 0.46,
+          "logHR_err": 0.0001,
+          "median_pcterr": null,
+          "RMSTdiff_err": 0.14
+        }
+      }
+    },
+    {
+      "ds": "mgus2",
+      "label": "MGUS cohort (death, by sex)",
+      "true_HR": 1.223,
+      "equal_density_K": 8,
+      "registry_exact": {
+        "HR": 1.202,
+        "logHR_err": 0.0169,
+        "median_pcterr": 0.2,
+        "RMSTdiff_err": 0.75
+      },
+      "digitized_noisy": {
+        "HR": 1.227,
+        "logHR_err": 0.0038,
+        "median_pcterr": 0.7,
+        "RMSTdiff_err": 1.58
+      },
+      "realistic": {
+        "registry_K": 8,
+        "digitized_K": 25,
+        "registry_exact": {
+          "HR": 1.202,
+          "logHR_err": 0.0169,
+          "median_pcterr": 0.2,
+          "RMSTdiff_err": 0.75
+        },
+        "digitized_noisy": {
+          "HR": 1.251,
+          "logHR_err": 0.0229,
+          "median_pcterr": 1.8,
+          "RMSTdiff_err": 1.98
+        }
+      }
+    },
+    {
+      "ds": "flchain",
+      "label": "Free light chain cohort (death, by sex)",
+      "true_HR": 1.1,
+      "equal_density_K": 8,
+      "registry_exact": {
+        "HR": 1.096,
+        "logHR_err": 0.0038,
+        "median_pcterr": null,
+        "RMSTdiff_err": 2.16
+      },
+      "digitized_noisy": {
+        "HR": 1.172,
+        "logHR_err": 0.0635,
+        "median_pcterr": null,
+        "RMSTdiff_err": 4.78
+      },
+      "realistic": {
+        "registry_K": 8,
+        "digitized_K": 25,
+        "registry_exact": {
+          "HR": 1.096,
+          "logHR_err": 0.0038,
+          "median_pcterr": null,
+          "RMSTdiff_err": 2.16
+        },
+        "digitized_noisy": {
+          "HR": 1.14,
+          "logHR_err": 0.0358,
+          "median_pcterr": null,
+          "RMSTdiff_err": 7.93
+        }
+      }
+    },
+    {
+      "ds": "nafld1",
+      "label": "NAFLD cohort (death, by sex)",
+      "true_HR": 1.05,
+      "equal_density_K": 8,
+      "registry_exact": {
+        "HR": 1.015,
+        "logHR_err": 0.0343,
+        "median_pcterr": null,
+        "RMSTdiff_err": 60.52
+      },
+      "digitized_noisy": {
+        "HR": 1.167,
+        "logHR_err": 0.1055,
+        "median_pcterr": null,
+        "RMSTdiff_err": 16.4
+      },
+      "realistic": {
+        "registry_K": 8,
+        "digitized_K": 25,
+        "registry_exact": {
+          "HR": 1.015,
+          "logHR_err": 0.0343,
+          "median_pcterr": null,
+          "RMSTdiff_err": 60.52
+        },
+        "digitized_noisy": {
+          "HR": 0.944,
+          "logHR_err": 0.106,
+          "median_pcterr": null,
+          "RMSTdiff_err": 25.57
+        }
+      }
+    },
+    {
+      "ds": "prostateSurvival",
+      "label": "Prostate cancer (cancer death, grade)",
+      "true_HR": 5.485,
+      "equal_density_K": 8,
+      "registry_exact": {
+        "HR": 5.765,
+        "logHR_err": 0.0498,
+        "median_pcterr": null,
+        "RMSTdiff_err": 0.47
+      },
+      "digitized_noisy": {
+        "HR": 6.353,
+        "logHR_err": 0.1468,
+        "median_pcterr": null,
+        "RMSTdiff_err": 0.45
+      },
+      "realistic": {
+        "registry_K": 8,
+        "digitized_K": 25,
+        "registry_exact": {
+          "HR": 5.765,
+          "logHR_err": 0.0498,
+          "median_pcterr": null,
+          "RMSTdiff_err": 0.47
+        },
+        "digitized_noisy": {
+          "HR": 4.606,
+          "logHR_err": 0.1746,
+          "median_pcterr": null,
+          "RMSTdiff_err": 0.14
+        }
+      }
+    },
+    {
+      "ds": "bmt",
+      "label": "Bone marrow transplant (DFS, risk group)",
+      "true_HR": 1.491,
+      "equal_density_K": 8,
+      "registry_exact": {
+        "HR": 1.331,
+        "logHR_err": 0.1134,
+        "median_pcterr": 51.2,
+        "RMSTdiff_err": 36.01
+      },
+      "digitized_noisy": {
+        "HR": 1.246,
+        "logHR_err": 0.1795,
+        "median_pcterr": 52.1,
+        "RMSTdiff_err": 68.16
+      },
+      "realistic": {
+        "registry_K": 8,
+        "digitized_K": 25,
+        "registry_exact": {
+          "HR": 1.331,
+          "logHR_err": 0.1134,
+          "median_pcterr": 51.2,
+          "RMSTdiff_err": 36.01
+        },
+        "digitized_noisy": {
+          "HR": 1.4,
+          "logHR_err": 0.0627,
+          "median_pcterr": 6.4,
+          "RMSTdiff_err": 22.9
+        }
+      }
+    },
+    {
+      "ds": "melanoma",
+      "label": "Melanoma (cancer death, ulceration)",
+      "true_HR": 4.357,
+      "equal_density_K": 8,
+      "registry_exact": {
+        "HR": 4.639,
+        "logHR_err": 0.0627,
+        "median_pcterr": 0.7,
+        "RMSTdiff_err": 24.93
+      },
+      "digitized_noisy": {
+        "HR": 4.277,
+        "logHR_err": 0.0185,
+        "median_pcterr": 2,
+        "RMSTdiff_err": 11.33
+      },
+      "realistic": {
+        "registry_K": 8,
+        "digitized_K": 25,
+        "registry_exact": {
+          "HR": 4.639,
+          "logHR_err": 0.0627,
+          "median_pcterr": 0.7,
+          "RMSTdiff_err": 24.93
+        },
+        "digitized_noisy": {
+          "HR": 4.408,
+          "logHR_err": 0.0118,
+          "median_pcterr": 9.8,
+          "RMSTdiff_err": 11.37
+        }
+      }
+    },
+    {
+      "ds": "pharmacoSmoking",
+      "label": "Smoking-cessation RCT (time to relapse)",
+      "true_HR": 1.795,
+      "equal_density_K": 8,
+      "registry_exact": {
+        "HR": 1.746,
+        "logHR_err": 0.0278,
+        "median_pcterr": 22.2,
+        "RMSTdiff_err": 1.25
+      },
+      "digitized_noisy": {
+        "HR": 1.678,
+        "logHR_err": 0.0671,
+        "median_pcterr": 27.2,
+        "RMSTdiff_err": 1.9
+      },
+      "realistic": {
+        "registry_K": 8,
+        "digitized_K": 25,
+        "registry_exact": {
+          "HR": 1.746,
+          "logHR_err": 0.0278,
+          "median_pcterr": 22.2,
+          "RMSTdiff_err": 1.25
+        },
+        "digitized_noisy": {
+          "HR": 1.819,
+          "logHR_err": 0.0136,
+          "median_pcterr": 15.4,
+          "RMSTdiff_err": 1.36
+        }
+      }
+    },
+    {
+      "ds": "gehan",
+      "label": "Gehan leukemia RCT (remission, 6-MP vs control)",
+      "true_HR": 0.221,
+      "equal_density_K": 8,
+      "registry_exact": {
+        "HR": 0.24,
+        "logHR_err": 0.081,
+        "median_pcterr": 1.5,
+        "RMSTdiff_err": 0.15
+      },
+      "digitized_noisy": {
+        "HR": 0.214,
+        "logHR_err": 0.0317,
+        "median_pcterr": 1.5,
+        "RMSTdiff_err": 0.13
+      },
+      "realistic": {
+        "registry_K": 8,
+        "digitized_K": 25,
+        "registry_exact": {
+          "HR": 0.24,
+          "logHR_err": 0.081,
+          "median_pcterr": 1.5,
+          "RMSTdiff_err": 0.15
+        },
+        "digitized_noisy": {
+          "HR": 0.19,
+          "logHR_err": 0.1531,
+          "median_pcterr": 4.5,
+          "RMSTdiff_err": 0.58
+        }
+      }
+    },
+    {
+      "ds": "tongue",
+      "label": "Tongue cancer (death, ploidy)",
+      "true_HR": 1.586,
+      "equal_density_K": 8,
+      "registry_exact": {
+        "HR": 1.827,
+        "logHR_err": 0.1419,
+        "median_pcterr": 23,
+        "RMSTdiff_err": 4.94
+      },
+      "digitized_noisy": {
+        "HR": 1.743,
+        "logHR_err": 0.0949,
+        "median_pcterr": 7.9,
+        "RMSTdiff_err": 1.96
+      },
+      "realistic": {
+        "registry_K": 8,
+        "digitized_K": 25,
+        "registry_exact": {
+          "HR": 1.827,
+          "logHR_err": 0.1419,
+          "median_pcterr": 23,
+          "RMSTdiff_err": 4.94
+        },
+        "digitized_noisy": {
+          "HR": 1.565,
+          "logHR_err": 0.0131,
+          "median_pcterr": 10.9,
+          "RMSTdiff_err": 2.4
+        }
+      }
+    },
+    {
+      "ds": "cancer",
+      "label": "NCCTG lung cancer (OS, by sex)",
+      "true_HR": 0.588,
+      "equal_density_K": 8,
+      "registry_exact": {
+        "HR": 0.58,
+        "logHR_err": 0.0144,
+        "median_pcterr": 1.1,
+        "RMSTdiff_err": 3.71
+      },
+      "digitized_noisy": {
+        "HR": 0.569,
+        "logHR_err": 0.0341,
+        "median_pcterr": 2.5,
+        "RMSTdiff_err": 3.07
+      },
+      "realistic": {
+        "registry_K": 8,
+        "digitized_K": 25,
+        "registry_exact": {
+          "HR": 0.58,
+          "logHR_err": 0.0144,
+          "median_pcterr": 1.1,
+          "RMSTdiff_err": 3.71
+        },
+        "digitized_noisy": {
+          "HR": 0.591,
+          "logHR_err": 0.004,
+          "median_pcterr": 5.4,
+          "RMSTdiff_err": 9.02
+        }
+      }
+    },
+    {
+      "ds": "ebmt3",
+      "label": "EBMT transplant (relapse-free survival, T-cell depletion)",
+      "true_HR": 1.285,
+      "equal_density_K": 8,
+      "registry_exact": {
+        "HR": 1.236,
+        "logHR_err": 0.0391,
+        "median_pcterr": 5.7,
+        "RMSTdiff_err": 0.15
+      },
+      "digitized_noisy": {
+        "HR": 1.205,
+        "logHR_err": 0.0643,
+        "median_pcterr": 4.3,
+        "RMSTdiff_err": 4.71
+      },
+      "realistic": {
+        "registry_K": 8,
+        "digitized_K": 25,
+        "registry_exact": {
+          "HR": 1.236,
+          "logHR_err": 0.0391,
+          "median_pcterr": 5.7,
+          "RMSTdiff_err": 0.15
+        },
+        "digitized_noisy": {
+          "HR": 1.2,
+          "logHR_err": 0.0681,
+          "median_pcterr": 3.1,
+          "RMSTdiff_err": 2.64
+        }
+      }
+    },
+    {
+      "ds": "aidssi",
+      "label": "AIDS cohort (time to AIDS, CCR5 genotype)",
+      "true_HR": 0.291,
+      "equal_density_K": 8,
+      "registry_exact": {
+        "HR": 0.268,
+        "logHR_err": 0.0818,
+        "median_pcterr": null,
+        "RMSTdiff_err": 0.02
+      },
+      "digitized_noisy": {
+        "HR": 0.255,
+        "logHR_err": 0.1288,
+        "median_pcterr": null,
+        "RMSTdiff_err": 0.07
+      },
+      "realistic": {
+        "registry_K": 8,
+        "digitized_K": 25,
+        "registry_exact": {
+          "HR": 0.268,
+          "logHR_err": 0.0818,
+          "median_pcterr": null,
+          "RMSTdiff_err": 0.02
+        },
+        "digitized_noisy": {
+          "HR": 0.266,
+          "logHR_err": 0.0874,
+          "median_pcterr": null,
+          "RMSTdiff_err": 0
+        }
+      }
+    },
+    {
+      "ds": "ebmt1",
+      "label": "EBMT transplant (overall survival, risk score)",
+      "true_HR": 3.966,
+      "equal_density_K": 8,
+      "registry_exact": {
+        "HR": 3.754,
+        "logHR_err": 0.0551,
+        "median_pcterr": 28.6,
+        "RMSTdiff_err": 9.65
+      },
+      "digitized_noisy": {
+        "HR": 3.87,
+        "logHR_err": 0.0245,
+        "median_pcterr": 27,
+        "RMSTdiff_err": 51.58
+      },
+      "realistic": {
+        "registry_K": 8,
+        "digitized_K": 25,
+        "registry_exact": {
+          "HR": 3.754,
+          "logHR_err": 0.0551,
+          "median_pcterr": 28.6,
+          "RMSTdiff_err": 9.65
+        },
+        "digitized_noisy": {
+          "HR": 3.787,
+          "logHR_err": 0.0464,
+          "median_pcterr": 9.9,
+          "RMSTdiff_err": 0.65
+        }
+      }
+    },
+    {
+      "ds": "cgd_fe",
+      "label": "CGD RCT (time to first serious infection, rIFN-g vs placebo; recurrent→first-event)",
+      "true_HR": 0.335,
+      "equal_density_K": 8,
+      "registry_exact": {
+        "HR": 0.263,
+        "logHR_err": 0.2425,
+        "median_pcterr": null,
+        "RMSTdiff_err": 0.86
+      },
+      "digitized_noisy": {
+        "HR": 0.264,
+        "logHR_err": 0.2371,
+        "median_pcterr": null,
+        "RMSTdiff_err": 1.36
+      },
+      "realistic": {
+        "registry_K": 8,
+        "digitized_K": 25,
+        "registry_exact": {
+          "HR": 0.263,
+          "logHR_err": 0.2425,
+          "median_pcterr": null,
+          "RMSTdiff_err": 0.86
+        },
+        "digitized_noisy": {
+          "HR": 0.244,
+          "logHR_err": 0.3183,
+          "median_pcterr": null,
+          "RMSTdiff_err": 3.83
+        }
+      }
+    },
+    {
+      "ds": "bladder_fe",
+      "label": "Bladder cancer (time to first recurrence, thiotepa vs placebo; recurrent→first-event)",
+      "true_HR": 0.696,
+      "equal_density_K": 8,
+      "registry_exact": {
+        "HR": 0.68,
+        "logHR_err": 0.0229,
+        "median_pcterr": 4,
+        "RMSTdiff_err": 0.48
+      },
+      "digitized_noisy": {
+        "HR": 0.656,
+        "logHR_err": 0.0593,
+        "median_pcterr": 2.3,
+        "RMSTdiff_err": 0.63
+      },
+      "realistic": {
+        "registry_K": 8,
+        "digitized_K": 25,
+        "registry_exact": {
+          "HR": 0.68,
+          "logHR_err": 0.0229,
+          "median_pcterr": 4,
+          "RMSTdiff_err": 0.48
+        },
+        "digitized_noisy": {
+          "HR": 0.7,
+          "logHR_err": 0.0058,
+          "median_pcterr": 3.1,
+          "RMSTdiff_err": 0.48
+        }
+      }
+    },
+    {
+      "ds": "alloauto",
+      "label": "Leukemia transplant (DFS, allogeneic vs autologous)",
+      "true_HR": 0.838,
+      "equal_density_K": 8,
+      "registry_exact": {
+        "HR": 0.812,
+        "logHR_err": 0.0318,
+        "median_pcterr": null,
+        "RMSTdiff_err": 0.66
+      },
+      "digitized_noisy": {
+        "HR": 0.867,
+        "logHR_err": 0.0339,
+        "median_pcterr": null,
+        "RMSTdiff_err": 0.41
+      },
+      "realistic": {
+        "registry_K": 8,
+        "digitized_K": 25,
+        "registry_exact": {
+          "HR": 0.812,
+          "logHR_err": 0.0318,
+          "median_pcterr": null,
+          "RMSTdiff_err": 0.66
+        },
+        "digitized_noisy": {
+          "HR": 0.901,
+          "logHR_err": 0.0723,
+          "median_pcterr": null,
+          "RMSTdiff_err": 0.82
+        }
+      }
+    },
+    {
+      "ds": "larynx",
+      "label": "Larynx cancer (death, stage III vs I)",
+      "true_HR": 1.837,
+      "equal_density_K": 8,
+      "registry_exact": {
+        "HR": 1.736,
+        "logHR_err": 0.0569,
+        "median_pcterr": 32.3,
+        "RMSTdiff_err": 0.11
+      },
+      "digitized_noisy": {
+        "HR": 1.627,
+        "logHR_err": 0.1218,
+        "median_pcterr": 9.6,
+        "RMSTdiff_err": 0.28
+      },
+      "realistic": {
+        "registry_K": 8,
+        "digitized_K": 25,
+        "registry_exact": {
+          "HR": 1.736,
+          "logHR_err": 0.0569,
+          "median_pcterr": 32.3,
+          "RMSTdiff_err": 0.11
+        },
+        "digitized_noisy": {
+          "HR": 2.046,
+          "logHR_err": 0.1078,
+          "median_pcterr": 13.9,
+          "RMSTdiff_err": 0.18
+        }
+      }
+    },
+    {
+      "ds": "burn",
+      "label": "Burn RCT (time to staph infection, body cleansing vs routine bathing)",
+      "true_HR": 0.571,
+      "equal_density_K": 8,
+      "registry_exact": {
+        "HR": 0.575,
+        "logHR_err": 0.0065,
+        "median_pcterr": null,
+        "RMSTdiff_err": 0.48
+      },
+      "digitized_noisy": {
+        "HR": 0.582,
+        "logHR_err": 0.0188,
+        "median_pcterr": null,
+        "RMSTdiff_err": 2.98
+      },
+      "realistic": {
+        "registry_K": 8,
+        "digitized_K": 25,
+        "registry_exact": {
+          "HR": 0.575,
+          "logHR_err": 0.0065,
+          "median_pcterr": null,
+          "RMSTdiff_err": 0.48
+        },
+        "digitized_noisy": {
+          "HR": 0.556,
+          "logHR_err": 0.0268,
+          "median_pcterr": null,
+          "RMSTdiff_err": 0.34
+        }
+      }
+    },
+    {
+      "ds": "pneumon",
+      "label": "Infant pneumonia (time to hospitalization, mother smoking)",
+      "true_HR": 2.237,
+      "equal_density_K": 8,
+      "registry_exact": {
+        "HR": 2.232,
+        "logHR_err": 0.0022,
+        "median_pcterr": null,
+        "RMSTdiff_err": 0
+      },
+      "digitized_noisy": {
+        "HR": 2.015,
+        "logHR_err": 0.1044,
+        "median_pcterr": null,
+        "RMSTdiff_err": 0.06
+      },
+      "realistic": {
+        "registry_K": 8,
+        "digitized_K": 25,
+        "registry_exact": {
+          "HR": 2.232,
+          "logHR_err": 0.0022,
+          "median_pcterr": null,
+          "RMSTdiff_err": 0
+        },
+        "digitized_noisy": {
+          "HR": 1.892,
+          "logHR_err": 0.1675,
+          "median_pcterr": null,
+          "RMSTdiff_err": 0.03
+        }
+      }
+    },
+    {
+      "ds": "bfeed",
+      "label": "Breastfeeding (time to weaning, mother smoking)",
+      "true_HR": 1.245,
+      "equal_density_K": 8,
+      "registry_exact": {
+        "HR": 1.564,
+        "logHR_err": 0.2286,
+        "median_pcterr": 25.7,
+        "RMSTdiff_err": 3.33
+      },
+      "digitized_noisy": {
+        "HR": 1.502,
+        "logHR_err": 0.1877,
+        "median_pcterr": 30.7,
+        "RMSTdiff_err": 2.94
+      },
+      "realistic": {
+        "registry_K": 8,
+        "digitized_K": 25,
+        "registry_exact": {
+          "HR": 1.564,
+          "logHR_err": 0.2286,
+          "median_pcterr": 25.7,
+          "RMSTdiff_err": 3.33
+        },
+        "digitized_noisy": {
+          "HR": 1.248,
+          "logHR_err": 0.0023,
+          "median_pcterr": 25.9,
+          "RMSTdiff_err": 0.38
+        }
+      }
+    },
+    {
+      "ds": "hepatoCellular",
+      "label": "Hepatocellular carcinoma (OS, vascular invasion)",
+      "true_HR": 2.18,
+      "equal_density_K": 8,
+      "registry_exact": {
+        "HR": 1.973,
+        "logHR_err": 0.0999,
+        "median_pcterr": 11.9,
+        "RMSTdiff_err": 0.39
+      },
+      "digitized_noisy": {
+        "HR": 2.044,
+        "logHR_err": 0.0644,
+        "median_pcterr": 9.9,
+        "RMSTdiff_err": 0.24
+      },
+      "realistic": {
+        "registry_K": 8,
+        "digitized_K": 25,
+        "registry_exact": {
+          "HR": 1.973,
+          "logHR_err": 0.0999,
+          "median_pcterr": 11.9,
+          "RMSTdiff_err": 0.39
+        },
+        "digitized_noisy": {
+          "HR": 2.007,
+          "logHR_err": 0.0828,
+          "median_pcterr": 15.4,
+          "RMSTdiff_err": 0.79
+        }
+      }
+    }
+  ]
+}

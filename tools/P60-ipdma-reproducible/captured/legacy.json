@@ -1,0 +1,1761 @@
+{
+ "page": "app/legacy/ipd-meta-pro.html",
+ "loaded": [
+  {
+   "i": 0,
+   "status": "external-skipped",
+   "src": "https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"
+  },
+  {
+   "i": 1,
+   "status": "external-skipped",
+   "src": "https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"
+  },
+  {
+   "i": 2,
+   "status": "ok",
+   "bytes": 227332
+  },
+  {
+   "i": 3,
+   "status": "ok",
+   "bytes": 119687
+  },
+  {
+   "i": 4,
+   "status": "ok",
+   "bytes": 93269
+  },
+  {
+   "i": 5,
+   "status": "ok",
+   "bytes": 17569
+  },
+  {
+   "i": 6,
+   "status": "ok",
+   "bytes": 73235
+  },
+  {
+   "i": 7,
+   "status": "ok",
+   "bytes": 8094
+  },
+  {
+   "i": 8,
+   "status": "ok",
+   "bytes": 610
+  },
+  {
+   "i": 9,
+   "status": "ok",
+   "bytes": 10614
+  },
+  {
+   "i": 10,
+   "status": "ok",
+   "bytes": 8979
+  },
+  {
+   "i": 11,
+   "status": "ok",
+   "bytes": 1753
+  },
+  {
+   "i": 12,
+   "status": "ok",
+   "bytes": 6970
+  },
+  {
+   "i": 13,
+   "status": "ok",
+   "bytes": 3856
+  },
+  {
+   "i": 14,
+   "status": "ok",
+   "bytes": 2179
+  },
+  {
+   "i": 15,
+   "status": "ok",
+   "bytes": 39363
+  },
+  {
+   "i": 16,
+   "status": "ok",
+   "bytes": 27162
+  },
+  {
+   "i": 17,
+   "status": "ok",
+   "bytes": 3008
+  },
+  {
+   "i": 18,
+   "status": "ok",
+   "bytes": 91169
+  },
+  {
+   "i": 19,
+   "status": "ok",
+   "bytes": 677739
+  },
+  {
+   "i": 20,
+   "status": "ok",
+   "bytes": 2672
+  },
+  {
+   "i": 21,
+   "status": "ok",
+   "bytes": 377221
+  },
+  {
+   "i": 22,
+   "status": "ok",
+   "bytes": 20609
+  },
+  {
+   "i": 23,
+   "status": "ok",
+   "bytes": 534249
+  },
+  {
+   "i": 24,
+   "status": "ok",
+   "bytes": 29108
+  },
+  {
+   "i": 25,
+   "status": "external-skipped",
+   "src": "dev/modules/export_schema_module.js"
+  },
+  {
+   "i": 26,
+   "status": "ok",
+   "bytes": 14623
+  }
+ ],
+ "two_stage": {},
+ "studies": {},
+ "lmm": {
+  "OS-lmm-K05-none-nocov": {
+   "est": -1.507803595195293,
+   "se": 0.24134877926373666,
+   "ci_lb": -1.9808385106462894,
+   "ci_ub": -1.0347686797442968,
+   "pval": 4.190887636923435e-10,
+   "reports_Q": true,
+   "Q": 4.2493915259466055,
+   "Q_pvalue": 0.3733052459055818,
+   "I2": 5.868876153770046,
+   "pi_lb": -2.0473872912340907,
+   "pi_ub": -0.9682198991564954,
+   "tau1sq": 0.017542432922481022,
+   "tau0sq": 0.413497353972747,
+   "cov01": 0.0734436477324685,
+   "sigma2": 10.230060187035512,
+   "converged": false,
+   "iterations": 201,
+   "method_label": "One-Stage Mixed-Effects IPD-MA"
+  },
+  "OS-lmm-K05-none-age": {
+   "est": -2.1028507212153045,
+   "se": 0.3388039691269082,
+   "ci_lb": -2.766894299058623,
+   "ci_ub": -1.438807143371986,
+   "pval": 5.433513639019338e-10,
+   "reports_Q": true,
+   "Q": 7.062202396694085,
+   "Q_pvalue": 0.1326373988681433,
+   "I2": 43.36044515132481,
+   "pi_lb": -3.298802366955508,
+   "pi_ub": -0.9068990754751012,
+   "tau1sq": 0.257544466895974,
+   "tau0sq": 3.9368189081450056,
+   "cov01": -0.9565825103383329,
+   "sigma2": 8.708583046284934,
+   "converged": true,
+   "iterations": 136,
+   "method_label": "One-Stage Mixed-Effects IPD-MA"
+  },
+  "OS-lmm-K05-het-nocov": {
+   "est": -2.23938295243342,
+   "se": 0.261025710143801,
+   "ci_lb": -2.7509839437667187,
+   "ci_ub": -1.7277819611001213,
+   "pval": 0,
+   "reports_Q": true,
+   "Q": 4.072190011369939,
+   "Q_pvalue": 0.3963241453881947,
+   "I2": 1.7727564570508068,
+   "pi_lb": -2.7748747883103486,
+   "pi_ub": -1.7038911165564916,
+   "tau1sq": 0.006512091651882654,
+   "tau0sq": 3.70605987695894,
+   "cov01": 0.0018487527902835462,
+   "sigma2": 8.859621228306231,
+   "converged": false,
+   "iterations": 201,
+   "method_label": "One-Stage Mixed-Effects IPD-MA"
+  },
+  "OS-lmm-K05-het-age": {
+   "est": -1.855419952608061,
+   "se": 0.3068731201752644,
+   "ci_lb": -2.456880216459914,
+   "ci_ub": -1.2539596887562081,
+   "pval": 1.488391410120471e-9,
+   "reports_Q": true,
+   "Q": 7.213854159635313,
+   "Q_pvalue": 0.1250094403019112,
+   "I2": 44.55113852478805,
+   "pi_lb": -2.948559389075597,
+   "pi_ub": -0.762280516140525,
+   "tau1sq": 0.21689660520005322,
+   "tau0sq": 3.9814972625239506,
+   "cov01": -0.6525476460390416,
+   "sigma2": 8.914164284843272,
+   "converged": true,
+   "iterations": 88,
+   "method_label": "One-Stage Mixed-Effects IPD-MA"
+  },
+  "OS-lmm-K10-none-nocov": {
+   "est": -1.54995812778767,
+   "se": 0.24108045693807928,
+   "ci_lb": -2.022467141143706,
+   "ci_ub": -1.077449114431634,
+   "pval": 1.2887024780638967e-10,
+   "reports_Q": true,
+   "Q": 12.773620836922303,
+   "Q_pvalue": 0.17312006331439234,
+   "I2": 29.54229568185246,
+   "pi_lb": -2.500191124563772,
+   "pi_ub": -0.599725131011568,
+   "tau1sq": 0.17693225701184498,
+   "tau0sq": 4.614574944882826,
+   "cov01": -0.8584064375538878,
+   "sigma2": 9.88632372750259,
+   "converged": false,
+   "iterations": 201,
+   "method_label": "One-Stage Mixed-Effects IPD-MA"
+  },
+  "OS-lmm-K10-none-age": {
+   "est": -1.5726684537975968,
+   "se": 0.16276252070010838,
+   "ci_lb": -1.891677132659952,
+   "ci_ub": -1.2536597749352416,
+   "pval": 0,
+   "reports_Q": true,
+   "Q": 9.1138276191995,
+   "Q_pvalue": 0.42683399862328564,
+   "I2": 1.248955147667124,
+   "pi_lb": -1.9122157148610324,
+   "pi_ub": -1.2331211927341612,
+   "tau1sq": 0.0035210074910870274,
+   "tau0sq": 2.9097591698798433,
+   "cov01": 0.020330870307651072,
+   "sigma2": 9.012474863344252,
+   "converged": false,
+   "iterations": 201,
+   "method_label": "One-Stage Mixed-Effects IPD-MA"
+  },
+  "OS-lmm-K10-het-nocov": {
+   "est": -1.7594206352833017,
+   "se": 0.24409524231786958,
+   "ci_lb": -2.237838519409608,
+   "ci_ub": -1.2810027511569952,
+   "pval": 5.722089468918057e-13,
+   "reports_Q": true,
+   "Q": 20.54503940919054,
+   "Q_pvalue": 0.014831104019910168,
+   "I2": 56.193805128580216,
+   "pi_lb": -3.005271676104446,
+   "pi_ub": -0.5135695944621574,
+   "tau1sq": 0.34446839174771665,
+   "tau0sq": 1.1878083417409244,
+   "cov01": 0.03384261414332064,
+   "sigma2": 9.469825207209745,
+   "converged": true,
+   "iterations": 39,
+   "method_label": "One-Stage Mixed-Effects IPD-MA"
+  },
+  "OS-lmm-K10-het-age": {
+   "est": -1.5838049122085682,
+   "se": 0.3165915516009244,
+   "ci_lb": -2.204312951656293,
+   "ci_ub": -0.9632968727608431,
+   "pval": 5.662962641039826e-7,
+   "reports_Q": true,
+   "Q": 29.436063034568576,
+   "Q_pvalue": 0.0005469026499225205,
+   "I2": 69.4252591135209,
+   "pi_lb": -3.338710260466537,
+   "pi_ub": 0.17110043604940084,
+   "tau1sq": 0.7014685502976012,
+   "tau0sq": 5.7612341536803084,
+   "cov01": -0.28504202005844026,
+   "sigma2": 8.56657572396806,
+   "converged": true,
+   "iterations": 20,
+   "method_label": "One-Stage Mixed-Effects IPD-MA"
+  }
+ },
+ "glmm": {},
+ "spec": {
+  "S3": {
+   "runOneStageAnalysis": "undefined",
+   "runOneStageIPDMA": "undefined",
+   "runOneStageIPD": "function"
+  }
+ },
+ "errors": [
+  {
+   "id": "TS-binary-k02-none|FE|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k02-none|DL|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k02-none|DL|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k02-none|REML|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k02-none|REML|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k02-none|PM|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k02-none|PM|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k02-none|ML|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k02-none|ML|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k02-none|SJ|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k02-none|SJ|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k02-none|HE|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k02-none|HE|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k02-het|FE|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k02-het|DL|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k02-het|DL|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k02-het|REML|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k02-het|REML|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k02-het|PM|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k02-het|PM|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k02-het|ML|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k02-het|ML|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k02-het|SJ|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k02-het|SJ|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k02-het|HE|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k02-het|HE|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k03-none|FE|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k03-none|DL|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k03-none|DL|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k03-none|REML|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k03-none|REML|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k03-none|PM|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k03-none|PM|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k03-none|ML|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k03-none|ML|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k03-none|SJ|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k03-none|SJ|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k03-none|HE|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k03-none|HE|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k03-het|FE|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k03-het|DL|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k03-het|DL|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k03-het|REML|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k03-het|REML|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k03-het|PM|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k03-het|PM|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k03-het|ML|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k03-het|ML|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k03-het|SJ|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k03-het|SJ|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k03-het|HE|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k03-het|HE|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k05-none|FE|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k05-none|DL|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k05-none|DL|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k05-none|REML|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k05-none|REML|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k05-none|PM|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k05-none|PM|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k05-none|ML|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k05-none|ML|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k05-none|SJ|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k05-none|SJ|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k05-none|HE|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k05-none|HE|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k05-het|FE|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k05-het|DL|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k05-het|DL|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k05-het|REML|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k05-het|REML|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k05-het|PM|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k05-het|PM|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k05-het|ML|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k05-het|ML|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k05-het|SJ|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k05-het|SJ|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k05-het|HE|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k05-het|HE|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k10-none|FE|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k10-none|DL|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k10-none|DL|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k10-none|REML|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k10-none|REML|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k10-none|PM|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k10-none|PM|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k10-none|ML|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k10-none|ML|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k10-none|SJ|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k10-none|SJ|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k10-none|HE|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k10-none|HE|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k10-het|FE|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k10-het|DL|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k10-het|DL|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k10-het|REML|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k10-het|REML|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k10-het|PM|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k10-het|PM|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k10-het|ML|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k10-het|ML|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k10-het|SJ|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k10-het|SJ|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k10-het|HE|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k10-het|HE|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k02-none|FE|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k02-none|DL|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k02-none|DL|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k02-none|REML|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k02-none|REML|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k02-none|PM|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k02-none|PM|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k02-none|ML|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k02-none|ML|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k02-none|SJ|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k02-none|SJ|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k02-none|HE|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k02-none|HE|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k02-het|FE|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k02-het|DL|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k02-het|DL|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k02-het|REML|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k02-het|REML|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k02-het|PM|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k02-het|PM|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k02-het|ML|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k02-het|ML|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k02-het|SJ|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k02-het|SJ|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k02-het|HE|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k02-het|HE|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k03-none|FE|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k03-none|DL|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k03-none|DL|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k03-none|REML|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k03-none|REML|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k03-none|PM|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k03-none|PM|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k03-none|ML|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k03-none|ML|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k03-none|SJ|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k03-none|SJ|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k03-none|HE|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k03-none|HE|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k03-het|FE|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k03-het|DL|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k03-het|DL|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k03-het|REML|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k03-het|REML|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k03-het|PM|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k03-het|PM|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k03-het|ML|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k03-het|ML|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k03-het|SJ|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k03-het|SJ|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k03-het|HE|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k03-het|HE|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k05-none|FE|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k05-none|DL|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k05-none|DL|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k05-none|REML|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k05-none|REML|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k05-none|PM|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k05-none|PM|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k05-none|ML|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k05-none|ML|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k05-none|SJ|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k05-none|SJ|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k05-none|HE|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k05-none|HE|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k05-het|FE|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k05-het|DL|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k05-het|DL|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k05-het|REML|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k05-het|REML|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k05-het|PM|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k05-het|PM|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k05-het|ML|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k05-het|ML|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k05-het|SJ|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k05-het|SJ|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k05-het|HE|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k05-het|HE|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k10-none|FE|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k10-none|DL|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k10-none|DL|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k10-none|REML|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k10-none|REML|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k10-none|PM|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k10-none|PM|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k10-none|ML|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k10-none|ML|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k10-none|SJ|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k10-none|SJ|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k10-none|HE|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k10-none|HE|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k10-het|FE|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k10-het|DL|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k10-het|DL|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k10-het|REML|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k10-het|REML|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k10-het|PM|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k10-het|PM|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k10-het|ML|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k10-het|ML|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k10-het|SJ|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k10-het|SJ|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k10-het|HE|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k10-het|HE|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k02-none|FE|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k02-none|DL|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k02-none|DL|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k02-none|REML|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k02-none|REML|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k02-none|PM|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k02-none|PM|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k02-none|ML|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k02-none|ML|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k02-none|SJ|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k02-none|SJ|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k02-none|HE|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k02-none|HE|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k02-het|FE|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k02-het|DL|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k02-het|DL|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k02-het|REML|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k02-het|REML|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k02-het|PM|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k02-het|PM|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k02-het|ML|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k02-het|ML|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k02-het|SJ|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k02-het|SJ|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k02-het|HE|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k02-het|HE|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k03-none|FE|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k03-none|DL|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k03-none|DL|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k03-none|REML|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k03-none|REML|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k03-none|PM|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k03-none|PM|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k03-none|ML|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k03-none|ML|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k03-none|SJ|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k03-none|SJ|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k03-none|HE|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k03-none|HE|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k03-het|FE|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k03-het|DL|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k03-het|DL|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k03-het|REML|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k03-het|REML|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k03-het|PM|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k03-het|PM|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k03-het|ML|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k03-het|ML|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k03-het|SJ|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k03-het|SJ|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k03-het|HE|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k03-het|HE|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k05-none|FE|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k05-none|DL|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k05-none|DL|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k05-none|REML|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k05-none|REML|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k05-none|PM|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k05-none|PM|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k05-none|ML|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k05-none|ML|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k05-none|SJ|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k05-none|SJ|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k05-none|HE|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k05-none|HE|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k05-het|FE|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k05-het|DL|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k05-het|DL|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k05-het|REML|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k05-het|REML|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k05-het|PM|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k05-het|PM|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k05-het|ML|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k05-het|ML|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k05-het|SJ|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k05-het|SJ|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k05-het|HE|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k05-het|HE|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k10-none|FE|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k10-none|DL|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k10-none|DL|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k10-none|REML|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k10-none|REML|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k10-none|PM|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k10-none|PM|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k10-none|ML|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k10-none|ML|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k10-none|SJ|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k10-none|SJ|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k10-none|HE|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k10-none|HE|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k10-het|FE|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k10-het|DL|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k10-het|DL|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k10-het|REML|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k10-het|REML|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k10-het|PM|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k10-het|PM|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k10-het|ML|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k10-het|ML|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k10-het|SJ|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k10-het|SJ|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k10-het|HE|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k10-het|HE|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k05-zerocell|FE|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k05-zerocell|DL|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k05-zerocell|DL|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k05-zerocell|REML|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k05-zerocell|REML|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k05-zerocell|PM|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k05-zerocell|PM|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k05-zerocell|ML|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k05-zerocell|ML|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k05-zerocell|SJ|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k05-zerocell|SJ|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k05-zerocell|HE|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-binary-k05-zerocell|HE|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k05-ties|FE|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k05-ties|DL|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k05-ties|DL|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k05-ties|REML|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k05-ties|REML|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k05-ties|PM|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k05-ties|PM|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k05-ties|ML|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k05-ties|ML|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k05-ties|SJ|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k05-ties|SJ|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k05-ties|HE|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-survival-k05-ties|HE|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k05-unequal|FE|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k05-unequal|DL|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k05-unequal|DL|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k05-unequal|REML|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k05-unequal|REML|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k05-unequal|PM|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k05-unequal|PM|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k05-unequal|ML|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k05-unequal|ML|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k05-unequal|SJ|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k05-unequal|SJ|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k05-unequal|HE|z",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "TS-continuous-k05-unequal|HE|HKSJ",
+   "error": "normalizeResultsSchema is not defined"
+  },
+  {
+   "id": "OS-glmm-K05-low-nocov",
+   "error": "OneStageGLMM is not defined"
+  },
+  {
+   "id": "OS-glmm-K05-low-age",
+   "error": "OneStageGLMM is not defined"
+  },
+  {
+   "id": "OS-glmm-K05-high-nocov",
+   "error": "OneStageGLMM is not defined"
+  },
+  {
+   "id": "OS-glmm-K05-high-age",
+   "error": "OneStageGLMM is not defined"
+  },
+  {
+   "id": "OS-glmm-K10-low-nocov",
+   "error": "OneStageGLMM is not defined"
+  },
+  {
+   "id": "OS-glmm-K10-low-age",
+   "error": "OneStageGLMM is not defined"
+  },
+  {
+   "id": "OS-glmm-K10-high-nocov",
+   "error": "OneStageGLMM is not defined"
+  },
+  {
+   "id": "OS-glmm-K10-high-age",
+   "error": "OneStageGLMM is not defined"
+  },
+  {
+   "id": "spec",
+   "error": "normalizeResultsSchema is not defined"
+  }
+ ],
+ "n": {
+  "two_stage": 0,
+  "studies": 0,
+  "lmm": 8,
+  "glmm": 0,
+  "errors": 360
+ }
+}
